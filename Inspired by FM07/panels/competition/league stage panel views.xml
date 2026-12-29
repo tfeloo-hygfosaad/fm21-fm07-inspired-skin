@@ -575,5 +575,38 @@
         <record id="Dnat" width="70"/>
       </record>
     </record>
+
+    <!-- needed by the opponents, post-match and match preview tables; without them the game shows the Home view -->
+    <record id="forS">
+      <translation id="text" translation_id="276271" type="use" value="Last 5 Games[COMMENT: heading for player form information]" />
+      <record id="view">
+        <!-- Overall played -->
+        <flags id="LOpl" />
+        <!-- Overall won -->
+        <flags id="LOwo" />
+		<!-- Overall goal difference -->
+		<flags id="LOgd" />
+        <!-- Overall points -->
+        <flags id="LOpo" />
+      </record>
+    </record>
+
+		<record id="ovPM">
+			<translation id="text" translation_id="359652" type="use" value="Overall[COMMENT: league_table; use top 10 matches; category for stats relating to performance at home or away]" />
+			<record id="view">
+				<!-- Main league position -->
+				<record id="Lpos" width="48" />
+				<!-- League position change -->
+				<flags id="Lrps" />
+				<!-- Team name -->
+				<flags id="Ttea" />
+				<!-- Overall played -->
+				<flags id="LOpl" />
+				<!-- Overall goal difference -->
+				<flags id="LOgd" />
+				<!-- Overall points -->
+				<flags id="LOpo" />
+			</record>
+		</record>
   </list>
 </record>

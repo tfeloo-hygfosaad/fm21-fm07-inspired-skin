@@ -104,7 +104,7 @@
 					</list>
 				</attachment>
 
-				<widget class="opponents_league_table" id="tlta">
+				<widget class="opponents_league_table" id="tlta" file="competition/touchline fixtures league table">
 
 				</widget>
 
