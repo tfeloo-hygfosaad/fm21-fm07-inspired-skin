@@ -1,0 +1,19 @@
+<container class="main_box" appearance="boxes/custom/touchline/clear/paper">
+	<!-- finished match, right column: xG story and shot map under heading bars, the result line, then the two buttons -->
+	<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+	<container><attachment_group class="vertical_arrange" vertical_layout="-1,-1" vertical_offset="0" vertical_gap="4" horizontal_inset="0"/>
+		<widget class="data_analyst_visualisation_widget" id="vis1" visualisation_type="8" data_type="3" file="widgets/touchline match visualisation" show_mini_visualisation_text="false"></widget>
+		<widget class="data_analyst_visualisation_widget" id="vis2" visualisation_type="6" data_type="3" file="widgets/touchline match visualisation" show_mini_visualisation_text="false"><record id="widget_properties" type="0"/></widget>
+	</container>
+	<container><attachment_group class="vertical_arrange_autosize" horizontal_inset="10"/>
+		<widget class="text" id="ReSu" auto_size="vertical" multiline="true" alignment="centre"/>
+	</container>
+	<container height="40"><attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="middle" horizontal_gap="4"/>
+		<widget class="icon_button" id="psbt" auto_size="all" alignment="centre" click_event="FpsD" icon="icons/16px/man" secondary_icon_enabled="true" secondary_icon="icons/16px/maximise" secondary_icon_alignment="right" appearance="buttons/subtle/normal/button" >
+						<translation id="text" translation_id="515058" type="use" value="Player Statistics[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing player statistics from the match just finished]" />
+					</widget>
+		<widget class="icon_button" auto_size="all" alignment="centre" click_event="AnDD" icon="icons/16px/stats" secondary_icon_enabled="true" secondary_icon="icons/16px/maximise" seondary_icon_alignment="right" appearance="buttons/subtle/normal/button">
+					<translation id="text" translation_id="515054" type="use" value="Analytical Data[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing key analytics data post-match]" />
+				</widget>
+	</container>
+</container>

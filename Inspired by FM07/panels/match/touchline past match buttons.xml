@@ -1,0 +1,39 @@
+<!-- finished match: the buttons of the old header, in the match sidebar -->
+<panel info_panel_type="1">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container class="match_playback_control_container" file="">
+		<attachment_group class="vertical_arrange" vertical_alignment="top" vertical_offset="0" vertical_gap="3" horizontal_inset="8"/>
+		<record id="object_property" get_property="maCo" set_property="maCo"/>
+		<widget class="icon_button" id="uplo" click_event="uplo" icon_enabled="false" appearance="buttons/custom/touchline/bar button/button" font="title" size="normal" alignment="left,centre_y" height="24">
+			<attachment class="get_global_attachment" get_property="SnHd" set_property="hidn" skip_if_null="true"/>
+			<global id="hidden" name="platform_is_stadia"/>
+			<translation id="text" translation_id="394580" type="use" value="Share"/>
+		</widget>
+		<widget class="icon_button" id="svmt" click_event="svmt" icon_enabled="false" appearance="buttons/custom/touchline/bar button/button" font="title" size="normal" alignment="left,centre_y" height="24">
+			<translation id="text" translation_id="232965" type="use" value="Save Match"/>
+		</widget>
+		<widget id="View" class="priority_action_popup_button" file="" height="24">
+			<attachment_group class="horizontal_arrange" horizontal_layout="-1,26" horizontal_offset="0" horizontal_gap="3" vertical_inset="0"/>
+			<string id="main_button_appearance" value="buttons/custom/touchline/bar button/button"/>
+			<string id="split_main_button_appearance" value="buttons/custom/touchline/bar button/button"/>
+			<string id="split_popup_button_appearance" value="buttons/custom/touchline/bar button/button"/>
+			<string id="popup_button_appearance" value="buttons/custom/touchline/bar button/button"/>
+			<widget class="icon_button" id="mbut" icon_enabled="false" font="title" size="normal" alignment="left,centre_y" appearance="buttons/custom/touchline/bar button/button"/>
+			<widget class="popup_button" id="mpop" fixed="true" width="26" popup_alignment="right,top" secondary_icon_alignment="centre" appearance="buttons/custom/touchline/bar button/button"/>
+			<list id="items">
+					<record id="vgls" event_id="vgls" type="5" priority="1">
+						<translation id="name" translation_id="454724" type="use" value="Watch Goals[COMMENT: command to watch some match highlights]" />
+					</record>
+					<record id="vkey" event_id="vkey" type="3">
+						<translation id="name" translation_id="454725" type="use" value="Watch Key Highlights[COMMENT: command to watch some match highlights]" />
+					</record>
+					<record id="vext" event_id="vext" type="2">
+						<translation id="name" translation_id="454726" type="use" value="Watch Extended Highlights[COMMENT: command to watch some match highlights]" />
+					</record>
+					<record id="vcom" event_id="vcom" type="1">
+						<translation id="name" translation_id="454727" type="use" value="Watch Comprehensive Highlights[COMMENT: command to watch some match highlights]" />
+					</record>
+				</list>
+		</widget>
+	</container>
+</panel>
