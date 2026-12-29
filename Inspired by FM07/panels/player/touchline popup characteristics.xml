@@ -1,0 +1,37 @@
+<panel>
+	<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0"/>
+	<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+	<container class="main_box" appearance="boxes/custom/touchline/heading bar/paper" height="23"><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="8" apply_to_children="true"/><widget class="text" font="fonts/menu" colour="text" alignment="left,centre_y" auto_size="horizontal"><string id="text" value="Characteristics"/></widget></container>
+	<container id="topc"><attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="1" horizontal_inset="0"/>
+		<container id="cacn" height="24" hidden="true">
+			<layout class="arrange_horizontal_attachment" layout="30,25,22,50" gap="2" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="0" />
+
+			<widget class="label" font="fonts/menu">
+				<translation id="text" translation_id="458476" type="use" value="RCA:[COMMENT: Player attributes panel; Edit Mode, abbreviation for Recommended Current Ability; see also Current Ability ID 310135 for context]" />
+			</widget>
+			<widget class="label" font="fonts/menu" id="prca">
+				<record id="object_property" get_property="PRCA" />
+			</widget>
+			<widget class="label" font="fonts/menu">
+				<translation id="text" translation_id="456577" type="use" value="CA:[COMMENT: Player attributes panel; abbreviation for Current Ability]" />
+			</widget>
+			<widget class="editable_client_object_property_panel" font="fonts/menu" id="plca" alignment="right,centre_y">
+				<record id="object_property" get_property="PCAB" />
+			</widget>
+		</container>
+		<container class="main_box" appearance="tables/standard/row/normal/row" height="37" ><layout class="arrange_vertical_attachment" alignment="middle" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/><widget class="label" font="fonts/menu" height="16" alignment="left,centre_y"><record id="object_property" get_property="PPst" name="true"/></widget><widget class="personality_label" id="PPst" font="fonts/menu" height="16" colour="selection" alignment="left,centre_y"><record id="object_property" get_property="PPst"/></widget></container>
+		<container class="main_box" appearance="tables/standard/row/normal/row" height="37" ><layout class="arrange_vertical_attachment" alignment="middle" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/><widget class="label" font="fonts/menu" height="16" alignment="left,centre_y"><record id="object_property" get_property="Pdes" name="true"/></widget><widget class="player_description_text" id="Pdes" font="fonts/menu" height="16" colour="selection" alignment="left,centre_y"><record id="object_property" get_property="Pdes"/></widget></container>
+		<container height="37"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="37" id="GKRA"><layout class="arrange_vertical_attachment" alignment="middle" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/><record id="object_property" get_property="Pigo" set_property="hidn"/><widget class="label" font="fonts/menu" height="16" alignment="left,centre_y"><record id="object_property" get_property="PgkR" name="true"/></widget><widget class="dashed_number_label" id="PgkR" font="fonts/menu" height="16" colour="selection" alignment="left,centre_y"><record id="object_property" get_property="PgkR"/></widget></container>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="37" id="OFRA"><layout class="arrange_vertical_attachment" alignment="middle" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/><record id="object_property" get_property="Pigo" set_property="Shwn"/><widget class="label" font="fonts/menu" height="16" alignment="left,centre_y"><record id="object_property" get_property="PofR" name="true"/></widget><widget class="dashed_number_label" id="PofR" font="fonts/menu" height="16" colour="selection" alignment="left,centre_y"><record id="object_property" get_property="PofR"/></widget></container>
+		</container>
+	</container>
+	<container class="main_box" appearance="boxes/custom/touchline/heading bar/paper" height="23"><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="8" apply_to_children="true"/><widget class="label" font="fonts/menu" colour="text" alignment="left,centre_y" auto_size="horizontal"><translation id="text" translation_id="402385" type="use" value="Player Traits"/></widget></container>
+	<container class="main_box" appearance="boxes/custom/touchline/panel/paper" id="botc">
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+		<container class="scrolling_box">
+			<widget class="preferred_moves_panel" file="player/touchline popup traits" id="pfmp" auto_size="vertical"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+		</container>
+	</container>
+</panel>

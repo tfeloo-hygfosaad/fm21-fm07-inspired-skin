@@ -1,0 +1,13 @@
+<panel>
+    <attachment_group class="vertical_arrange_autosize" horizontal_alignment="horizontal" vertical_inset="0" vertical_offset="0"/>
+
+    <container class="plain_box" id="RCol" appearance="boxes/custom/touchline/clear/paper" height="20">
+        <attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="middle, extend" horizontal_inset="0" horizontal_offset="0"/>
+
+        <widget class="picture" id="ReaI" width="16" height="16" scale_picture="true"/>
+        <widget class="text" id="ReaT" colour="text" alignment="left, centre_y" auto_size="vertical" multiline="false"/>
+        <widget class="picture" id="ChgI" width="16" height="16" scale_picture="true">
+            <layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+        </widget>
+    </container>
+</panel>

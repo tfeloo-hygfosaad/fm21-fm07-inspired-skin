@@ -1,0 +1,21 @@
+<!-- every competition, side by side, league first: the first list answers on team pages (Tcmp), the second on club pages (CftC) -->
+<panel>
+<container class="simple_data_list" id="tcCL" set_property="objt" alignment="horizontal" maximum_items="6" gap="0" width="504" height="56" wants_mouse_events="false">
+	<layout class="stick_to_sides_attachment" alignment="left" inset="43"/>
+	<layout class="stick_to_sides_attachment" alignment="top" inset="16"/>
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+	<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="0"/>
+	<attachment class="test_setting_attachment" get_setting="show_badges" default_value="true" set_property="hidden"><boolean id="value" value="false"/></attachment>
+	<record id="object_property" get_property="Tcmp" set_property="valu"/>
+	<record id="widget_properties" class="object_portrait_picture" width="84" height="56" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre" wants_mouse_events="false"/>
+</container>
+<container class="simple_data_list" id="tcPL" set_property="objt" alignment="horizontal" maximum_items="6" gap="0" width="504" height="56" wants_mouse_events="false">
+	<layout class="stick_to_sides_attachment" alignment="left" inset="43"/>
+	<layout class="stick_to_sides_attachment" alignment="top" inset="16"/>
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+	<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="0"/>
+	<attachment class="test_setting_attachment" get_setting="show_badges" default_value="true" set_property="hidden"><boolean id="value" value="false"/></attachment>
+	<record id="object_property" get_property="CftC" set_property="valu"/>
+	<record id="widget_properties" class="object_portrait_picture" width="84" height="56" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre" wants_mouse_events="false"/>
+</container>
+</panel>

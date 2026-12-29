@@ -1,0 +1,56 @@
+<panel cancel_mouse_hide="true">
+
+	<boolean id="save_immediate_state" value="true" />
+
+	<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" />
+	<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+	<container>
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+		<!--competitions drop down-->
+		<container id="btns">
+			<layout class="fit_children_attachment" alignment="vertical" offset="0" />
+			<layout class="stick_to_sides_attachment" alignment="left,top" inset="0" apply_to_children="true" />
+
+			<widget class="popup_button" id="mlsc" auto_size="horizontal" height="24" appearance="buttons/custom/touchline/bar button/button"/>
+		</container>
+
+		<!--league table and updates-->
+		<container class="horizontal_adaptive_container" inset="0" offset="0" gap="4">
+
+			<!--league table-->
+			<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper" id="Leag" default_width="-1" minimum_width="450" priority="1"><animation class="translate_animation" trigger_id="hidden" trigger_value="false" start_value="-1,0" end_value="0,0" duration="0.2" end_mode="hold_auto_reverse_hold" tween="ease_out" coord_mode="relative_to_screen" apply_to_mouse="false" /><animation class="fade_on_hide_animation" duration="0.2"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+					<container height="25"><attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="248082" type="use" value="League Table" /></widget></container>
+					<container id="leag" class="match_league_table_panel">
+					<record id="object_property" get_property="objt" set_property="objt" />
+				</container>
+				</container>
+			</container>
+
+			<!--goal updates-->
+			<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper" id="Goal" default_width="-1" minimum_width="450" priority="2"><animation class="translate_animation" trigger_id="hidden" trigger_value="false" start_value="-1,0" end_value="0,0" duration="0.2" end_mode="hold_auto_reverse_hold" tween="ease_out" coord_mode="relative_to_screen" apply_to_mouse="false" /><animation class="fade_on_hide_animation" duration="0.1"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+					<container height="25"><attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="336459" type="use" value="Latest Event Updates[COMMENT: match screen panel; information on goals, red cards, injuries etc from all matches taking place on a matchday]" /></widget></container>
+					<container id="goal" class="match_goal_update_panel">
+					<record id="object_property" get_property="objt" set_property="objt" />
+				</container>
+				</container>
+			</container>
+
+			<!--latest scores-->
+			<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper" id="Late" default_width="-1" minimum_width="450" priority="1"><animation class="translate_animation" trigger_id="hidden" trigger_value="false" start_value="1,0" end_value="0,0" duration="0.2" end_mode="hold_auto_reverse_hold" tween="ease_out" coord_mode="relative_to_screen" apply_to_mouse="false" /><animation class="fade_on_hide_animation" duration="0.2"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+					<container height="25"><attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="243219" type="use" value="Latest Scores" /></widget></container>
+					<container id="late" class="match_latest_scores_panel" file="match/match update latest scores">
+					<record id="object_property" get_property="objt" set_property="objt" />
+				</container>
+				</container>
+			</container>
+
+		</container>
+	</container>
+
+</panel>

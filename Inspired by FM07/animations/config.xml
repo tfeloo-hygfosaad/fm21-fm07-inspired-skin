@@ -1,0 +1,4 @@
+<record>
+	<!-- required: loads this folder on top of the game's own animations -->
+	<boolean id="preload" value="true"/>
+</record>

@@ -1,0 +1,16 @@
+<panel>
+
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+	<container>
+
+		<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="4" />
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+
+		<container class="match_formation_panel" id="hfor" team_index="0" />
+		<container class="match_formation_panel" id="afor" team_index="1" />
+
+	</container>
+
+
+</panel>

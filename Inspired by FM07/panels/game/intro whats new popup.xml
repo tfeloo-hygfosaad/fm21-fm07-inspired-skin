@@ -1,0 +1,77 @@
+<panel width="640" height="441">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+	<!-- grey popup frame: title band on top, 27 high -->
+	<container class="main_box" appearance="boxes/dialog/standard/paper"/>
+
+	<container>
+		<!-- the game fills this title in -->
+		<widget class="label" id="titl" height="20" alignment="left,centre_y" style="bold" colour="selection">
+			<layout class="stick_to_sides_attachment" alignment="top" inset="4"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="12"/>
+		</widget>
+
+		<container height="352">
+			<layout class="stick_to_sides_attachment" alignment="top" inset="33"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="18"/>
+			<layout class="arrange_vertical_attachment" layout="24,59,8,24,59,8,24,59,28,59" offset="0" gap="0"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+		<widget class="text" alignment="left,centre_y" size="large" colour="white" multiline="false">
+			<translation id="text" translation_id="515034" type="use" value="Stamp Your Style[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game, can't be feminised]" />
+		</widget>
+		<widget class="text" alignment="left,top" colour="white">
+			<translation id="text" translation_id="515037" type="use" value="Communicate with purpose in the overhauled interaction system. Express yourself with gestures, get your point across with more varied conversations and benefit from new ways to communicate in press conferences, the team meeting room or your office.[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game, can't be feminised]" />
+		</widget>
+		<widget class="spacer"/>
+		<widget class="text" alignment="left,centre_y" size="large" colour="white" multiline="false">
+			<translation id="text" translation_id="515035" type="use" value="Match Day Magic[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game]" />
+		</widget>
+		<widget class="text" alignment="left,top" colour="white">
+			<translation id="text" translation_id="515038" type="use" value="Every fixture is now a true spectacle with animation, lighting and graphical improvements delivering the best-looking 3D match simulation in the series. A new build-up and post-match experience plus SIxG brings you closer to the action than ever before.[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game, can't be feminised, SIxG is SI's version of Expected Goals]" />
+		</widget>
+		<widget class="spacer"/>
+		<widget class="text" alignment="left,centre_y" size="large" colour="white" multiline="false">
+			<translation id="text" translation_id="515036" type="use" value="Boss The Market[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game]" />
+		</widget>
+		<widget class="text" alignment="left,top" colour="white">
+			<translation id="text" translation_id="515039" type="use" value="Power your scouting and set your transfer intentions with brand-new recruitment meetings. Combined with new agent interactions, you will not only bolster your squad in the short-term but also future-proof your player search to fit your playing style.[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game, can't be feminised]" />
+		</widget>
+		<!-- decorative line, 70% wide, centred -->
+		<container>
+			<widget class="picture" file="pictures/touchline main menu/short line" width="424" height="2">
+				<layout class="stick_to_sides_attachment" alignment="top" inset="12"/>
+				<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+			</widget>
+		</container>
+		<!-- opens the features page -->
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<widget class="text" alignment="left,top" colour="white">
+				<translation id="text" translation_id="515040" type="use" value="Steer your team to success with deeper analysis and greater backroom feedback, then celebrate your achievements with an enhanced end-of-season experience alongside more detail than ever, better looking NewGens, a player rating revamp, new intra-squad friendlies and much, much more.[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game, can't be feminised]" />
+			</widget>
+			<widget class="button" show_button_appearance="false" navigation_focus_target="false">
+				<record id="click_event">
+				<flags id="event_id" value="OURL" />
+				<string id="url" value="https://www.footballmanager.com/features" />
+				<string id="url_tracking_category" value="FM21 Features" />
+			</record>
+			</widget>
+		</container>
+		</container>
+
+		<!-- takes the popup's starting focus, so no visible button is stuck without its hover colour -->
+		<widget class="button" id="whfo" show_button_appearance="false" width="1" height="1" default_focus="true"/>
+
+		<widget class="icon_button" id="whng" width="150" appearance="buttons/subtle/flex/button" alignment="centre" height="30" navigation_focus_target="false">
+			<layout class="stick_to_sides_attachment" alignment="right" inset="112"/>
+			<layout class="stick_to_sides_attachment" alignment="bottom" inset="14"/>
+			<translation id="text" translation_id="339126" type="use" value="Start a new game[COMMENT: intro panel; start a new game, use top matches as a similar string was previously used]" />
+			<record id="click_event" event_id="NEWO" is_fmc_game="false" evtg="root" evfl="7" />
+		</widget>
+		<widget class="icon_button" id="whcl" width="90" click_event="mcan" appearance="buttons/subtle/flex/button" alignment="centre" height="30" navigation_focus_target="false">
+			<layout class="stick_to_sides_attachment" alignment="right" inset="16"/>
+			<layout class="stick_to_sides_attachment" alignment="bottom" inset="14"/>
+			<translation id="text" translation_id="249644" type="use" value="Close" />
+		</widget>
+	</container>
+</panel>

@@ -1,0 +1,13 @@
+<panel width="950">
+	<layout class="centre_in_parent_attachment" alignment="all" />
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="5" />
+	
+	<widget class="recruitment_focus_dialog" id="rfDL" main_contrast_box_appearance="boxes/custom/touchline/meeting card/paper" hide_dialog_buttons="true" hide_dialog_title="true">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+		<record id="object_property">
+			<string id="get_property" value="objL"/>
+			<string id="set_property" value="objL"/>
+		</record>
+	</widget>
+
+</panel>

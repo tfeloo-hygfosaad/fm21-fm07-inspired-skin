@@ -1,0 +1,2 @@
+<!-- hover tooltips: same reason -->
+<class class="hint_animation" parent="translate_animation" trigger_id="hidden" trigger_value="false" start_value="0.0, 0.0" end_value="0.0, 0.0" duration="0.01" end_mode="stop"/>

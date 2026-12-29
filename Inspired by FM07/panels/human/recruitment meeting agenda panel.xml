@@ -1,0 +1,81 @@
+<panel width="850">
+	<layout class="stick_to_sides_attachment" alignment="vertical" />
+	<layout class="centre_in_parent_attachment" alignment="horizontal" />
+
+	<list id="draw_order">
+		<record entity_layout_id="at02" />
+		<record entity_layout_id="at00" />
+		<record entity_layout_id="at01" />
+	</list>
+	<list id="properties_to_forward">
+		<record target="paRN">
+			<string id="get_property" value="titl"/>
+			<string id="set_property" value="titl"/>
+		</record>
+	</list>
+	<record id="subpanel_data">
+		<record id="gp00">
+			<list id="main_entities" />
+			<list id="states_data">
+				<record class="container" id="st00" file="human/recruitment meeting agenda panel_layout" />
+			</list>
+		</record>
+	</record>
+	<widget class="spacer" id="main">
+		<boolean id="exclude_from_find" value="true" />
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+	</widget>
+	<widget class="spacer" id="fmin" embed_in_frame="true">
+		<boolean id="exclude_from_find" value="true" />
+		<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+	</widget>
+	<container class="main_contrast_box" appearance="boxes/custom/touchline/meeting card titled/paper" entity_layout_id="at02" id="paRN" auto_size="horizontal" navigation_container="true">
+		<translation id="title" translation_id="509176" type="use" value="Meeting Agenda[COMMENT: AREA: Recruitment meeting; FR-BN: 32765; NOTE: Recruitment meeting agenda panel title]" />
+		<layout class="stick_to_object_attachment" id="align_top" offset="20" get_side="top" set_side="top" target="main" />
+		<layout class="stick_to_object_attachment" id="align_bottom" offset="-20" get_side="bottom" set_side="bottom" target="main" />
+		<layout class="stick_to_object_attachment" id="align_left" offset="20" get_side="left" set_side="left" move_side="true" target="main" />
+		<layout class="stick_to_object_attachment" id="group_align_right" offset="5" get_side="right" set_side="right" use_own_content_rectangle="true" use_children_to_size="true" target="at01" />
+		<widget class="spacer" id="main">
+			<boolean id="exclude_from_find" value="true" />
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+		</widget>
+		<widget class="spacer" id="fmin" embed_in_frame="true">
+			<boolean id="exclude_from_find" value="true" />
+			<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+		</widget>
+		<container class="pitch_with_tactics" entity_layout_id="at00" id="tact" width="250" name="pitch"  player_icon_file="tactics/tactics icon basic recruitment meeting" pitch_line_colour="faded text" navigation_container="true">
+			<boolean id="vertical" value="true" />
+			<boolean id="pitch_draw_grass" value="false" />
+			<boolean id="draw_analysis_overlay" value="false" />
+			<boolean id="pitch_is_read_only" value="true" />
+			<string id="pitch_alignment" value="can_scale" />
+			<string id="icon_flags" value="show_name, use_player_kits_back, drop_initial_if_possible, show_selection_image, show_number, show_role_duty_labels, dont_fade_icons" player_icon_file="tactics/tactics icon basic recruitment meeting" />
+			<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="top" set_side="top" target="main" />
+			<layout class="stick_to_object_attachment" id="align_bottom" offset="-20" get_side="bottom" set_side="bottom" target="main" />
+			<layout class="stick_to_object_attachment" id="align_left" offset="10" get_side="left" set_side="left" move_side="true" target="main" />
+		</container>
+		<container class="smart_scrolling_box" entity_layout_id="at01" id="scBX" file="none" width="510" sub_group_id="gp00" name="scrolling box">
+			<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="top" set_side="top" target="main" />
+			<layout class="stick_to_object_attachment" id="align_bottom" offset="-20" get_side="bottom" set_side="bottom" target="main" />
+			<layout class="stick_to_object_attachment" id="align_left" offset="20" get_side="right" set_side="left" move_side="true" target="at00" />
+			<container>
+				<layout class="fit_children_attachment" alignment="vertical,extend" offset="0" gap="0" />
+				<widget class="spacer" id="main" auto_size="12">
+					<boolean id="exclude_from_find" value="true" />
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+				</widget>
+				<widget class="spacer" id="fmin" embed_in_frame="true">
+					<boolean id="exclude_from_find" value="true" />
+					<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+				</widget>
+				<container id="avac" entity_layout_id="at00">
+					<layout class="fit_children_attachment" alignment="vertical,extend" offset="0" gap="0" />
+					<attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_alignment="horizontal" />
+					<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" move_side="true" target="main" />
+					<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main" />
+					<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main" />
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

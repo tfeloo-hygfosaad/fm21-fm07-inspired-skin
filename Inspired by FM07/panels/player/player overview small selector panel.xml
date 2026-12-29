@@ -1,0 +1,65 @@
+<panel navigation_container="true">
+    <container id="SUBP">
+        <layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+    </container>
+
+    <widget class="popup_button" id="popv" auto_size="horizontal" height="20" click_event="msis"
+            appearance="buttons/custom/customise panel/button" fixed="true">
+        <layout class="stick_to_sides_attachment" alignment="right" inset="4"/><layout class="stick_to_sides_attachment" alignment="top" inset="1"/>
+    </widget>
+
+
+    <widget file="player/touchline card analyser" id="paAn" class="client_object_viewer_xml_panel"
+            late_loading="true">
+        <translation id="title" translation_id="334971" type="use"
+                     value="Attribute Analysis[COMMENT: player overview; title for a panel showing an attribute analyisis diagram]"/>
+    </widget>
+
+    <widget class="player_scout_reports_panel" id="pscR" file="player/comparison" late_loading="true">
+        <translation id="title" translation_id="248428" type="use" value="Comparison"/>
+    </widget>
+
+
+    <widget class="client_object_viewer_xml_panel" file="widgets/client object progress graph" section="Pgrg" id="Pgrg"
+            late_loading="true">
+        <translation id="title" translation_id="289978" type="use"
+                     value="Progress[COMMENT:person screen; achievements section; heading for achievements panel - cup progress]"/>
+    </widget>
+
+    <widget class="player_transfer_information_small_panel" id="ptri" late_loading="true">
+        <translation id="title" translation_id="227953" type="use" value="Transfer Status"/>
+    </widget>
+
+    <widget class="person_happiness_panel" file="person/person happiness profile plans" id="Ppla" late_loading="true">
+        <translation id="title" translation_id="365298" type="use"
+                     value="Plans[COMMENT: FR 512; person happiness panel; title for person future plans section]"/>
+    </widget>
+    <widget class="person_chemistry_relationship_panel" file="person/person playing time pathway profile" id="PPtp"
+            late_loading="true" valid_for_international_managers_other_team="false"
+            valid_for_other_team_managers="false" valid_for_unemployed_managers="false">
+        <translation id="title" translation_id="491902" type="use"
+                     value="Playing Time Pathway[COMMENT: AREA: Splash Screen; SUB-AREA: What's New; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: splash screen indicating what's new in this version of the game]"/>
+    </widget>
+    <widget class="player_form_summary_panel" id="Pfor" file="player/player form summary panel profile"
+            late_loading="true">
+        <translation id="title" translation_id="348167" type="use" value="Last 5 Games"/>
+    </widget>
+    <widget class="player_contract_panel" id="pcon" file="player/player contract small" late_loading="true">
+        <translation id="title" translation_id="230163" type="use" value="Contract"/>
+    </widget>
+    <widget class="player_history_achievements_panel" id="pac1" file="player/player history achievements small"
+            late_loading="true">
+        <translation id="title" translation_id="435775" type="use"
+                     value="Career Milestones[COMMENT: was previously ID 329749 Career Achievements, rewording as it's a better term for the content on the screen]"/>
+    </widget>
+    <widget class="playing_history_summary_panel" file="player/playing history summary small" id="Pcrs"
+            late_loading="true">
+        <translation id="title" translation_id="247605" type="use" value="Career Stats"/>
+    </widget>
+    <widget class="player_availability_panel" file="player/kojuro/player availability" id="pavl" late_loading="true">
+        <translation id="title" translation_id="227764" type="use" value="Player Status"/>
+    </widget>
+
+
+</panel>

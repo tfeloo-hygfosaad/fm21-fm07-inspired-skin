@@ -1,0 +1,44 @@
+<!-- one briefing topic: heading bar over a dark body -->
+<panel>
+
+	<list id="properties_to_forward">
+		<record get_property="titl" set_property="text" target="titl"/>
+		<record get_property="icon" set_property="icon" target="titl"/>
+		<record get_property="description" set_property="text" target="desc"/>
+	</list>
+
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+		<container>
+			<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+			<container height="25">
+				<attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/>
+				<widget class="icon_button" id="titl" icon_alignment="left" show_button_appearance="false" alignment="left,centre_y" font="title" colour="text"/>
+			</container>
+			<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="32">
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+				<widget class="text" id="desc" auto_size="vertical" alignment="left">
+					<layout class="centre_in_parent_attachment" alignment="vertical"/>
+				</widget>
+			</container>
+			<widget class="table" id="conX" mode="fill_rows" layout="-1,30" fixed_size_rows="true" auto_size_rows="false" row_height="24" row_spacing="0" auto_size="vertical">
+				<list id="column_table_properties">
+					<record indx="0"><integer id="left" value="10"/></record>
+					<record indx="1"><integer id="right" value="10"/></record>
+				</list>
+			</widget>
+			<widget class="table" id="pMat" mode="fill_rows" layout="-1,20,20,20,30" fixed_size_rows="true" auto_size_rows="false" row_height="24" row_spacing="0" auto_size="vertical">
+				<list id="column_table_properties">
+					<record indx="0"><integer id="left" value="10"/></record>
+					<record indx="4"><integer id="right" value="10"/></record>
+				</list>
+			</widget>
+			<container class="scrolling_box">
+				<container id="itCn">
+					<attachment_group class="vertical_arrange_autosize" vertical_alignment="top" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0"/>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

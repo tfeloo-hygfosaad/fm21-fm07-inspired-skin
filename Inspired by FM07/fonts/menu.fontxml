@@ -1,0 +1,16 @@
+<!-- no shadow on purpose: the shadow ignores the fade when a menu opens and shows as black text -->
+<record>
+	<string id="file_name" value="TouchlineSans-Bold.ttf"/>
+	<real id="font_size_small" value="9" />
+	<real id="font_size_normal" value="10" />
+	<real id="font_size_large" value="12" />
+	<real id="extra_height" value="2" />
+	<colour id="fill_colour" name="text"/>
+	<list id="styles">
+		<record style="plain" boldness="0"/>
+		<record style="very_light_bold" boldness="0"/>
+		<record style="light_bold" boldness="0"/>
+		<record style="semi_bold" file_name="TouchlineSans-Bold.ttf" boldness="0"/>
+		<record style="bold" file_name="TouchlineSans-Bold.ttf" boldness="0"/>
+	</list>
+</record>

@@ -1,0 +1,92 @@
+<!-- private chats, press conferences, board and team meetings; laid out like match/match day header panel.xml -->
+<panel height="101">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<boolean id="should_force_refresh" value="true"/>
+	<animation class="translate_animation" start_value="0, -1" end_value="0, 0" duration="0.2" delay="0" end_mode="hold_end" tween="ease_out_4" coord_mode="relative_to_target" trigger_id="hidden" trigger_start="false" trigger_end="true" no_clipping="true"/>
+	<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="picture" file="boxes/custom/touchline/header curve/grass" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></widget><widget class="picture" file="boxes/custom/touchline/header curve/body" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false" red_replacement="primary"><record id="object_property"><list id="get_properties"><record get_property="tbcl" set_property="rrep"/></list></record></widget></container>
+	<container navigation_container="true">
+		
+		<widget class="picture" file="boxes/custom/touchline/header curve/gloss" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></widget>
+		<widget class="picture" file="boxes/custom/touchline/header curve/bar" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></widget>
+		<widget class="picture" file="boxes/custom/touchline/header curve/line" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false" red_replacement="secondary"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/><record id="object_property"><list id="get_properties"><record get_property="ttcl" set_property="rrep"/></list></record></widget>
+		<container height="49"><layout class="stick_to_sides_attachment" alignment="top" inset="18"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="290"/>
+			<layout class="arrange_vertical_attachment" alignment="middle" offset="0" gap="2"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<widget class="text" id="titl" font="fonts/touchline heading" size="20" colour="secondary" alignment="centre" height="27"><record id="object_property"><list id="get_properties"><record get_property="ttcl" set_property="colr"/></list></record><attachment class="test_multiple_globals_attachment" default_value="false"><list id="get_properties"><record get_property="section" test_mode="equal" value="TeMt" skip_if_null="false"/><record get_property="section" test_mode="equal" comparison_mode="or" value="TeMS" skip_if_null="false"/></list><integer id="set_property" value="hidn"/></attachment></widget><widget class="text" id="tcTM" font="fonts/touchline heading" size="20" colour="secondary" alignment="centre" height="27"><record id="object_property"><list id="get_properties"><record get_property="ttcl" set_property="colr"/></list></record><translation id="text" translation_id="319626" type="use" value="Team Meeting"/><attachment class="test_multiple_globals_attachment" default_value="false"><list id="get_properties"><record get_property="section" test_mode="equal" value="TeMt" skip_if_null="false"/><record get_property="section" test_mode="equal" comparison_mode="or" value="TeMS" skip_if_null="false"/></list><integer id="set_property" value="Shwn"/></attachment></widget><container height="20"><!-- only press conferences have a second line --><attachment class="test_global_attachment" get_property="section" mode="not_equal" value="PprC" set_property="hidn"/><container><layout class="centre_in_parent_attachment" alignment="all" offset="0"/><layout class="fit_children_attachment" alignment="all" offset="0"/><container id="AttB">
+                    <attachment_group class="horizontal_arrange_autosize_all" />
+
+                    <widget class="text" id="AttL" size="xsmall" font="fonts/touchline heading small" colour="secondary" auto_size="all"><record id="object_property"><list id="get_properties"><record get_property="ttcl" set_property="colr"/></list></record>
+                        <translation id="text" translation_id="515043" type="use" value="Attendance[COMMENT: AREA: Press Conference Panel; SUB-AREA: Header section; FR-BN: 32571; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title of section indicating number of journalists in attendance]" />
+                    </widget>
+                    <widget class="text" id="Matt" size="xsmall" font="fonts/touchline heading small" auto_size="all" colour="secondary"><record id="object_property"><list id="get_properties"><record get_property="ttcl" set_property="colr"/></list></record>
+                        <attachment class="get_global_attachment" get_property="PCat" set_property="text" />
+                    </widget>
+                </container></container></container>
+		</container>
+		<container height="28"><layout class="stick_to_sides_attachment" alignment="bottom" inset="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="150"/>
+			<layout class="arrange_horizontal_attachment" alignment="left" offset="506" gap="4"/>
+			<layout class="centre_in_parent_attachment" alignment="vertical" offset="0" apply_to_children="true"/>
+			<container width="170" height="26"><!-- greyed Continue fills whatever the real button leaves free: everything when it is hidden, nothing when it shows --><layout class="arrange_horizontal_attachment" alignment="left,extend" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="icon_button" id="nxbt" appearance="buttons/custom/touchline/centred/continue/button" controller_button="right_trigger" alignment="centre" secondary_icon_enabled="false" secondary_icon_alignment="centre_right, centre_y" height="26" width="170" icon_enabled="false" multiline="false">
+                <record id="secondary_icon_properties" red_replacement="fg" />
+            </widget><widget class="icon_button" appearance="buttons/custom/touchline/centred/continue/button" alignment="centre" height="26" disabled="true" icon_enabled="false" secondary_icon_enabled="false" multiline="false"><translation id="text" translation_id="243222" type="use" value="Continue"/></widget></container><container width="16" height="10"/><widget class="screen_history_button" id="back" fixed="true" width="26" appearance="buttons/custom/touchline/centred/back/button" icon_alignment="centre" gamepad_icon_alignment="top,centre_x" height="26">
+				<attachment class="get_global_attachment" get_property="hnpt" set_property="itms" />
+				<record id="click_event" event_id="GOTO" event_target="brow" scin="-3" />
+				<string id="controller_button" value="left_shoulder" />
+				<attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+			</widget><container width="20" height="10"/><widget class="screen_history_button" id="forw" fixed="true" width="26" appearance="buttons/custom/touchline/centred/next/button" icon_alignment="centre" gamepad_icon_alignment="top,centre_x" height="26">
+				<attachment class="get_global_attachment" get_property="hnit" set_property="itms" />
+				<record id="click_event" event_id="GOTO" event_target="brow" scin="-2" />
+				<string id="controller_button" value="right_shoulder" />
+				<attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+			</widget><container width="36" height="10"/><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="popup_button" id="tcMg" fixed="true" appearance="buttons/custom/touchline/centred/manager/button" height="25" disable_wheel="true" secondary_icon_enabled="false" auto_size="horizontal" alignment="left,centre_y"><string id="text" value="Manager"/><attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+<record id="items" fixed="true"><flags id="event_target" value="scrC"/><list id="items"><record><translation id="text" translation_id="452630" type="use" value="Homepage"/><flags id="event_id" value="GCMH"/><flags id="event_target" value="glob"/></record><record><translation id="text" translation_id="292811" type="use" value="Inbox"/><flags id="event_id" value="INBX"/><flags id="event_target" value="scrC"/></record><record><translation id="text" translation_id="242285" type="use" value="Schedule"/><flags id="event_id" value="sFIX"/><flags id="event_target" value="scrC"/></record><record id="----"/><record><translation id="text" translation_id="365175" type="use" value="Change Manager"/><flags id="event_id" value="CPLR"/><flags id="event_target" value="glob"/></record><record><translation id="text" translation_id="295849" type="use" value="Add New Manager"/><flags id="event_id" value="ADDM"/><flags id="event_target" value="glob"/></record><record id="----"/><record><translation id="text" translation_id="247121" type="use" value="Game Status"/><flags id="event_id" value="STAT"/><flags id="event_target" value="scrC"/></record></list></record>
+<attachment class="test_multiple_globals_attachment" default_value="true">
+					<list id="get_properties">
+						<record get_property="gset" test_mode="equal" value="false" />
+						<record get_property="iVMg" test_mode="equal" comparison_mode="or" value="true" />
+					</list>
+					<integer id="set_property" value="hidn" />
+				</attachment></widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="popup_button" id="ChMN" secondary_icon_enabled="false" appearance="buttons/custom/touchline/centred/manager/button" disable_wheel="true" height="25" auto_size="horizontal" text="-" alignment="left,centre_y">
+				<event id="click_notification_event" event_id="FM" item="NULL" />
+				<event id="menu_layout_notification_event" event_id="mlne" event_target="ChMN" />
+				<attachment class="get_global_attachment" get_property="Hmen" set_property="itms" />
+				<attachment class="get_global_attachment" get_property="HmeV" set_property="Shwn" skip_if_null="false" />
+				<attachment class="get_global_attachment" get_property="HmeD" set_property="disa" skip_if_null="false" />
+				<attachment class="get_global_attachment" get_property="CHum" set_property="slct" />
+				<attachment class="test_screen_size_attachment">
+					<list id="properties">
+						<record>
+							<flags id="alignment" value="horizontal" />
+							<integer id="min_value" value="1280" />
+							<integer id="max_value" value="10000" />
+							<symbol id="set_property" value="auto_size_maximum_width" />
+							<integer id="true_value" value="400" />
+							<integer id="false_value" value="65" />
+						</record>
+					</list>
+				</attachment>
+			</widget><widget class="world_popup_button" id="wrld" height="25" appearance="buttons/custom/touchline/centred/world/button" secondary_icon_enabled="false" alignment="left,centre_y" auto_size="horizontal"><translation id="text" translation_id="227362" type="use" value="World"/><attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+				<attachment class="test_multiple_globals_attachment" default_value="true">
+					<list id="get_properties">
+						<record get_property="gset" test_mode="equal" value="false" />
+						<record get_property="iVMg" test_mode="equal" comparison_mode="or" value="true" />
+					</list>
+					<integer id="set_property" value="hidn" />
+				</attachment>
+			</widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="icon_button" appearance="buttons/custom/touchline/centred/help/button" disabled="true" height="25" auto_size="horizontal" alignment="left,centre_y"><translation id="text" translation_id="466619" type="use" value="Help[COMMENT: Help button on titlebar]"/></widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="popup_button" id="fmst" fixed="true" appearance="buttons/custom/touchline/centred/options/button" height="25" disable_wheel="true" secondary_icon_enabled="false" controller_button="select_button" auto_size="horizontal" alignment="left,centre_y"><translation id="text" translation_id="292829" type="use" value="Options[COMMENT: menubar game options button]"/>
+				<event id="click_notification_event" event_id="FM" item="NULL" />
+				<event id="menu_layout_notification_event" event_id="mlne" event_target="fmst" />
+				<record id="items" file="menus/game" />
+				<translation id="hint" translation_id="292829" type="use" value="Options[COMMENT: menubar game options button]" />
+			</widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/>
+		</container>
+		<container height="50"><layout class="stick_to_sides_attachment" alignment="top" inset="10"/><layout class="stick_to_sides_attachment" alignment="right" inset="10"/>
+			<attachment_group class="horizontal_arrange_autosize" horizontal_alignment="centre_x, centre_y" vertical_alignment="vertical" horizontal_offset="0"/>
+			<widget class="percentage_pie_chart" id="QuRP" value_colour="bg darker" filler_colour="fg" is_donut_chart="true" layout="-6, -3, -1" height="30" width="30" /><widget class="text" id="QuRT" font="label" colour="white" alignment="left, centre_y" width="80" size="small" multiline="true" /><widget class="spacer" width="5"/><widget class="icon_button" id="FBib" click_event="ToVs" font="fonts/touchline heading" size="large" colour="white" width="220" height="50" alignment="centre_x, centre_y" show_button_appearance="false" icon_enabled="false" secondary_icon_enabled="true" secondary_icon="icons/16px/minus" secondary_icon_alignment="centre_x, centre_y" hidden="true" />
+		</container>
+		<container width="260" height="44"><layout class="stick_to_sides_attachment" alignment="top" inset="12"/><layout class="stick_to_sides_attachment" alignment="left" inset="10"/><widget class="interaction_room_atmosphere_widget" id="Matm">
+            <layout class="stick_to_sides_attachment" alignment="vertical" inset="5" />
+            <layout class="centre_in_parent_attachment" alignment="horizontal" />
+        </widget></container>
+	</container>
+</panel>

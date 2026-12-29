@@ -1,0 +1,9 @@
+<panel>
+	<layout class="fit_children_attachment" alignment="vertical,fill" offset="0"/>
+	<layout class="stick_to_sides_attachment" alignment="horizontal,top" inset="0" apply_to_children="true"/>
+	<widget class="label" id="nopm" font="fonts/menu" alignment="left,top" hidden="true"/>
+	<widget class="table" id="pref" mode="fill_rows,stripe_rows" layout="-1" auto_size_rows="true" fixed_size_rows="false" auto_size="vertical">
+		<list id="column_widget_properties"><record index="0" font="fonts/menu" alignment="left,centre_y" auto_size="vertical" size="small" colour="text"/></list>
+		<list id="column_table_properties"><record indx="0" left="8" top="3" sort_disabled="true"/></list>
+	</widget>
+</panel>

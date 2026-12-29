@@ -1,0 +1,95 @@
+<panel>
+	<!-- the Continue screen's window with arrows. Opened by the game from the date in the footer -->
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+
+	<!-- The game opens this in a frame (mpup, with a box ncpp) fixed at 400 high at the bottom of the screen. Ask the frame to be a screen high and its box to be invisible; the window is centred in it.
+	     Asked at the start, and once more by two animations that move nothing: the second makes the frame place itself again -->
+	<attachment class="event_relay_attachment" event_id="init"><record id="action_event"><flags id="event_id" value="SETP"/><flags id="event_target" value="mpup"/><flags id="id" value="amnh"/><integer id="value" value="1152"/></record></attachment>
+	<attachment class="event_relay_attachment" event_id="init"><record id="action_event"><flags id="event_id" value="SETP"/><flags id="event_target" value="ncpp"/><flags id="id" value="aprn"/><string id="value" value="boxes/custom/touchline/nothing/paper"/></record></attachment>
+	<attachment class="event_relay_attachment" event_id="layout"><record id="action_event"><flags id="event_id" value="SETP"/><flags id="event_target" value="mpup"/><flags id="id" value="amnh"/><integer id="value" value="1152"/></record></attachment>
+	<attachment class="event_relay_attachment" event_id="layout"><record id="action_event"><flags id="event_id" value="SETP"/><flags id="event_target" value="ncpp"/><flags id="id" value="aprn"/><string id="value" value="boxes/custom/touchline/nothing/paper"/></record></attachment>
+	<container width="1" height="1" wants_mouse_events="false">
+		<container width="1" height="1"><animation class="translate_animation" start_value="0,0" end_value="0,0" duration="0.01" end_mode="hold_end" apply_to_mouse="false"><record id="finished_event"><flags id="event_id" value="SETP"/><flags id="event_target" value="mpup"/><flags id="id" value="amnh"/><integer id="value" value="1152"/></record></animation></container>
+		<container width="1" height="1"><animation class="translate_animation" start_value="0,0" end_value="0,0" duration="0.03" end_mode="hold_end" apply_to_mouse="false"><record id="finished_event"><flags id="event_id" value="layo"/><flags id="event_target" value="mpup"/></record></animation></container>
+	</container>
+
+	<!-- a click beside the window closes it -->
+	<widget class="button" show_button_appearance="false" click_event="mcan" navigation_focus_target="false"/>
+
+	<container wants_mouse_events="false">
+	<container width="1648" height="710"><layout class="centre_in_parent_attachment" alignment="all" offset="0"/>
+		<widget class="main_box" appearance="boxes/custom/touchline/processing/window/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></widget>
+
+		<!-- 8 columns of 200, as in the original file: today stays on the left, the other 7 show a strip of 15 days that rolls as a whole.
+		     The strip starts one column to the left, out of sight, because the game adds and removes days at its two ends -->
+		<container id="popH"><layout class="stick_to_sides_attachment" alignment="all" inset="116,24,14,24"/>
+			<container width="200"><layout class="stick_to_sides_attachment" alignment="vertical" inset="0"/><layout class="stick_to_sides_attachment" alignment="left" inset="0"/>
+				<widget class="calendar_popup_day_panel" id="toad" show_no_events_label="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+					<colour id="normal_fixture_colour" red="78" green="88" blue="146" alpha="150"/>
+					<colour id="youth_fixture_colour" red="255" green="255" blue="255" alpha="0"/>
+				</widget>
+			</container>
+			<container><layout class="stick_to_sides_attachment" alignment="all" inset="0,200,0,0"/>
+			<container id="cald" ignore_error_detection="true"><layout class="stick_to_sides_attachment" alignment="all" inset="0,-200,0,-200"/>
+				<attachment_group class="horizontal_arrange" horizontal_alignment="left" horizontal_offset="0" horizontal_gap="0" vertical_inset="0"/>
+				<record id="default_properties" width="200" show_no_events_label="false">
+					<colour id="normal_fixture_colour" red="78" green="88" blue="146" alpha="150"/>
+					<colour id="youth_fixture_colour" red="255" green="255" blue="255" alpha="0"/>
+					<list id="animations">
+						<record class="position_animation" duration="0.15"/>
+					</list>
+				</record>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+				<widget class="calendar_popup_day_panel"/>
+			</container>
+			</container>
+		</container>
+
+		<!-- heading; opens the Calendar page -->
+		<container><layout class="stick_to_sides_attachment" alignment="all" inset="0,16,676,16"/>
+			<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="0"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+			<widget class="link_button_panel_title" id="calL" font="fonts/touchline heading" size="large" colour="selection" alignment="left,centre_y" auto_size="horizontal">
+				<translation id="text" translation_id="258189" type="use" value="Calendar[COMMENT: manager section heading]" />
+			</widget>
+		</container>
+
+		<!-- next match on the left, buttons on the right -->
+		<container><layout class="stick_to_sides_attachment" alignment="all" inset="40,24,600,24"/>
+			<container><layout class="stick_to_sides_attachment" alignment="all" inset="0,0,0,520"/>
+				<layout class="arrange_horizontal_attachment" alignment="left" offset="6" gap="6"/>
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+				<widget class="text" id="dayA" size="large" auto_size="horizontal" colour="white" alignment="left,centre_y"/>
+				<widget class="text" id="verS" size="large" auto_size="horizontal" colour="white" alignment="left,centre_y"/>
+				<widget class="text" id="comN" size="large" auto_size="horizontal" colour="white" alignment="left,centre_y"/>
+			</container>
+			<container navigation_container="true" default_focus="true" width="500"><layout class="stick_to_sides_attachment" alignment="right" inset="0"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0"/>
+				<layout class="arrange_horizontal_attachment" alignment="right" offset="0" gap="6"/>
+				<layout class="centre_in_parent_attachment" alignment="vertical" offset="0" apply_to_children="true"/>
+				<widget class="button" id="nxMt" click_event="next" height="30" auto_size="horizontal">
+					<translation id="text" translation_id="247353" type="use" value="Next Match" />
+				</widget>
+				<widget class="button" id="rsBt" click_event="rseT" height="30" auto_size="horizontal">
+					<translation id="text" translation_id="330706" type="use" value="Today[COMMENT: Deadline option on transfer offer screen]" />
+				</widget>
+				<widget class="icon_button" id="lEft" click_event="navL" appearance="buttons/standard/normal/button" icon="icons/16px/left" icon_alignment="centre" width="35" height="30"/>
+				<widget class="icon_button" id="rIghT" click_event="navR" appearance="buttons/standard/normal/button" icon="icons/16px/right" icon_alignment="centre" width="35" height="30"/>
+			</container>
+		</container>
+		<widget class="horizontal_divider" red_replacement="touchline printer line"><layout class="stick_to_sides_attachment" alignment="horizontal" inset="24"/><layout class="stick_to_sides_attachment" alignment="top" inset="113"/></widget>
+	</container>
+	</container>
+</panel>

@@ -1,0 +1,29 @@
+<panel>
+	<list id="properties_to_forward">
+		<record get_property="mtpd" set_property="prop" target="mtpa"/>
+	</list>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="background" file="backgrounds/default" id="tcBg"/>
+	<container>
+		<attachment_group class="vertical_arrange" vertical_alignment="top,extend"/>
+		<container height="30" navigation_container="true" default_focus="true">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<widget class="main_box" appearance="boxes/custom/touchline/page bar/paper"/>
+			<container>
+				<attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="8" vertical_inset="1"/>
+				<container class="sections_menu_strip" id="seST"/>
+				<widget class="match_tactics_toggle_button" id="togg"/>
+			</container>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<widget class="main_box" appearance="boxes/custom/touchline/page frame/paper"/>
+			<container>
+				<layout class="stick_to_sides_attachment" alignment="all" inset="4" apply_to_children="true"/>
+				<container id="mtpa">
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

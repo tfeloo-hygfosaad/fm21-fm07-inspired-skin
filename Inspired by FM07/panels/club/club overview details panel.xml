@@ -1,0 +1,367 @@
+<panel>
+    <attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0"
+                      horizontal_inset="0"/>
+    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+    <!--stadium pic-->
+
+
+    <container class="scrolling_box">
+        <container>
+            <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="10"/>
+            <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="10"/>
+            <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+            <container height="150" priority="2">
+                <layout class="arrange_horizontal_attachment" alignment="fill" offset="0"/>
+                <layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true" gap="0"/>
+
+                <!--logo-->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="2"/>
+                    <layout class="arrange_vertical_attachment" alignment="bottom" offset="0" gap="2"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="object_portrait_picture" id="pict" height="115" scale_picture="true">
+                        <boolean id="keep_aspect_ratio" value="true"/>
+                        <flags id="image_alignment" value="centre"/>
+                        <record id="object_property">
+                            <integer id="get_property" value="objt"/>
+                            <integer id="set_property" value="objt"/>
+                        </record>
+                    </widget>
+                </container>
+
+                <!--division logo-->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="2"/>
+                    <layout class="arrange_vertical_attachment" alignment="bottom" offset="0" gap="2"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="object_portrait_picture" id="lepi" height="115" width="125">
+                        <layout class="stick_to_sides_attachment" alignment="left" inset="0"/>
+                        <boolean id="scale_picture" value="true"/>
+                        <boolean id="keep_aspect_ratio" value="true"/>
+                        <flags id="image_alignment" value="centre"/>
+
+                        <record id="object_property">
+                            <integer id="get_property" value="Cdiv"/>
+                            <integer id="set_property" value="objt"/>
+                        </record>
+                    </widget>
+                </container>
+
+            </container>
+
+            <!--Name-->
+            <container height="30" priority="4">
+                <layout class="arrange_vertical_attachment" alignment="fill" offset="0" gap="0"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+                <widget class="text" font="title" colour="text" multiline="true" id="titl" size="15"
+                        alignment="centre_x,centre_y">
+                    <record id="object_property">
+                        <integer id="get_property" value="titl"/>
+                    </record>
+                </widget>
+            </container>
+
+            <widget class="picture" file="dividers/standard/horizontal/line" height="1" image_alignment="centre"/>
+
+            <container height="50" priority="2">
+                <layout class="arrange_horizontal_attachment" layout="-1,-1,-1" alignment="fill" offset="0"/>
+                <layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true" gap="0"/>
+
+                <!-- Current League Position -->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="2"/>
+                    <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="2"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+                    <widget class="division_position_button" id="Tpos" alignment="centre_x, centre_y,can_scale"
+                            size="20" font="text" style="light_bold" auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="Tpos"/>
+                        </record>
+                    </widget>
+                </container>
+
+                <!--reputation-->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="2"/>
+                    <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="2"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="label" id="CrsL" spec="text,bold" size="9" font="title" colour="basegreen"
+                            alignment="centre_x,top,can_scale" auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="Crsc"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+
+
+                    <widget class="stars_range_strip" id="creS" height="20" alignment="centre">
+                        <layout class="centre_in_parent_attachment" alignment="horizontal"/>
+                        <record id="object_property">
+                            <integer id="get_property" value="Csta"/>
+                        </record>
+                    </widget>
+
+                    <widget class="reputation_label" id="CrsV" spec="text,large,bold" size="10"
+                            alignment="centre_x,bottom,can_scale" colour="white" font="value" mode="1"
+                            auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="Crsc"/>
+                        </record>
+                    </widget>
+
+
+                </container>
+
+                <!-- Nation Logo-->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="2"/>
+                    <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="2"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+                    <widget class="Object_portrait_picture" id="CnaG" height="50" width="50" scale_picture="true"
+                            image_alignment="centre">
+                        <record id="object_property">
+                            <integer id="get_property" value="Cnat"/>
+                            <integer id="set_property" value="objt"/>
+                        </record>
+                    </widget>
+                </container>
+
+            </container>
+
+            <widget class="picture" file="dividers/standard/horizontal/line" height="1" image_alignment="centre"/>
+
+            <container class="bordered_box" height="50">
+                <layout class="arrange_horizontal_attachment" alignment="fill" layout="-1,-1" offset="0"/>
+                <layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true" gap="0"/>
+
+                <!--year founded-->
+                <container class="vertical_label_value_pair" value_widget="yrfd" label_widget="yrfL" height="80">
+
+
+                    <widget class="label" id="yrfL" spec="text,bold" size="9" colour="basegreen" font="title">
+                        <record id="object_property">
+                            <integer id="get_property" value="Cyfn"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+
+                    <widget class="dashed_number_label" id="yrfd" spec="text,large,bold" font="value" size="10"
+                            colour="white">
+                        <boolean id="NumF" value="0"/>
+                        <record id="object_property">
+                            <integer id="get_property" value="Cyfn"/>
+                        </record>
+                    </widget>
+
+                </container>
+
+                <!--professional status-->
+                <container class="vertical_label_value_pair" value_widget="pros" label_widget="proL">
+
+                    <widget class="label" id="proL" spec="text,bold" size="9" colour="basegreen" font="title">
+                        <record id="object_property">
+                            <integer id="get_property" value="Cprs"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+
+                    <widget class="professional_status_label" spec="text,bold" font="value" size="10" id="pros"
+                            colour="white">
+                        <record id="object_property">
+                            <integer id="get_property" value="Cprs"/>
+                        </record>
+                    </widget>
+
+                </container>
+
+            </container>
+
+            <widget class="picture" file="dividers/standard/horizontal/line" height="1" image_alignment="centre"/>
+
+            <container height="60" priority="5">
+                <layout class="arrange_horizontal_attachment" alignment="fill" layout="-1,-1" offset="0"/>
+                <layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"
+                        gap="0"/>
+
+                <!--youth facilities-->
+                <container>
+                    <layout class="arrange_vertical_attachment" alignment="bottom" offset="0" gap="1"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="label" id="TytL" spec="text,bold" size="9" font="title" colour="basegreen"
+                            alignment="centre_x,top,can_scale" auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="TytS"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+
+
+                    <widget class="stars_range_strip" id="CfcSt" height="20" lrge="false" alignment="centre,can_scale">
+                        <layout class="centre_in_parent_attachment" alignment="horizontal"/>
+                        <record id="object_property">
+                            <integer id="get_property" value="Cfc*"/>
+                        </record>
+                    </widget>
+
+
+                    <widget class="youth_facilities_description_text" id="TytV" format="1" multiline="false"
+                            spec="text,large,bold" size="10" colour="white" font="value"
+                            alignment="centre_x,bottom,can_scale" mode="1" auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="TytS"/>
+                        </record>
+                    </widget>
+
+
+                </container>
+
+                <!--training facilities-->
+                <container>
+                    <layout class="arrange_vertical_attachment" alignment="bottom" offset="0" gap="1"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="label" id="TfcL" spec="text,bold" size="9" font="title" colour="basegreen"
+                            alignment="centre_x,top,can_scale" auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="TfcS"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+
+
+                    <widget class="stars_range_strip" id="CtfSt" height="20" lrge="false" alignment="centre">
+                        <layout class="centre_in_parent_attachment" alignment="horizontal"/>
+                        <record id="object_property">
+                            <integer id="get_property" value="Ctf*"/>
+                        </record>
+                    </widget>
+
+                    <widget class="training_facilities_description_text" id="TfcV" format="1" multiline="false"
+                            spec="text,large,bold" size="10" colour="white" font="value"
+                            alignment="centre_x,bottom,can_scale" mode="1" auto_size="vertical">
+                        <record id="object_property">
+                            <integer id="get_property" value="TfcS"/>
+                        </record>
+                    </widget>
+
+
+                </container>
+
+            </container>
+
+            <widget class="picture" file="dividers/standard/horizontal/line" height="1" image_alignment="centre"/>
+
+            <container class="bordered_box" height="50">
+                <layout class="arrange_horizontal_attachment" alignment="fill" layout="-1,-1,-1" offset="0"/>
+                <layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true" gap="0"/>
+
+                <!--finances-->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0"/>
+                    <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="label" id="CfiL" spec="text,bold" size="9" alignment="centre_x,bottom,can_scale"
+                            auto_size="vertical" font="title" colour="basegreen">
+                        <record id="object_property">
+                            <integer id="get_property" value="CfiD"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+                    <widget class="club_finances_description_text" id="CfiV" size="10"
+                            alignment="centre_x,top,can_scale" auto_size="vertical" font="value">
+                        <record id="object_property">
+                            <integer id="get_property" value="CfiD"/>
+                        </record>
+                    </widget>
+                </container>
+
+                <!--estimated value-->
+                <container>
+                    <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0"/>
+                    <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+
+                    <widget class="label" id="CovL" spec="text,bold" size="9" alignment="centre_x,bottom,can_scale"
+                            auto_size="vertical" font="title" colour="basegreen">
+                        <record id="object_property">
+                            <integer id="get_property" value="Covv"/>
+                            <boolean id="name" value="true"/>
+                        </record>
+                    </widget>
+                    <widget class="cash_cell" format="[%cash#1-short-roundtiny]" id="CovV" size="10"
+                            alignment="centre_x,top,can_scale" auto_size="vertical" font="value">
+                        <record id="object_property">
+                            <integer id="get_property" value="Covv"/>
+                        </record>
+                    </widget>
+                </container>
+
+            </container>
+
+            <widget class="picture" file="dividers/standard/horizontal/line" height="1" image_alignment="centre"/>
+
+            <!--legends-->
+            <container>
+                <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+                <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+                <widget class="label" id="TLeL" spec="text,bold" size="9" alignment="centre_x,top,can_scale"
+                        auto_size="vertical" font="title" colour="basegreen">
+                    <record id="object_property">
+                        <integer id="get_property" value="TLeg"/>
+                        <boolean id="name" value="true"/>
+                    </record>
+                </widget>
+                <widget class="person_list_text" id="TLeV" reason="false" alignment="centre_x,bottom" size="10"
+                        auto_size="vertical" font="value">
+                    <record id="object_property">
+                        <integer id="get_property" value="TLeg"/>
+                    </record>
+                </widget>
+            </container>
+
+            <widget class="picture" file="dividers/standard/horizontal/line" height="1" image_alignment="centre"/>
+
+            <!--icons-->
+            <container>
+                <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+                <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+                <widget class="label" id="CsvL" spec="text,bold" size="9" alignment="centre_x,top,can_scale"
+                        auto_size="vertical" font="title" colour="basegreen">
+                    <record id="object_property">
+                        <integer id="get_property" value="Csvp"/>
+                        <boolean id="name" value="true"/>
+                    </record>
+                </widget>
+                <widget class="person_list_text" id="CsvV" reason="false" alignment="centre_x,bottom" size="10"
+                        auto_size="vertical" font="value">
+                    <record id="object_property">
+                        <integer id="get_property" value="Csvp"/>
+                    </record>
+                </widget>
+            </container>
+
+        </container>
+
+
+    </container>
+
+
+</panel>

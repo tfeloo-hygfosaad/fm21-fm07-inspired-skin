@@ -1,0 +1,23 @@
+<record>
+	<!-- resource manager options -->
+
+	<!-- dont preload anything in this folder -->
+	<boolean id="preload" value="false"/>
+ 
+	<!-- make sure these don't get loaded by the SIGRAPHICS::IMAGE_RESOURCE class -->
+	<list id="supported_types">
+		<record type="Image" value="true" />
+	</list>
+
+	<!-- logo mappings -->
+	<!-- the following XML maps pictures inside this folder into other positions
+		 in the resource system, which allows this folder to be dropped into any
+		 place in the graphics folder and still have the game pick up the graphics
+		 files from the correct places
+	-->
+	
+	<list id="maps">
+	
+		<record from="none" to="graphics/pictures/stadium/none/stadium"/>
+	</list>
+</record>

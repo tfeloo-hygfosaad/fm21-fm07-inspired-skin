@@ -1,0 +1,6 @@
+<properties>
+	<record id="image_borders" left="8" right="18" top="2" bottom="2"/>
+	<record id="image_slices" left="8" right="14"/>
+	<record id="font_spec"><flags id="font" value="fonts/link_button"/><colour id="colour" name="link_button"/></record>
+	<colour id="red_replacement" name="link_button"/>
+</properties>

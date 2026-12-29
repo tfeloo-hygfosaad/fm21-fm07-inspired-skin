@@ -1,0 +1,4 @@
+<!-- touchline: divider under each sidebar link, as in FM07 -->
+<properties>
+	<record id="image_slices" left="4" right="4" top="3" bottom="4"/>
+</properties>

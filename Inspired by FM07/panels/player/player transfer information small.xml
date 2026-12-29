@@ -1,0 +1,32 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+	<boolean id="should_force_refresh" value="true" />
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<string id="skin_style" value="title link" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="left" inset="10" apply_to_children="true" />
+			<widget class="link_button" id="Ptin" section="Ptin" auto_size="horizontal" alignment="left,centre_y">
+				<translation id="text" translation_id="227953" type="use" value="Transfer Status" />
+			</widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container>
+				<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0" />
+				<container class="scrolling_box">
+					<container>
+						<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0" />
+						<widget class="transfer_status_label" id="trnc" format="1" auto_size="vertical" />
+						<widget class="loan_status_label" id="lonc" format="1" size="small" colour="faded text" auto_size="vertical" />
+						<widget class="label" id="ofop" auto_size="vertical" size="small" colour="faded text" />
+						<widget class="label" id="dofl" auto_size="vertical" size="small" colour="faded text" />
+					</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

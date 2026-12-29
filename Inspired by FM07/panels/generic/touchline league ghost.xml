@@ -1,0 +1,11 @@
+<!-- large logo of the club's first competition (its league); shown faintly behind the heading -->
+<panel>
+<container class="simple_data_list" id="tcGL" set_property="objt" alignment="horizontal" maximum_items="1" gap="0" width="166" height="166" wants_mouse_events="false">
+	<layout class="centre_in_parent_attachment" alignment="all" offset="0"/>
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+	<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="0"/>
+	<attachment class="test_setting_attachment" get_setting="show_badges" default_value="true" set_property="hidden"><boolean id="value" value="false"/></attachment>
+	<record id="object_property" get_property="CftC" set_property="valu"/>
+	<record id="widget_properties" class="object_portrait_picture" width="166" height="166" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre" wants_mouse_events="false"/>
+</container>
+</panel>

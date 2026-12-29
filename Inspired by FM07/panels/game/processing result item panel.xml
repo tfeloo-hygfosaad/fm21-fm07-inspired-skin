@@ -1,0 +1,19 @@
+<panel>
+	<layout class="fit_children_attachment" alignment="vertical" offset="0" gap="0"/>
+	<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0"/>
+	<container>
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0" />
+		<container>
+			<layout class="fit_children_attachment" alignment="vertical" offset="4" gap="0"/>
+			<layout class="arrange_horizontal_attachment" layout="-1" offset="10"/>
+			<container>
+				<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0" />
+				<layout class="stick_to_sides_attachment" alignment="top" inset="4"/>
+				<widget id="comp" class="text" font="title" alignment="left,centre_y" height="15" colour="faded text"/>
+				<widget id="text" class="text" style="semi_bold" colour="white" auto_size="vertical"/>
+				<widget id="stxt" class="text" multiline="true" colour="faded text" auto_size="vertical" size="small"/>
+			</container>
+		</container>
+		<widget class="horizontal_divider" red_replacement="touchline printer line"></widget>
+	</container>
+</panel>

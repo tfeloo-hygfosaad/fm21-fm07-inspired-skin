@@ -1,0 +1,21 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="left" inset="10" apply_to_children="true" />
+			<widget class="text" font="table_heading" colour="text" alignment="left,centre_y" auto_size="horizontal">
+				<translation id="text" translation_id="334971" type="use" value="Attribute Analysis" />
+			</widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container class="client_object_viewer_xml_panel" file="player/player attribute analyser panel">
+				<record id="object_property" get_property="objt" set_property="objt" />
+			</container>
+		</container>
+	</container>
+</panel>

@@ -1,0 +1,66 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0"/>
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+		<container height="23">
+			<string id="skin_style" value="title link"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="8" apply_to_children="true"/>
+			<widget class="text" font="table_heading" colour="text" alignment="left,centre_y" auto_size="horizontal"><string id="text" value="Pros and Cons"/></widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="5" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/>
+			<container><layout class="arrange_horizontal_attachment" alignment="fill" offset="0" gap="4" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<container class="bordered_box" appearance="boxes/custom/box_bg/paper" red_replacement="pro high">
+      <layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="1" />
+      <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+      
+      <container class="bordered_box" height="30" appearance="boxes/bordered/standard/paper" red_replacement="pro high">
+        <layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+
+        <widget class="label" style="bold" colour="white" alignment="centre" font="title">
+          <translation id="text" translation_id="361260" type="use" value="Pros[COMMENT: FR 8316 ]" />
+        </widget>
+      </container>
+
+      
+      <container class="scrolling_box">
+        <container id="mprT">
+          <layout class="arrange_vertical_attachment" alignment="top" />
+          <layout class="fit_children_attachment" alignment="vertical,fill" />
+          <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+          <integer id="size" value="25" />
+          <record id="default_properties" multiline="true" colour="white" />
+        </container>
+      </container>
+    </container>
+			<container class="bordered_box" appearance="boxes/custom/box_bg/paper" red_replacement="con high">
+      <layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="1" />
+      <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+      
+      <container class="bordered_box" height="30" appearance="boxes/bordered/standard/paper" red_replacement="con high">
+        <layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+
+        <widget class="label" style="bold" colour="white" alignment="centre" font="title">
+          <translation id="text" translation_id="361094" type="use" value="Cons[COMMENT: FR 8316 ]" />
+        </widget>
+      </container>
+
+      
+      <container class="scrolling_box">
+        <container id="mcoT">
+          <layout class="arrange_vertical_attachment" alignment="top" />
+          <layout class="fit_children_attachment" alignment="vertical,fill" />
+          <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+          <integer id="size" value="25" />
+          <record id="default_properties" multiline="true" colour="white" />
+        </container>
+      </container>
+    </container></container>
+		</container>
+	</container>
+</panel>

@@ -1,0 +1,9 @@
+<!-- converted from the FM2012 "2007" skin by Cleiria -->
+<properties>
+	<record id="image_borders" left="12" right="10" top="2" bottom="2"/>
+	<record id="image_slices" left="16" right="16"/>
+	<record id="font_spec">
+		<flags id="font" value="fonts/touchline sheet"/>
+		<flags id="colour" value="touchline search text"/>
+	</record>
+</properties>

@@ -1,0 +1,32 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+
+	<container>
+		<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0" />
+
+		<container id="daCt" height="30">
+			<layout class="arrange_horizontal_attachment" alignment="left" offset="10" gap="6"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="0"/>
+			<widget class="text" id="datD" font="fonts/touchline heading" auto_size="horizontal" alignment="left,centre_y" colour="selection"/>
+			<widget class="text" id="datN" font="fonts/touchline heading" auto_size="horizontal" alignment="left,centre_y" colour="selection"/>
+			<widget class="date_cell" id="tdAt" format="[%date#1-month_year]" font="fonts/touchline heading" width="110" alignment="left,centre_y" colour="selection"/>
+		</container>
+		<widget class="horizontal_divider" red_replacement="touchline printer line"></widget>
+
+		<container>
+			<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0" />
+
+			<!-- the day's matches; filled in code. There is no training box (TraT) on purpose: without it the game lists first-team matches here too -->
+			<container id="entR">
+				<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0" />
+			</container>
+
+			<!-- results and news; filled in code -->
+			<container class="animated_vertical_stack_container" id="vidi" alignment="top" duration="0.5" tween="ease_out" maximum_items="15" inset="0" stick_embedded="horizontal"/>
+		</container>
+	</container>
+
+	<container wants_mouse_events="false">
+		<widget class="vertical_divider" red_replacement="touchline printer line"><layout class="stick_to_sides_attachment" alignment="vertical" inset="0"/><layout class="stick_to_sides_attachment" alignment="right" inset="0"/></widget>
+	</container>
+</panel>

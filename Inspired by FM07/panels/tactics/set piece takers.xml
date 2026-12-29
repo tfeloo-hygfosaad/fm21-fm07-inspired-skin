@@ -1,0 +1,94 @@
+<panel version="1.0">
+
+	<container>
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+		<widget class="main_box" appearance="boxes/custom/touchline/panel/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="22,0,0,0"/></widget>
+		<widget class="main_box" appearance="tables/standard/heading/normal/row_both" height="22"><layout class="stick_to_sides_attachment" alignment="top" inset="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/></widget>
+
+		<container id="emTC" wants_mouse_events="false">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="26,8,0,8" />
+
+			<container>
+				<layout class="arrange_vertical_attachment" layout="-1,-1" offset="0" gap="5" />
+
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+				<widget class="text" alignment="centre_x,bottom" colour="disabled">
+					<layout class="stick_to_sides_attachment" alignment="horizontal"  inset="0" />
+					<translation id="text" translation_id="233092" type="use" value="Drag and drop a player onto the list[COMMENT: tactics screen: how to add player to list]" />
+				</widget>
+
+				<container/>
+			</container>
+
+		</container>
+
+		<!--  group box holding instruction table for layout purposes  -->
+		<widget class="table" id="sptt" mode="fill_custom_rows, stripe_rows, drag_rows, drop_on_rows, insert_on_drop" auto_size_rows="false" fixed_size_rows="true" layout="34, -1, 30" column_spacing="0" sort_disabled="true" row_height="22" row_spacing="0" drag_drop_handler_column="Pers">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="4,0,0,0" />
+			<integer id="column_heading_appearance" value="tables/custom/touchline/side heading/row"/>
+
+			<record id="defp">
+				<flags id="alignment" value="left,centre_y" />
+				<flags id="spec" value="text" />
+			</record>
+
+			<list id="headings">
+				<record index="0" column_span="3">
+					<flags id="alignment" value="left,top" />
+				</record>
+			</list>
+
+			<list id="column_widget_properties">
+				<record index="0">
+					<boolean id="sort_ascending" value="false" />
+					<flags id="alignment" value="centre" />
+					<flags id="appearance" value="labels/custom/touchline/plain/label"/>
+					<flags id="navigation_focus_target" value="false"/>
+				</record>
+				<record index="1" id="Pers">
+					<boolean id="sort_ascending" value="false" />
+					<flags id="alignment" value="left,centre_y" />
+					<flags id="navigation_focus_target" value="false"/>
+				</record>
+				<record index="2">
+					<boolean id="sort_ascending" value="false" />
+					<flags id="alignment" value="centre, centre_y" />
+				</record>
+			</list>
+
+			<list id="column_table_properties">
+				<record index="0" right="2">
+					<boolean id="sort_disabled" value="true" />
+				</record>
+				<record index="1" right="2">
+					<boolean id="sort_disabled" value="true" />
+				</record>
+				<record index="2">
+					<boolean id="sort_disabled" value="true" />
+				</record>
+			</list>
+
+		</widget>
+
+		<container id="qPCn" wants_mouse_events="false">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="26,8,0,8" />
+
+			<container>
+				<layout class="arrange_vertical_attachment" layout="-1,-1" offset="0" gap="5" />
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+				<container/>
+
+				<widget class="button" auto_size="all" click_event="qPSp" id="qPbt">
+					<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+					<translation id="text" translation_id="344655" type="use" value="Quick Pick[COMMENT - team screen team selection, contains the former Ask To Pick menu but also acts as a standalone button which picks the team, renamed for accuracy]" />
+				</widget>
+			</container>
+
+		</container>
+
+	</container>
+
+</panel>

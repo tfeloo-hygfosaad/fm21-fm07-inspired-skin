@@ -1,0 +1,50 @@
+<panel>
+  <!--edit box-->
+  <widget id="find" class="edit_box" appearance="edit boxes/custom/touchline/search side/box" font="fonts/touchline sheet" size="small" colour="touchline search text" event_delay="100" escape_event="cloe" dont_give_default_focus="true" allow_context_menu="false" clear_text_event="DELE" show_clear_text_icon="true">
+    <attachment class="max_length_attachment" length="130"/>
+		<boolean id="disable_profanity_check" value="true" />
+    <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+    <!-- set text colour to titlebar text colour -->
+    <!--<record id="object_property">
+      <list id="get_properties">
+        <record>
+          <integer id="get_property" value="ttcl" />
+          <integer id="set_property" value="colr" />
+        </record>
+      </list>
+    </record>-->
+
+    <!-- sent the return/enter key event to the screen: it causes a quick search to be performed -->
+    <event id="return_event">
+      <flags id="event_id" value="DBSR"/>
+      <flags id="event_target" value="prnt"/>
+    </event>
+
+    <!-- sent the edit event to the screen: will store the search text to set in the next screen (could be the match title bar) -->
+    <event id="edit_event">
+      <flags id="event_id" value="DBSC"/>
+      <flags id="event_target" value="scrC"/>
+    </event>
+
+    <event id="escape_event">
+      <flags id="event_id" value="CnSR"/>
+      <flags id="event_target" value="prnt"/>
+    </event>
+
+    <!-- send the text changed event to the clear button: if the text is empty, the clear button is disabled or removed -->
+    <event id="changed_event">
+      <flags id="event_id" value="chtx"/>
+      <flags id="event_target" value="prnt"/>
+    </event>
+
+    <!-- check the global property that specifies if the game is set up or loaded (ie if we can do a quick search) -->
+    <attachment class="test_multiple_globals_attachment" default_value="false">
+      <list id="get_properties">
+        <record get_property="gset" test_mode="equal" value="false" skip_if_null="false"/>
+        <record get_property="MnuS" test_mode="equal" comparison_mode="or" value="false" skip_if_null="true"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="phtc" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcT" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcP" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="phOI" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcS" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcR" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcK" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcH" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcN" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PhcC" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="phsn" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="patc" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacT" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacP" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="paOI" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacS" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacR" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacK" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacH" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacN" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="PacC" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="pasn" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="paBR" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="phBR" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="phTA" skip_if_null="false"/><record get_property="section" test_mode="not_equal" comparison_mode="and" value="paTA" skip_if_null="false"/>
+      </list>
+      <integer id="set_property" value="disa"/>
+    </attachment>
+  </widget>
+</panel>

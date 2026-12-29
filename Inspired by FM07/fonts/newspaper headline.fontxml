@@ -1,0 +1,14 @@
+<record>
+	<string id="file_name" value="TouchlineSans-Bold.ttf" />
+	<real id="boldness" value="2" />
+	
+    <integer id="extra_spacing" value="0.5" />
+	
+	
+	<integer id="stroke_colour_red" value="0"/>
+	<integer id="stroke_colour_green" value="0"/>
+	<integer id="stroke_colour_blue" value="0"/>
+
+	<integer id="stroke_width" value="1.2"/>
+
+</record>

@@ -1,0 +1,140 @@
+<panel>
+	<layout class="arrange_horizontal_attachment" layout="-2,-3" offset="0" gap="0" />
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+			<container>
+				<layout class="arrange_horizontal_attachment" alignment="right,extend" offset="10" gap="8" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+				<container>
+					<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+					<layout class="stick_to_sides_attachment" alignment="left" inset="0" apply_to_children="true" />
+					<string id="skin_style" value="title link" />
+					<widget class="link_button" id="Ptin" section="Prel" auto_size="horizontal" alignment="left,centre_y">
+						<translation id="text" translation_id="365298" type="use" value="Plans" />
+					</widget>
+				</container>
+			</container>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container>
+				<layout class="arrange_horizontal_attachment" layout="-1,2,-1" offset="0" gap="8" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+					<widget class="label" height="24" alignment="left,centre_y" colour="faded text">
+						<translation id="text" translation_id="251277" type="use" value="Short-term Plans" />
+					</widget>
+					<widget class="table" id="futt" layout="20,-1" auto_size="none" auto_size_rows="true" fixed_size_rows="false" row_spacing="0" row_appearance="tables/custom/touchline/clear/row" stripe_appearance="tables/custom/touchline/clear/row" row_over_appearance="tables/custom/touchline/clear/row" selected_appearance="tables/custom/touchline/clear/row">
+						<list id="column_table_properties">
+							<record id="bull">
+								<record id="widget_info" class="picture" file="icons/16px/bullet" red_replacement="text" height="14" />
+							</record>
+							<record id="text">
+								<record id="widget_info" class="text" auto_size="vertical" />
+							</record>
+						</list>
+					</widget>
+				</container>
+				<widget class="main_box" appearance="boxes/custom/touchline/line/paper" width="2" />
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+					<widget class="label" height="24" alignment="left,centre_y" colour="faded text">
+						<translation id="text" translation_id="251278" type="use" value="Long-term Plans" />
+					</widget>
+					<widget class="table" id="lftt" layout="20,-1" auto_size="none" auto_size_rows="true" fixed_size_rows="false" row_spacing="0" row_appearance="tables/custom/touchline/clear/row" stripe_appearance="tables/custom/touchline/clear/row" row_over_appearance="tables/custom/touchline/clear/row" selected_appearance="tables/custom/touchline/clear/row">
+						<list id="column_table_properties">
+							<record id="bull">
+								<record id="widget_info" class="picture" file="icons/16px/bullet" red_replacement="text" height="14" />
+							</record>
+							<record id="text">
+								<record id="widget_info" class="text" auto_size="vertical" />
+							</record>
+						</list>
+					</widget>
+				</container>
+			</container>
+		</container>
+	</container>
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true" id="hapC">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+			<container>
+				<layout class="arrange_horizontal_attachment" alignment="right,extend" offset="10" gap="8" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+				<container>
+					<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+					<layout class="stick_to_sides_attachment" alignment="left" inset="0" apply_to_children="true" />
+					<string id="skin_style" value="title link" />
+					<widget class="link_button" id="ptes" section="Prel" auto_size="horizontal" alignment="left,centre_y">
+						<translation id="text" translation_id="247463" type="use" value="Happiness" />
+					</widget>
+				</container>
+				<widget class="editable_client_object_property_panel" id="mora" width="170">
+					<record id="object_property">
+						<integer id="get_property" value="Pmor" />
+					</record>
+					<record id="widget_properties" style="semi_bold" alignment="right,centre_y" icon_alignment="right,centre_y" />
+				</widget>
+			</container>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container>
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+				<widget class="label" id="labl" hidden="true" alignment="left,top">
+					<translation id="text" translation_id="330275" type="use" value="Not available" />
+				</widget>
+				<container id="hcon">
+					<layout class="arrange_horizontal_attachment" layout="-1,2,-1" offset="0" gap="8" />
+					<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+					<container>
+						<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+						<widget class="label" height="24" alignment="left,centre_y" colour="positive">
+							<translation id="text" translation_id="365300" type="use" value="Positives" />
+						</widget>
+						<widget class="table" id="genw" layout="20,-1" auto_size="none" auto_size_rows="true" fixed_size_rows="false" row_spacing="0" row_appearance="tables/custom/touchline/clear/row" stripe_appearance="tables/custom/touchline/clear/row" row_over_appearance="tables/custom/touchline/clear/row" selected_appearance="tables/custom/touchline/clear/row">
+							<list id="column_table_properties">
+								<record id="bull">
+									<record id="widget_info" class="picture" file="icons/16px/bullet" red_replacement="text" height="14" />
+								</record>
+								<record id="text">
+									<record id="widget_info" class="text" auto_size="vertical" />
+								</record>
+							</list>
+						</widget>
+					</container>
+					<widget class="main_box" id="hdiv" appearance="boxes/custom/touchline/line/paper" width="2" />
+					<container>
+						<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+						<widget class="label" height="24" alignment="left,centre_y" colour="negative">
+							<translation id="text" translation_id="365291" type="use" value="Negatives" />
+						</widget>
+						<widget class="table" id="geni" layout="20,-1" auto_size="none" auto_size_rows="true" fixed_size_rows="false" row_spacing="0" row_appearance="tables/custom/touchline/clear/row" stripe_appearance="tables/custom/touchline/clear/row" row_over_appearance="tables/custom/touchline/clear/row" selected_appearance="tables/custom/touchline/clear/row">
+							<list id="column_table_properties">
+								<record id="bull">
+									<record id="widget_info" class="picture" file="icons/16px/bullet" red_replacement="text" height="14" />
+								</record>
+								<record id="text">
+									<record id="widget_info" class="text" auto_size="vertical" />
+								</record>
+							</list>
+						</widget>
+					</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

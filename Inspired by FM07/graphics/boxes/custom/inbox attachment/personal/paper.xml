@@ -1,0 +1,4 @@
+<properties>
+	<record id="image_borders" left="12" right="12" top="12" bottom="12"/>
+	<record id="image_slices" left="4" right="4" top="2" bottom="1"/>
+</properties>

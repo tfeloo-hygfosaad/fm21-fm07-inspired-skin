@@ -1,0 +1,20 @@
+<!-- the match sidebar, after FM07: views and tactics, then the play controls -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="picture" file="pictures/touchline grass/side" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"/>
+	<widget class="main_box" appearance="boxes/custom/interface/sidebar/paper" wants_mouse_events="false"/>
+	<container>
+		<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0" vertical_gap="3" horizontal_inset="0"/>
+		<widget id="Htbu" class="match_console_quick_tactics_panel"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+		<container>
+			<attachment_group class="horizontal_arrange_vertical_autosize" horizontal_alignment="left,extend" horizontal_offset="8" horizontal_gap="3"/>
+			<widget class="widget_popup_button" id="Sett" width="26" icon="icons/16px/settings" icon_alignment="centre" widget_type="match_settings_panel" mpmF="generic/modal popup panel match" secondary_icon_enabled="false" appearance="buttons/custom/touchline/bar button/button" controller_button="select_button" height="24">
+				<record id="modal_popup_properties"><boolean id="darkened" value="false"/><boolean id="attempt_to_reposition" value="true"/></record>
+				<translation id="hint" translation_id="332230" type="use" value="Click to show the match settings.[COMMENT: hint for a button to toggle showing the match settings panel]"/>
+				<record id="primary_icon_properties" red_replacement="white"/>
+			</widget>
+			<widget class="match_continue_panel" id="mcnt" auto_size="vertical" default_focus_target="true"><record id="object_property"><integer id="get_property" value="objt"/><integer id="set_property" value="objt"/></record></widget>
+		</container>
+		<container height="5"/>
+	</container>
+</panel>

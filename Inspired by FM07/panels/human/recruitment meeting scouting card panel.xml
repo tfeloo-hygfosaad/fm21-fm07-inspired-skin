@@ -1,0 +1,12 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+	
+	<container class="bordered_box_transparent" appearance="boxes/custom/touchline/meeting card/paper" id="prTB" name="base background box">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+		
+		<widget class="scouting_centre_inbox_panel" id="scic" should_force_refresh="true">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+		</widget>
+		
+	</container>
+</panel>

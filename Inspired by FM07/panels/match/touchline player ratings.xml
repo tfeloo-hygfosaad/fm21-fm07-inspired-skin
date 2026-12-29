@@ -1,0 +1,9 @@
+<!-- Player Ratings, after FM07 -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container>
+			<attachment_group class="horizontal_arrange" horizontal_layout="-1,-1" horizontal_offset="0" horizontal_gap="4" vertical_inset="0"/>
+			<widget class="match_team_stats_panel" id="HMts" file="match/touchline ratings team" team_index="0"></widget>
+			<widget class="match_team_stats_panel" id="AMts" file="match/touchline ratings team" team_index="1"></widget>
+		</container>
+</panel>

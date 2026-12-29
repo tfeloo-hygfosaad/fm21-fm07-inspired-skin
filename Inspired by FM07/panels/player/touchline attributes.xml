@@ -1,0 +1,96 @@
+<panel>
+	<layout class="arrange_horizontal_attachment" layout="-1" offset="0" gap="0"/>
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+
+	<flags id="required_attribute_row_appearance" value="tables/standard/row/normal/row"/>
+	<flags id="preferred_attribute_row_appearance" value="tables/standard/row/normal/row"/>
+	<flags id="not_important_attribute_row_appearance" value="tables/standard/row/normal/row"/>
+
+	<!-- Table properties to use for all attribute tables -->
+	<record id="table_properties" mode="fill_rows, stripe_rows, printable" layout="-1, 24, 45, 46" row_height="24" row_spacing="0" default_sort_column="name">
+		<list id="column_table_properties">
+			<!-- Attribute name -->
+			<record index="0" id="name" left="8" top="0">
+				<record id="widget_info" class="text" alignment="left,centre_y" multiline="false"/>
+			</record>
+			<!-- Attribute training improvement offset -->
+			<record index="1" id="offs" sort_disabled="true">
+				<record id="widget_info" class="training_improvement" />
+			</record>
+			<!-- Attribute value -->
+			<record index="2" id="val " sort_disabled="true" column_alignment="centre" right="8">
+				<record id="widget_info" class="attribute_label" alignment="right,centre_y" style="semi_bold" multiline="false"/>
+			</record>
+			<!-- Attribute edit widget -->
+			<record index="3" id="edit" sort_disabled="true">
+				<record id="widget_info" class="editable_client_object_property_panel" />
+			</record>
+		</list>
+	</record>
+
+	<container>
+		<layout class="arrange_horizontal_attachment" alignment="fill" offset="0" gap="3"/>
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+
+		<!-- Technical Table -->
+		<widget class="table" id="pltt" layout="-1">
+			<list id="headings">
+				<record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true">
+					<string id="text" value="Technical Attributes"/>
+				</record>
+			</list>
+		</widget>
+		<!-- Goalkeeping Table -->
+		<widget class="table" id="plgk" layout="-1">
+			<list id="headings">
+				<record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true">
+					<string id="text" value="Goalkeeping Attributes"/>
+				</record>
+			</list>
+		</widget>
+		<!-- Mental Table -->
+		<widget class="table" id="plmt" layout="-1">
+			<list id="headings">
+				<record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true">
+					<string id="text" value="Mental Attributes"/>
+				</record>
+			</list>
+		</widget>
+
+		<container>
+			<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+			<!-- Physical Table -->
+			<widget class="table" id="plpt" layout="-1" auto_size="vertical">
+				<list id="headings">
+					<record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true">
+						<string id="text" value="Physical Attributes"/>
+					</record>
+				</list>
+			</widget>
+
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0"/>
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+				<!-- Separator -->
+				<container class="main_box" appearance="tables/standard/heading/normal/row_both" height="22"><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="4" apply_to_children="true"/><widget class="text" font="table_heading" colour="text" alignment="left,centre_y"><string id="text" value="Other"/></widget></container>
+
+				<!-- Additional attributes table -->
+				<container class="client_object_viewer_xml_panel" id="attT">
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+					<container>
+			<layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="24"><layout class="arrange_horizontal_attachment" layout="-2,-3" offset="4" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="label" alignment="left,centre_y"><record id="object_property" get_property="PgkR" name="true"/></widget><widget class="dashed_number_label" alignment="right,centre_y" colour="touchline fixed value" style="semi_bold" id="PgkR"><record id="object_property" dont_set_hint="true" get_property="PgkR"/></widget></container>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="24"><layout class="arrange_horizontal_attachment" layout="-2,-3" offset="4" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="label" alignment="left,centre_y"><translation id="text" translation_id="227793" type="use" value="Condition"/></widget><widget class="player_condition_icon_widget" id="tcon" appearance="" icon_enabled="false" alignment="right,centre_y" colour="touchline fixed value" style="semi_bold" should_recolour="false"><record id="object_property" get_property="PcOI"/></widget></container>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="24"><layout class="arrange_horizontal_attachment" layout="-2,-3" offset="4" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="label" alignment="left,centre_y"><translation id="text" translation_id="227813" type="use" value="Form"/></widget><widget class="form_graph_panel" id="tfrm" file="player/touchline form"><record id="object_property"><list id="get_properties"><record><integer id="get_property" value="Pfrm"/><integer id="set_property" value="valu"/></record></list></record></widget></container>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="24"><layout class="arrange_horizontal_attachment" layout="-2,-3" offset="4" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="label" alignment="left,centre_y"><translation id="text" translation_id="227839" type="use" value="Morale"/></widget><widget class="morale_label" alignment="right,centre_y" colour="touchline fixed value" style="semi_bold" id="tmor" icon_alignment="left" should_recolour="false"><record id="object_property" dont_set_hint="true" get_property="Pmor"/></widget></container>
+			<container class="main_box" appearance="tables/standard/row/normal/row" height="24"><layout class="arrange_horizontal_attachment" alignment="right,extend" offset="4" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="label" alignment="left,centre_y"><string id="text" value="Ambition / Professionalism"/></widget><widget class="editable_client_object_property_panel" id="tPamb" auto_size="horizontal"><record id="widget_info" class="attribute_label" auto_size="horizontal" alignment="right,centre_y" colour="excellent attribute" style="semi_bold" should_recolour="false"/><record id="widget_properties" width="46"/><record id="object_property" dont_set_hint="true" get_property="Pamb"/></widget><widget class="label" auto_size="horizontal" alignment="centre" colour="text" style="semi_bold"><string id="text" value="/"/></widget><widget class="editable_client_object_property_panel" id="tPpro" auto_size="horizontal"><record id="widget_info" class="attribute_label" auto_size="horizontal" alignment="right,centre_y" colour="excellent attribute" style="semi_bold" should_recolour="false"/><record id="widget_properties" width="46"/><record id="object_property" dont_set_hint="true" get_property="Ppro"/></widget></container>
+		</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

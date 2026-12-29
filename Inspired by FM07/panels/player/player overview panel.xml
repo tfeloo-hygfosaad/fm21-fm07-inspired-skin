@@ -1,0 +1,21 @@
+<!-- laid out after the FM07 player profile -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container>
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="3"/>
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+		<container height="366">
+			<layout class="arrange_horizontal_attachment" layout="640,-1" offset="0" gap="3"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+			<widget class="player_personal_details_panel" file="player/touchline details"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+			<widget class="player_attributes_panel" id="patt" file="player/touchline attributes" dont_allow_custom_attribute_change_ranges="true"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+		</container>
+		<container class="client_object_viewer_xml_panel" id="tsel" file="player/touchline availability" height="384"><record id="object_property" get_property="objt" set_property="objt"/></container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<container><container class="main_box" appearance="boxes/custom/touchline/cover/paper" height="22"><layout class="stick_to_sides_attachment" alignment="top" inset="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/></container></container>
+			<widget class="player_additional_stats_panel" id="pcsp" file="player/touchline stats"><record id="object_property"><list id="get_properties"><record get_property="objt" set_property="objt"/><record get_property="Pila" set_property="hidn"/></list></record></widget>
+			<widget class="player_stats_panel" id="pssp" file="player/touchline stats basic"><record id="object_property"><list id="get_properties"><record get_property="Pila" set_property="Shwn"/><record get_property="objt" set_property="objt"/></list></record></widget>
+		</container>
+	</container>
+</panel>

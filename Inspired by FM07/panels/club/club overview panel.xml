@@ -1,0 +1,201 @@
+<panel>
+    <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+    <container class="horizontal_adaptive_container" layout="400,10,5,10,750,10,5,10,-1" inset="0" offset="0">
+
+        <!-- 1 -->
+        <container class="vertical_adaptive_container" id="1"  inset="0" offset="0">
+
+            <!--club details-->
+            <container class="bordered_box" default_height="-5" priority="1" minimum_height="-1">
+                <translation id="title" translation_id="319445" type="use"
+                             value="Club Details[COMMENT: heading for general club details on the club overview panel]"/>
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                <widget class="club_overview_details_panel" id="clod">
+                    <record id="object_property">
+                        <integer id="get_property" value="objt"/>
+                        <integer id="set_property" value="objt"/>
+                    </record>
+                </widget>
+
+            </container>
+
+            <!--snapshot selector 2-->
+            <container class="client_object_viewer_selector_panel" id="cos2"  minimum_height="-1" priority="1" default_height="250">
+
+                <widget class="club_league_history_graph" id="clhg">
+                    <translation id="title" translation_id="319446" type="use"
+                                 value="League History[COMMENT: title for the league position history on the club overview panel]"/>
+                </widget>
+
+                <widget class="team_container_information_background_panel" id="Cbac">
+                    <translation id="title" translation_id="333728" type="use"
+                                 value="Club Background[COMMENT: title for panel showing a club's background]"/>
+                </widget>
+
+                <widget class="finances_short_wage_summary_panel" id="fin1">
+                    <translation id="title" translation_id="316690" type="use"
+                                 value="Finance[COMMENT: team landmarks; embedded menu option to switch view to Financial landmarks achieved]"/>
+                    <record id="object_property" get_property="objt" set_property="objt"/>
+                </widget>
+
+            </container>
+
+        </container>
+
+        <widget class="spacer" />
+        <widget class="vertical_subtle_divider"/>
+        <widget class="spacer" />
+
+        <!-- 2 -->
+        <container class="vertical_adaptive_container"  id="2"  inset="0" offset="0">
+
+            <!--staff-->
+            <container class="bordered_box" priority="3" default_height="200">
+                <translation id="title" translation_id="328524" type="use"
+                             value="Key Employees[COMMENT:title for a panel showing the manager, captain and vice captain of a club]"/>
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                <widget class="club_overview_staff_panel" id="cloS">
+                    <record id="object_property">
+                        <integer id="get_property" value="objt"/>
+                        <integer id="set_property" value="objt"/>
+                    </record>
+                </widget>
+            </container>
+
+            <!--stadium-->
+            <container class="bordered_box" id="Clos" minimum_height="-3" priority="2" default_height="-1">
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                <widget class="club_overview_stadium_panel" id="clos">
+                    <record id="object_property">
+                        <list id="get_properties">
+                            <record>
+                                <integer id="get_property" value="objt"/>
+                                <integer id="set_property" value="Cclu"/>
+                                <boolean id="dont_set_object" value="true"/>
+                            </record>
+                            <record>
+                                <integer id="get_property" value="Tsre"/>
+                                <integer id="set_property" value="objt"/>
+                                <boolean id="dont_set_hint" value="true"/>
+                            </record>
+                        </list>
+                    </record>
+                </widget>
+            </container>
+
+            <!--Trophy-->
+            <container class="subsection_box" minimum_height="-2" priority="3" default_height="250">
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                <widget class="team_container_honours_panel" id="hons">
+                    <record id="object_property">
+                        <integer id="get_property" value="objt"/>
+                        <integer id="set_property" value="objt"/>
+                    </record>
+                </widget>
+            </container>
+
+        </container>
+
+        <widget class="spacer" />
+        <widget class="vertical_subtle_divider"/>
+        <widget class="spacer" />
+        <!-- 3 -->
+        <container class="vertical_adaptive_container" id="3"  inset="0" offset="0">
+
+            <!--kits-->
+            <container class="bordered_box" force_title_borders="true" priority="2" default_height="200">
+                <translation id="title" translation_id="319448" type="use"
+                             value="Kits[COMMENT: title for the club kits the club overview panel]"/>
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                <widget class="club_overview_kits_panel" id="cloK">
+                    <record id="object_property">
+                        <integer id="get_property" value="objt"/>
+                        <integer id="set_property" value="objt"/>
+                    </record>
+                </widget>
+            </container>
+
+            <!--results-->
+            <container class="subsection_box" minimum_height="-1" priority="2" default_height="300">
+                <layout class="arrange_horizontal_attachment" layout="-1" offset="0"/>
+                <layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+
+                <container id="fixa">
+                    <layout class="arrange_vertical_attachment" layout="25,96,1,-1,1" offset="0" gap="5"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+                    <container id="fix1" class="plain_box" appearance="boxes/custom/teal50/paper"
+                               red_replacement="woz_3rd">
+                        <layout class="arrange_vertical_attachment" layout="25" offset="0" gap="0"/>
+                        <layout class="stick_to_sides_attachment" alignmnet="horizontal" inset="0"
+                                apply_to_children="true"/>
+                        <widget class="label" id="fix2" spec="text,small" size="10" alignment="centre_x,top,can_scale"
+                                auto_size="vertical" colour="fg" multiline="true">
+                            <translation id="text" translation_id="348841" type="use"
+                                         value="Fixtures and Results[COMMENT: title for the previous set of first team results on the club overview panel]"/>
+                        </widget>
+                    </container>
+
+                    <widget class="club_overview_team_results_panel" id="cotr">
+                        <record id="object_property">
+                            <integer id="get_property" value="objt"/>
+                            <integer id="set_property" value="objt"/>
+                        </record>
+                    </widget>
+
+                    <widget class="picture" file="dividers/standard/horizontal/line" red_replacement="fg" height="1"
+                            image_alignment="centre"/>
+
+                    <widget class="fixtures_list_panel" id="flpn" file="match/fixtures list panel mini">
+                        <record id="object_property">
+                            <integer id="get_property" value="Tftm"/>
+                            <integer id="set_property" value="objt"/>
+                        </record>
+                    </widget>
+
+                    <widget class="picture" file="dividers/standard/horizontal/line" red_replacement="fg" height="1"
+                            image_alignment="centre"/>
+
+                </container>
+
+            </container>
+
+            <!-- last starting 11 -->
+            <container class="subsection_box" priority="4" minimum_height="-2" default_height="-1">
+                <translation id="title" translation_id="348972" type="use" colour="white"
+                             value="Last Starting 11[COMMENT: club overview panel, details of the last selected match team for a given club]"/>
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+                <container class="horizontal_adaptive_container" inset="0" offset="0" gap="0">
+                    <widget class="pitch_with_tactics" id="pwtc" default_width="-1" priority="1"
+                            icon_flags="drop_initial_if_possible,show_name"
+                            player_icon_file="tactics/kojuro/tactics_w"
+                            vertical="false"
+                            pitch_alignment="center"
+                            pitch_draw_goals="true"
+                            pitch_draw_markings="true"
+                            pitch_draw_grass="true"
+                            pitch_line_colour="disabled"
+                            line_width="2">
+<!--                        player_icon_file="tactics/tactics icon preview info panel"-->
+                        <record id="pitch_base_appearance">
+                            <string id="condition_perfect" value="custom/pitch"/>
+                        </record>
+                        <integer id="pitch_pattern_opacity" value="255"/>
+                        <boolean id="pitch_disable_line_drawing" value="true"/>
+                        <boolean id="pitch_pattern" value="true"/>
+                        <integer id="pitch_detail_opacity" value="255"/>
+                        <integer id="pitch_kit_height" value="100"/>
+                    </widget>
+                </container>
+
+                <widget class="text" id="noma">
+                    <translation id="text" translation_id="349015" type="use" value="No match played."/>
+                </widget>
+            </container>
+
+        </container>
+
+    </container>
+
+</panel>

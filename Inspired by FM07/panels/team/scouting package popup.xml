@@ -1,0 +1,52 @@
+<panel id="SPpu" width="620">
+	<attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_inset="0" />
+	
+	<container class="standard_popup_box">
+
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="8" horizontal_inset="8" vertical_gap="10" />
+
+		<container>
+			<record id="object_property">
+				<integer id="get_property" value="hitx" />
+				<integer id="set_property" value="hidn" />
+			</record>
+			<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="1" horizontal_inset="0" />
+
+			<widget class="text" auto_size="vertical" colour="text">
+				<translation id="text" translation_id="511083" type="use" value="The package owned determines the number of players available to search through as well as increasing the knowledge level and player role visibility of players covered. Recruitment analysts will also use these packages to suggest potential signings.[COMMENT: AREA: Scouting; SUB-AREA: Select Recruitment Package Popup; FN: 32495; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: ]" />
+			</widget>
+		</container>
+
+		<container>
+			<attachment_group class="horizontal_arrange_vertical_autosize" horizontal_alignment="fill" horizontal_gap="8" />
+
+			<container>
+				<record id="object_property">
+					<integer id="get_property" value="hise" />
+					<integer id="set_property" value="hidn" />
+				</record>
+
+				<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0" />
+
+				<container class="main_box" appearance="boxes/custom/touchline/heading bar/paper" height="25">
+					<widget class="text" font="title" colour="text" alignment="left,centre_y"><layout class="stick_to_sides_attachment" alignment="all" inset="0,8,0,8" /><translation id="text" translation_id="511084" type="use" value="Recruitment Packages[COMMENT: AREA: Scouting; SUB-AREA: Select Recruitment Package Popup; FN: 32495; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: ]" /></widget>
+				</container>
+
+				<container class="simple_data_list" set_property="objt">
+					<attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_inset="0" vertical_gap="0" />
+
+
+					<record id="object_property">
+						<integer id="get_property" value="Tvsp" />
+						<integer id="set_property" value="valu" />
+					</record>
+					<record id="widget_properties" class="property_list_viewer_xml_panel" file="widgets/scouting package widget" />
+				</container>
+
+			</container>
+
+		</container>
+
+	</container>
+
+</panel>

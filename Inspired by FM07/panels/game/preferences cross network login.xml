@@ -1,0 +1,25 @@
+<container class="main_box" appearance="boxes/custom/touchline/clear/paper">
+	<attachment_group class="vertical_arrange_autosize" vertical_alignment="middle" vertical_gap="0" />
+	<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="46">
+		<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-3,275" />
+
+		<container>
+			<attachment_group class="vertical_arrange_autosize" vertical_alignment="middle" vertical_gap="0" />
+
+			<widget class="text" style="bold" id="cnTi" auto_size="vertical">
+				<translation id="text" translation_id="509939" type="use" value="Epic[COMMENT: AREA: Game Settings; SUB-AREA: Platform; FR-BN: n/a; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Epic Games platform]" />
+			</widget>
+			<widget class="text" auto_size="vertical" id="cnDe" colour="disabled">
+				<translation id="text" translation_id="515042" type="use" value="Sign in to enable inviting friends on your Epic Friends List to network games[COMMENT: AREA: preferences; SUB-AREA: cross network login; FR-BN: ?; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Description to let players know they can login to Epic and invite their friends from there, can't feminise]" />
+			</widget>
+
+		</container>
+
+		<widget class="button" id="cnBu">
+			<record id="click_event">
+				<integer id="event_id" value="cnLI" />
+			</record>
+		</widget>
+
+	</container>
+	</container>

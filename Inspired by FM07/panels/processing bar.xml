@@ -1,0 +1,10 @@
+<!-- same parts as the game's own file: barW is the filled part, its width is set by the game -->
+<panel height="10">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="main_box" appearance="boxes/custom/touchline/processing/track/paper"/>
+	<container id="barW" hidden="true">
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="1" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+		<widget class="main_box" appearance="boxes/custom/touchline/processing/fill/paper"/>
+		<widget class="main_box" appearance="boxes/custom/touchline/processing/shine/paper"/>
+	</container>
+</panel>

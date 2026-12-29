@@ -1,0 +1,8 @@
+<!-- green heading bar that draws the box's own title -->
+<properties>
+	<record id="image_borders" left="0" right="0" top="25" bottom="0"/>
+	<record id="image_slices" left="6" right="6" top="25" bottom="18"/>
+	<integer id="text_top_inset" value="4"/>
+	<integer id="text_left_inset" value="10"/>
+	<record id="font_spec"><flags id="font" value="fonts/table_heading"/><colour id="colr" name="text"/></record>
+</properties>

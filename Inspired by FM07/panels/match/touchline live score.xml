@@ -1,0 +1,25 @@
+<!-- live match: team halves and scoreboard; same named parts as match/match score area panel.xml -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container wants_mouse_events="false"><widget class="titlebar_panel" id="tcCS" file="match/touchline colour source" height="1" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="top,horizontal" inset="0"/><record id="object_property" dont_set_hint="true" get_property="fxCo" set_property="objt"/></widget></container>
+	<container><attachment_group class="horizontal_arrange" horizontal_layout="-1,-1" horizontal_gap="0" horizontal_offset="0" vertical_inset="0"/><widget class="client_object_viewer_xml_panel" file="match/touchline match half left"><record id="object_property" dont_set_hint="true" get_property="home" set_property="objt"/></widget><widget class="client_object_viewer_xml_panel" file="match/touchline match half right"><record id="object_property" dont_set_hint="true" get_property="away" set_property="objt"/></widget></container>
+	<container>
+		<container class="main_box" appearance="boxes/custom/touchline/scoreboard/paper" width="368" height="62"><layout class="centre_in_parent_attachment" alignment="horizontal" offset="0"/><layout class="stick_to_sides_attachment" alignment="top" inset="13"/>
+			<attachment_group class="horizontal_arrange" horizontal_layout="70,-1,70" horizontal_gap="0" horizontal_offset="0" vertical_inset="0"/>
+			<widget class="text" id="T1sc" size="20" font="fonts/touchline heading" colour="selection" alignment="centre"/>
+			<container id="ClkC">
+				<attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="0" horizontal_inset="0"/>
+				<container height="22"><layout class="arrange_horizontal_attachment" alignment="middle" offset="0" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+					<widget class="text" id="Mclk" size="20" font="fonts/touchline heading" colour="white" alignment="centre" auto_size="horizontal"/>
+					<container id="MijC"><attachment_group class="horizontal_arrange_autosize"/><widget class="text" id="Mijt" size="small" font="fonts/touchline heading small" colour="selection" alignment="centre" auto_size="horizontal"/></container>
+				</container>
+				<widget class="text" id="ClkT" size="small" font="fonts/touchline heading small" colour="white" alignment="centre" multiline="false" height="13"/>
+				<container id="asco" height="13"><layout class="arrange_horizontal_attachment" alignment="middle" offset="0" gap="2"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+					<widget class="text" id="T1as" size="small" font="fonts/touchline heading small" colour="selection" alignment="right,centre_y" auto_size="horizontal"/><widget class="text" text="-" size="small" font="fonts/touchline heading small" colour="selection" alignment="centre" auto_size="horizontal"/><widget class="text" id="T2as" size="small" font="fonts/touchline heading small" colour="selection" alignment="left,centre_y" auto_size="horizontal"/>
+				</container>
+			</container>
+			<widget class="text" id="T2sc" size="20" font="fonts/touchline heading" colour="selection" alignment="centre"/>
+		</container>
+		<widget class="button" appearance="" navigation_focus_target="false" width="368" height="62"><layout class="centre_in_parent_attachment" alignment="horizontal" offset="0"/><layout class="stick_to_sides_attachment" alignment="top" inset="13"/><record id="click_event"><flags id="event_id" value="TNeV"/><integer id="evfl" value="7"/><flags id="evtg" value="root"/></record></widget>
+	</container>
+</panel>

@@ -1,0 +1,14 @@
+<!-- converted from the FM2012 "2007" skin by Cleiria -->
+<properties>
+	<record id="image_borders" left="2" right="2" top="3" bottom="3"/>
+	<record id="image_slices" left="11" right="10" top="10" bottom="9"/>
+	<record id="font_spec">
+		<flags id="font" value="fonts/button"/>
+		<flags id="colour" value="selection"/>
+	</record>
+	<record id="primary_icon_properties" red_replacement="white"/>
+	<record id="secondary_icon_properties" red_replacement="white"/>
+	<colour id="red_replacement" name="touchline pick"/>
+	<colour id="green_replacement" name="black"/>
+	<colour id="blue_replacement" name="white"/>
+</properties>

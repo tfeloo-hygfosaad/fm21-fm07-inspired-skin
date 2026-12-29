@@ -1,0 +1,60 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<string id="skin_style" value="title link" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="left" inset="10" apply_to_children="true" />
+			<widget class="link_button" section="Prel" auto_size="horizontal" alignment="left,centre_y">
+				<translation id="text" translation_id="491902" type="use" value="Playing Time Pathway" />
+			</widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container>
+				<attachment_group class="vertical_arrange" vertical_alignment="top,extend" />
+				<container class="scrolling_box">
+					<container id="plaC">
+						<attachment_group class="vertical_arrange_autosize" vertical_alignment="top" />
+						<container>
+							<attachment_group class="horizontal_arrange_vertical_autosize_centre" />
+							<widget class="text" alignment="left,centre_y" auto_size="all" size="large" style="bold">
+								<translation id="text" translation_id="492006" type="use" value="Actual:" />
+							</widget>
+							<widget class="client_object_property_panel" property="Pctp" auto_size="all">
+								<record id="object_property">
+									<integer id="get_property" value="objt" />
+									<integer id="set_property" value="objt" />
+								</record>
+								<record id="widget_properties" alignment="left,centre_y" auto_size="all" size="large" style="bold" spec="text" />
+							</widget>
+						</container>
+						<container>
+							<attachment_group class="horizontal_arrange_vertical_autosize_centre" />
+							<widget class="text" auto_size="all" alignment="left,centre_y" colour="faded text" size="small">
+								<translation id="text" translation_id="492007" type="use" value="Agreed:" />
+							</widget>
+							<widget class="client_object_property_panel" property="Pcpt" auto_size="all">
+								<record id="object_property">
+									<integer id="get_property" value="objt" />
+									<integer id="set_property" value="objt" />
+								</record>
+								<record id="widget_properties" alignment="left,centre_y" auto_size="all" colour="faded text" size="small" />
+							</widget>
+						</container>
+						<widget class="client_object_property_panel" property="Ppth" auto_size="all">
+							<record id="object_property">
+								<integer id="get_property" value="objt" />
+								<integer id="set_property" value="objt" />
+							</record>
+							<record id="widget_properties" alignment="left,centre_y" auto_size="vertical" abbt="false" show_hover_popup="false" colour="faded text" size="small" />
+						</widget>
+					</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

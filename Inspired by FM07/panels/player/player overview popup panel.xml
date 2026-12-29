@@ -1,0 +1,37 @@
+<!-- the card behind the icon next to a player's name -->
+<panel>
+	<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="3" horizontal_inset="0"/>
+	<boolean id="suppress_update_after_selection" value="true"/>
+	<container height="3"/>
+	<container id="PoRl" height="50">
+		<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="3"/>
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+		<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+			<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<container height="23"><string id="skin_style" value="title link"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="8" apply_to_children="true"/><widget class="link_button"  section="Plov" auto_size="horizontal" alignment="left,centre_y" font="fonts/menu"><translation id="text" translation_id="332515" type="use" value="Best Position"/></widget></container>
+			<container><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/><widget class="position_label" id="PUbp" display_format="0" alignment="left,centre_y" colour="selection" font="fonts/menu"/></container>
+		</container>
+		<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+			<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<container height="23"><string id="skin_style" value="title link"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="8" apply_to_children="true"/><widget class="link_button"  section="Plov" auto_size="horizontal" alignment="left,centre_y" font="fonts/menu"><translation id="text" translation_id="412466" type="use" value="Best Role And Duty"/></widget></container>
+			<container><layout class="arrange_horizontal_attachment" alignment="left" offset="8" gap="8"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="label" id="PUrl" auto_size="horizontal" alignment="left,centre_y" colour="selection" font="fonts/menu"/><widget class="label" id="PUdl" auto_size="horizontal" alignment="left,centre_y" colour="text" font="fonts/menu"/></container>
+		</container>
+	</container>
+	<container height="350">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+		<container class="client_object_viewer_selector_panel" id="pus1" file="player/touchline popup big selector" save_session_state="true">
+			<widget class="player_attributes_panel" id="patt" file="player/touchline popup attributes" late_loading="true">
+				<translation id="title" translation_id="229822" type="use" value="Attributes"/>
+				<record id="object_property" get_property="objt" set_property="objt"/>
+			</widget>
+		</container>
+	</container>
+	<container height="132">
+		<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="3"/>
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+		<container class="client_object_viewer_selector_panel" id="pus2" file="player/player overview popup selector panel" save_session_state="true"><integer id="default_for_unemployed_managers" value="pscR"/><integer id="default_for_international_managers_other_team" value="pscR"/><integer id="default_for_everyone_else" value="pscR"/><integer id="default_for_versus_mode" value="pscR"/></container>
+		<container class="client_object_viewer_selector_panel" id="pus3" file="player/player overview popup selector panel" save_session_state="true"><integer id="default_for_unemployed_managers" value="Phap"/><integer id="default_for_international_managers_other_team" value="Phap"/><integer id="default_for_everyone_else" value="Phap"/><integer id="default_for_versus_mode" value="Phap"/></container>
+	</container>
+</panel>

@@ -1,0 +1,155 @@
+<panel width="950">
+	<layout class="stick_to_sides_attachment" alignment="vertical" />
+	<layout class="centre_in_parent_attachment" alignment="horizontal" />
+	<list id="draw_order">
+		<record entity_layout_id="at00"/>
+		<record entity_layout_id="at02"/>
+		<record entity_layout_id="at0;"/>
+		<record entity_layout_id="at01"/>
+		<record entity_layout_id="at04"/>
+		<record entity_layout_id="at05"/>
+		<record entity_layout_id="at03"/>
+		<record entity_layout_id="at06"/>
+		<record entity_layout_id="at07"/>
+		<record entity_layout_id="at08"/>
+		<record entity_layout_id="at09"/>
+		<record entity_layout_id="at0:"/>
+		<record entity_layout_id="at0&lt;"/>
+	</list>
+	<widget class="spacer" id="main">
+		<boolean id="exclude_from_find" value="true"/>
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+	</widget>
+	<widget class="spacer" id="fmin" embed_in_frame="true">
+		<boolean id="exclude_from_find" value="true"/>
+		<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0"/>
+	</widget>
+	<container class="bordered_box_transparent" entity_layout_id="at00" id="parent" appearance="boxes/custom/touchline/meeting card/paper">
+		<layout class="stick_to_object_attachment" id="align_top" offset="20" get_side="top" set_side="top" target="main"/>
+		<layout class="stick_to_object_attachment" id="align_bottom" offset="-20" get_side="bottom" set_side="bottom" target="main"/>
+		<layout class="stick_to_object_attachment" id="align_left" offset="20" get_side="left" set_side="left" target="main"/>
+		<layout class="stick_to_object_attachment" id="align_right" offset="-20" get_side="right" set_side="right" target="main"/>
+		<widget class="spacer" id="main">
+			<boolean id="exclude_from_find" value="true"/>
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+		</widget>
+		<widget class="spacer" id="fmin" embed_in_frame="true">
+			<boolean id="exclude_from_find" value="true"/>
+			<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0"/>
+		</widget>
+		<container class="inner_box" appearance="boxes/custom/touchline/meeting titled/paper" entity_layout_id="at02" id="budT" height="140" name="budget titled box">
+			<translation id="title" translation_id="383268" type="use" value="Budgets[COMMENT: Finances panel]"/>
+			<layout class="stick_to_object_attachment" id="align_bottom" get_side="bottom" set_side="bottom" move_side="true" target="main"/>
+			<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main"/>
+			<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main"/>
+			<widget class="spacer" id="main">
+				<boolean id="exclude_from_find" value="true"/>
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+			</widget>
+			<widget class="spacer" id="fmin" embed_in_frame="true">
+				<boolean id="exclude_from_find" value="true"/>
+				<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0"/>
+			</widget>
+			<widget class="text" entity_layout_id="at06" id="at06" auto_size="vertical" needs_height="true">
+				<translation id="text" translation_id="509178" type="use" value="We're pleased to announce that the finalised budget for the season ahead is as follows:[COMMENT: AREA: Recruitment meeting; FR-BN: 32765; NOTE: Recruitment meeting board feedback]"/>
+				<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" move_side="true" target="main"/>
+				<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main"/>
+				<layout class="stick_to_object_attachment" id="align_right"  get_side="right" set_side="right" target="main"/>
+			</widget>
+			<widget class="text" entity_layout_id="at07" id="trBT" auto_size="vertical" width="140" needs_height="true">
+				<translation id="text" translation_id="309238" type="use" value="Transfer Budget[COMMENT: interaction manager; type of interaction]"/>
+				<string id="font" value="label"/>
+				<string id="colour" value="faded text"/>
+				<string id="size" value="medium"/>
+				<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="bottom" set_side="top" move_side="true" target="at06"/>
+				<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" move_side="true" target="main"/>
+			</widget>
+			<widget class="text" entity_layout_id="at08" id="wgBT" auto_size="vertical" width="140" needs_height="true">
+				<translation id="text"  translation_id="310128" type="use" value="Wage Budget[COMMENT: contract offer screen - comments table]"/>
+				<string id="font" value="label"/>
+				<string id="size" value="medium"/>
+				<string id="colour" value="faded text"/>
+				<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="bottom" set_side="top" move_side="true" target="at06"/>
+				<layout class="stick_to_object_attachment" id="align_left" offset="100" get_side="right" set_side="left" move_side="true" target="at07"/>
+			</widget>
+			<widget class="cash_cell" entity_layout_id="at09" id="wgLB" alignment="centre_y,left" width="140" height="30">
+				<string id="font" value="semibold"/>
+				<string id="colour" value="text"/>
+				<record id="object_property">
+					<string id="get_property" value="Ctfc"/>
+					<string id="set_property" value="valu"/>
+				</record>
+				<layout class="stick_to_object_attachment" id="align_top" offset="5" get_side="bottom" set_side="top" move_side="true" target="at07"/>
+				<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" move_side="true" target="main"/>
+			</widget>
+			<widget class="wage_label" entity_layout_id="at0:" id="at0:" alignment="centre_y,left" width="140" height="30">
+				<string id="font" value="semibold"/>
+				<string id="colour" value="text"/>
+				<record id="object_property">
+					<string id="get_property" value="Cwwb"/>
+					<string id="set_property" value="valu"/>
+				</record>
+				<layout class="stick_to_object_attachment" id="align_top" offset="5" get_side="bottom" set_side="top" move_side="true" target="at08"/>
+				<layout class="stick_to_object_attachment" id="align_left" offset="100" get_side="right" set_side="left" move_side="true" target="at09"/>
+			</widget>
+			<widget class="text" auto_size="all" entity_layout_id="at0;" id="at0;">
+				<translation id="text" translation_id="383292" type="use" value="Current Wage Total (incl. bonuses)[COMMENT: salary panel; item label]"/>
+				<string id="font" value="label"/>
+				<string id="size" value="medium"/>
+				<string id="colour" value="faded text"/>
+				<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="bottom" set_side="top" move_side="true" target="at06"/>
+				<layout class="stick_to_object_attachment" id="align_left" offset="20" get_side="right" set_side="left" move_side="true" target="at08"/>
+			</widget>
+			<widget class="wage_label" alignment="centre_y,left" entity_layout_id="at0&lt;" id="at0&lt;" width="200" height="30">
+				<string id="font" value="semibold"/>
+				<string id="colour" value="text"/>
+				<record id="object_property">
+					<string id="get_property" value="Ccww"/>
+					<string id="set_property" value="valu"/>
+				</record>
+				<layout class="stick_to_object_attachment" id="align_top" offset="5" get_side="bottom" set_side="top" move_side="true" target="at0;"/>
+				<layout class="stick_to_object_attachment" id="align_left" offset="20" get_side="right" set_side="left" move_side="true" target="at0:"/>
+			</widget>
+		</container>
+		<container class="inner_box" appearance="boxes/custom/touchline/meeting titled/paper" entity_layout_id="at01" id="clvT" name="club vision titled box">
+			<translation id="title" translation_id="491850" type="use" value="Club Vision[COMMENT: AREA: Club vision panel; SUB-AREA: Panel heading; FR-BN: 23335; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title string for the club vision panel]"/>
+			<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" target="main"/>
+			<layout class="stick_to_object_attachment" id="align_bottom" offset="-6" get_side="top" set_side="bottom" target="at02"/>
+			<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main"/>
+			<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main"/>
+			<widget class="spacer" id="main">
+				<boolean id="exclude_from_find" value="true"/>
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+			</widget>
+			<widget class="spacer" id="fmin" embed_in_frame="true">
+				<boolean id="exclude_from_find" value="true"/>
+				<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0"/>
+			</widget>
+			<widget class="text" entity_layout_id="at04" id="clTX" auto_size="vertical" needs_height="true">
+				<translation id="text" translation_id="509717" type="use" value="From the board's perspective, we have faith in [%person#2-you] to make the right calls, but we'd like to remind [%person#2-you] that we would like to see players who fit the club's vision arrive.[COMMENT: AREA: Recruitment meeting; FR-BN: 32765; NOTE: Recruitment meeting staff speech]" />				<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" move_side="true" target="main"/>
+				<layout class="stick_to_object_attachment" id="align_left" offset="5" get_side="left" set_side="left" target="main"/>
+				<layout class="stick_to_object_attachment" id="align_right" offset="-5" get_side="right" set_side="right" target="main"/>
+			</widget>
+			<container class="club_vision_viewer_panel" entity_layout_id="at05" id="clvP">
+				<boolean id="show_objective_importance" value="true"/>
+				<boolean id="show_objective_type" value="false"/>
+				<boolean id="show_objective_status" value="true"/>
+				<boolean id="disable_link" value="true"/>
+				<integer id="vision_type" value="2"/>
+				<record id="object_property">
+					<string id="get_property" value="objt"/>
+					<string id="set_property" value="objt"/>
+				</record>
+				<layout class="stick_to_object_attachment" id="align_top" offset="0" get_side="bottom" set_side="top" target="at04"/>
+				<layout class="stick_to_object_attachment" id="align_bottom" offset="-10" get_side="bottom" set_side="bottom" target="main"/>
+				<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main"/>
+				<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main"/>
+			</container>
+		</container>
+		<widget class="horizontal_divider" entity_layout_id="at03" id="divd" height="5" hidden="true">
+			<layout class="stick_to_object_attachment" id="align_top" get_side="bottom" set_side="top" move_side="true" target="at01"/>
+			<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main"/>
+			<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main"/>
+		</widget>
+	</container>
+</panel>

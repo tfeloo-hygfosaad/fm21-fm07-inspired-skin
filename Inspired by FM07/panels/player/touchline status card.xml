@@ -1,0 +1,5 @@
+<panel>
+	<container id="SUBP"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></container>
+	<widget class="popup_button" id="popv" hidden="true" width="1" height="1" click_event="msis" fixed="true"/>
+	<widget class="player_availability_panel" file="player/kojuro/player availability" id="pavl"><translation id="title" translation_id="227764" type="use" value="Player Status"/></widget>
+</panel>

@@ -1,0 +1,65 @@
+<panel>
+
+	<list id="properties_to_forward">
+		<record get_property="titl" set_property="text" target="prse"/>
+		<record get_property="hint" set_property="hint" target="prse"/>
+		<record get_property="Ttea" set_property="objt" target="kIIC"/>
+		<record get_property="tact" set_property="tact" target="kIIC"/>
+		<record get_property="text" set_property="text" target="reac"/>
+		<record get_property="plRA" set_property="text" target="adEF"/>
+		<record get_property="plRC" set_property="colour" target="adEF"/>
+		<record get_property="plRs" set_property="colour" target="adEF"/>
+	</list>
+
+
+	<attachment_group class="vertical_arrange_autosize" vertical_offset="0"/>
+
+	<container class="main_transparent_box_no_margin" appearance="boxes/custom/touchline/pref row/paper">
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="2" horizontal_inset="0" />
+
+		<container class="collapsable_box" collapsed="true" id="clBX" allow_single_bar_click="true" appearance="boxes/titled/standard/paper" red_replacement="bg lighter" navigation_focus_target="true">
+			<attachment_group class="vertical_arrange_autosize" alignment="horizontal"/>
+
+			<container embed_in_frame="true"> 
+				<attachment_group class="title_embedded_panel_left" horizontal_offset="0" />
+
+				<container height="35" width="250" embed_in_frame="true">
+					<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="40, 30,-1" horizontal_gap="4" />
+
+					<widget class="text" text="--" colour="faded text" alignment="centre" height="22" style="bold" size="small"/>
+
+					<container class="kit_icon" file="generic/kit icon tactics" kit_path="default" kit_number_path="default" id="kIIC" height="30" keep_aspect_ratio="true" scale_picture="true"/>
+
+					<container>
+						<attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_inset="0" vertical_gap="0"/>
+
+						<widget class="text" id="prse" style="bold" alignment="left,bottom" auto_size="vertical"/>
+						<widget class="text" colour="faded text" size="small" height="16">
+							<translation id="text" translation_id="467980" type="use" value="Mixed[COMMENT: player training panel; multiple players selected with different settings]" />
+						</widget>
+					</container>
+				</container>
+
+			</container>
+
+			<container class="scrolling_box" height="200">
+				<container  id="scBX">
+					<attachment_group class="vertical_arrange_autosize"/>
+
+				</container>
+			</container>
+		</container>
+
+		<container id="cnRA" class="plain_box" appearance="boxes/custom/touchline/clear/paper">
+			<layout class="stick_to_sides_attachment" alignment="top, left" inset="0" apply_to_children="true" />
+			<layout class="fit_children_attachment" alignment="vertical" offset="0" gap="0"/>
+
+			<widget class="text" id="adEF" font="title" auto_size="all" />
+		</container>
+
+		<widget class="text" id="reac" colour="text" auto_size="vertical" multiline="true"/>
+
+	</container>
+
+
+</panel>

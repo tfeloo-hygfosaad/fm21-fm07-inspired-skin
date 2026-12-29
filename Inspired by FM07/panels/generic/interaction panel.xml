@@ -1,0 +1,107 @@
+<panel>
+    <attachment_group class="vertical_arrange" vertical_alignment="top" vertical_offset="0"/>
+
+    <boolean id="should_force_refresh" value="true"/>
+
+    <container>
+        <attachment_group class="vertical_arrange" vertical_layout="-1, 70" vertical_offset="0" vertical_gap="4"/>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+        <container>
+            <attachment_group class="vertical_arrange" vertical_layout="-1, 350" vertical_offset="0"/>
+
+            <animation class="fade_animation" start_value="0" end_value="1" duration="0.6" delay="0.2" end_mode="hold_end" trigger_id="hidden" trigger_start="false" trigger_end="true"/>
+
+            <!-- people interacting with -->
+            <container>
+                <attachment_group class="vertical_arrange" vertical_offset="0" horizontal_inset="20"/>
+
+                <container id="intB">
+                    <attachment_group class="horizontal_arrange_autosize_all" vertical_alignment="top, extend"/>
+                    <layout class="centre_in_parent_attachment" alignment="horizontal"/>
+                    <layout class="centre_in_parent_attachment" alignment="vertical" offset="50"/>
+                    <record id="default_properties" width="207"/>
+
+                    <!-- main person (usually a player or a board member) -->
+                    <widget class="interaction_person_info_panel" id="MnPr" disable_link="true"/>
+
+                    <!-- other people added here (usually agent) -->
+                </container>
+                
+                <!-- speech bubble -->
+                <!-- stick_to_sides all so we can position it correctly next to the current speaker -->
+                <container>
+                    <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+                    <container class="interaction_speech_bubble_panel" id="queb" show_minimise_icon="false" arrow_alignment="bottom" width="380"/>
+                </container>
+            </container>
+
+            <!-- main human response box -->
+            <container id="mnrs">
+                <attachment_group class="vertical_arrange" vertical_alignment="bottom, extend" horizontal_inset="20"/>
+
+                <container id="CViC" class="main_transparent_box_no_margin" hidden="true">
+                    <attachment_group class="vertical_arrange"/>
+
+                    <container class="club_vision_viewer_panel" id="CVis" type="1" show_objective_importance="true" show_objective_type="true" show_objective_status="false">
+                        <layout class="stick_to_sides_attachment" alignment="all" inset="10"/>
+                    </container>
+                </container>
+
+                <container class="main_transparent_box" appearance="boxes/custom/touchline/popup info/paper" navigation_container="true">
+                    <attachment_group class="vertical_arrange_autosize" vertical_alignment="bottom"/>
+                    <layout class="stick_to_sides_attachment" alignment="bottom" inset="0"/>
+
+                    <!-- gestures -->
+                    <container class="interaction_gesture_selector_panel" id="gest" hidden="true"/>
+
+                    <!-- human responses -->
+                    <container class="scrolling_box" auto_size="vertical" auto_size_maximum_height="300">
+                        <container class="interaction_grouped_response_selector_panel" id="resp"/>
+                    </container>
+                </container>
+            </container>
+        </container>
+
+        <container class="main_transparent_box_no_margin" height="70" appearance="boxes/custom/touchline/room bar/paper">
+            <attachment_group class="horizontal_arrange" horizontal_layout="-1, 200, -1" vertical_inset="2"/>
+            
+            <animation class="translate_animation" start_value="0, 1" end_value="0, 0" duration="0.3" delay="0" end_mode="hold_end" tween="ease_out_4" coord_mode="relative_to_target" trigger_id="hidden" trigger_start="false" trigger_end="true" no_clipping="true"/>
+
+            <container id="OPat">
+                <attachment_group class="horizontal_arrange" horizontal_alignment="right"/>
+                <record id="default_properties" width="200"/>
+
+                <!-- other people added here (usually assistant manager/director of football) -->
+            </container>
+
+            <!-- human manager description -->
+            <widget class="interaction_person_info_panel" id="humd" interaction_person_type="human" width="200" talk="true" disable_link="true">
+                <layout class="centre_in_parent_attachment" alignment="horizontal"/>
+            </widget>
+
+            <container>
+                <attachment_group class="horizontal_arrange" horizontal_alignment="right" horizontal_offset="8"/>
+
+                <!-- leak to press (board meetings) -->
+                <widget class="button" id="Leak" click_event="ShLk" auto_size="all" hidden="true">
+                    <translation id="text" translation_id="347777" type="use" value="Leak to Press[COMMENT: FR584; leak board room conversation to the press]"/>
+                    <layout class="centre_in_parent_attachment" alignment="vertical"/>
+                </widget>
+            </container>
+        </container>
+    </container>
+
+    <!-- featured object profile -->
+    <container>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+        <animation class="scale_animation" start_value="1, 0" end_value="1, 1" duration="0.3" delay="0.2" end_mode="hold_end" tween="ease_out" coord_mode="relative_to_target" centre_point="top" />
+        <animation class="fade_animation" start_value="0" end_value="1" duration="0.5" delay="0.2" end_mode="hold_end" trigger_id="hidden" trigger_start="false" trigger_end="true"/>
+
+        <container class="interaction_featured_object_container" id="FObP" width="220" show_dynamic_image="false">
+            <layout class="stick_to_sides_attachment" alignment="right, top" inset="0"/>
+        </container>
+    </container>
+</panel>

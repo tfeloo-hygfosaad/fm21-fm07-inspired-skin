@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='utf-8'?>
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	
+    <container>
+		<layout class="arrange_vertical_attachment" layout="30,16,12,16,-1" offset="0" gap="2" />
+        <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+		<container class="player_scout_reports_panel" file="none">
+			<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+
+			<record id="object_property" get_property="objt" set_property="objt" />
+
+			<container class="horizontal_adaptive_container" id="main" inset="0" gap="0" mode="dont_distribute">
+
+				<container default_width="-1"/>
+
+				<container id="caco" width="120" priority="1">
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+					<layout class="arrange_vertical_attachment" alignment="middle" gap="0" offset="0" />
+
+					<widget class="label" alignment="centre_x,centre_y" height="12" size="8">
+						<translation id="text" translation_id="293291" type="use" value="Current Ability" />
+					</widget>
+					<widget class="scout_stars_label" id="CAic" alignment="centre_x,centre_y" height="18" click_event="ltms"/>
+				</container>
+
+				<container id="paco" width="120" priority="1">
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+					<layout class="arrange_vertical_attachment" alignment="middle" gap="0" offset="0" />
+
+					<widget class="label" alignment="centre_x,centre_y" height="12" size="8">
+						<translation id="text" translation_id="293292" type="use" value="Potential Ability" />
+					</widget>
+					<widget class="scout_stars_label" id="PAic" alignment="centre_x,centre_y" height="18" click_event="ltms"/>
+				</container>
+					
+				<container default_width="-1"/>
+			</container>
+		</container>
+
+		<!--Player extra details (e.g. onloan at...)-->
+		<widget class="player_extra_details_text" id="plex" auto_size="vertical" multiline="false" size="10" alignment="centre_x,centre_y,can_scale">
+			<record id="object_property" get_property="PExD" />
+		</widget>
+		
+		<!-- Agreed playing time-->
+		<widget class="playing_time_label" id="sqst" auto_size="vertical" size="8" alignment="centre_x,centre_y,can_scale">
+			<record id="object_property" get_property="Pcpt" />
+		</widget>		
+		
+		<!--Value-->
+		<widget class="value_label" id="valu" auto_size="vertical" size="10" font="bold" colour="text" alignment="centre_x,centre_y,can_scale">
+			<translation id="format" translation_id="383826" type="use" value="Valued at [%cash#1-roundsmall-short][COMMENT: FR 10661; player overview; string diaplyed a player's estimated monetary value]" />
+			<record id="object_property" get_property="Pdva" dont_set_hint="true" />
+		</widget>		
+
+		<container class="vertical_adaptive_container" inset="0" offset="0" gap="4">	
+			
+			<!-- height/age/weight-->
+			<container height="38">
+				<layout class="arrange_horizontal_attachment" layout="-1,-2,-2,-2,-1" offset="0" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+				
+				<container/>
+		
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="fill" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+					<widget class="label" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<translation id="text" translation_id="316635" type="use" value="Height" />
+					</widget>
+					<widget class="height_label" id="heig" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<record id="object_property">
+							<integer id="get_property" value="Phei" />
+						</record>
+					</widget>
+				</container>
+				
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="fill" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+					<widget class="dob_label" id="dobc" display_format="0" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<record id="object_property">
+							<integer id="get_property" value="Pdob" />
+						</record>
+					</widget>					
+					<widget class="label" id="age" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<record id="object_property">
+							<integer id="get_property" value="Page" />
+						</record>
+					</widget>
+				</container>				
+				
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="fill" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+					<widget class="label" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<translation id="text" translation_id="316634" type="use" value="Weight" />
+					</widget>
+					<widget class="weight_label" id="weig" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<record id="object_property">
+							<integer id="get_property" value="Pwei" />
+						</record>
+					</widget>
+				</container>
+				
+				<container/>
+			</container>		
+			
+			<!-- wage and youth apps/club logo/expiry date and senior apps-->
+			<container height="70" priority="1">
+				<layout class="arrange_horizontal_attachment" layout="-1,-1,-1" offset="0" gap="55" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="fill" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />	
+
+					<container>
+						<layout class="arrange_vertical_attachment" layout="-4,-6" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />	
+
+						<widget class="label" id="wglb" size="8" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<translation id="text" translation_id="242353" type="use" value="Wages" />          
+						</widget>					
+						<container class="wage_label" id="wkwg" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale" format="5" >
+							<record id="object_property">
+								<integer id="get_property" value="Pcww" />
+							</record>
+						</container>
+					</container>
+					
+					<container>
+						<layout class="arrange_vertical_attachment" layout="-5,-5" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />						
+						
+						<widget class="international_appearances_label" id="youg" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<integer id="int_apps_label_format" value="4" />
+							<record id="object_property">
+								<integer id="get_property" value="Pist" />
+							</record>
+						</widget>				
+						<widget class="international_appearances_label" id="youa" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<integer id="int_apps_label_format" value="3" />
+							<record id="object_property">
+								<integer id="get_property" value="Pist" />
+							</record>
+						</widget>	
+					</container>
+				</container>	
+
+				<widget class="object_portrait_picture" id="npiB" image_alignment="centre_x,centre_y" scale_picture="true" width="70" height="70" wants_mouse_events="true" embed_in_frame="true">
+					<layout class="centre_in_parent_attachment" alignment="all" inset="0" embed_in_frame="true" />
+					
+					<record id="object_property" dont_set_hint="true" get_property="PNat" set_property="objt" />
+				</widget>					
+				
+				<container>
+					<layout class="arrange_vertical_attachment" alignment="fill" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />	
+
+					<container>
+						<layout class="arrange_vertical_attachment" layout="-4,-6" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />						
+						
+						<widget class="label" size="8" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<translation id="text" translation_id="227784" type="use" value="Expires" />
+						</widget>
+						<widget class="date_cell" id="expd" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<record id="object_property">
+								<integer id="get_property" value="Pced" />
+							</record>
+						</widget>
+					</container>
+					
+					<container>
+						<layout class="arrange_vertical_attachment" layout="-5,-5" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />						
+						
+						<widget class="international_appearances_label" id="intg" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<integer id="int_apps_label_format" value="2" />
+							<record id="object_property">
+								<integer id="get_property" value="Pist" />
+							</record>
+						</widget>
+						<widget class="international_appearances_label" id="inta" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+							<integer id="int_apps_label_format" value="1" />
+							<record id="object_property">
+								<integer id="get_property" value="Pist" />
+							</record>
+						</widget>	
+					</container>
+				</container>						
+			</container>
+			
+			<!-- left foot/right foot-->
+			<container height="30">
+				<layout class="arrange_horizontal_attachment" layout="-1,-2,-2,-1" offset="0" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+				
+				<container/>
+		
+				<container>
+					<layout class="arrange_vertical_attachment" layout="-4,-5" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+					<widget class="label" size="8" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<translation id="text" translation_id="230000" type="use" value="Left Foot" />
+					</widget>
+					<widget class="footedness_label" id="fotL" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<record id="object_property">
+							<integer id="get_property" value="Plft" />
+						</record>
+					</widget>
+				</container>						
+				
+				<container>
+					<layout class="arrange_vertical_attachment" layout="-4,-5" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+					<widget class="label" size="8" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<translation id="text" translation_id="230001" type="use" value="Right Foot" />
+					</widget>
+					<widget class="footedness_label" id="fotR" size="10" auto_size="vertical" alignment="centre_x,centre_y,can_scale">
+						<record id="object_property">
+							<integer id="get_property" value="Prft" />
+						</record>
+					</widget>
+				</container>
+				
+				<container/>
+			</container>				
+		</container>		
+	</container>  
+</panel>

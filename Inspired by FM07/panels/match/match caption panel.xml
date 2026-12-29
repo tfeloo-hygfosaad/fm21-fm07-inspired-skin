@@ -1,0 +1,83 @@
+<panel>
+	
+		<!--default text colour-->
+	<flags id="dTXc" value="black"/>
+	<!--alternative text colour-->
+	<flags id="aTXc" value="white"/>
+	<!--disallowed text colour-->
+	<flags id="iTXc" value="negative"/>
+	<!--default background colour-->
+	<flags id="dBGc" value="background"/>
+	<!--yellow card background colour-->
+	<flags id="yBGc" value="yellow"/>
+	<!--red card background colour-->
+	<flags id="rBGc" value="red"/>
+	<!--substitutes background colour-->
+	<flags id="sBGc" value="darkened text"/>
+	
+	<!--used for debug reasons-->
+	<list id="properties_to_forward">
+		<record get_property="hiVA" set_property="hidn" target="lgCP" />
+		<record get_property="hiCV" set_property="hidn" target="chVR" />
+		<record get_property="hiVD" set_property="hidn" target="DeVR" />
+		<record get_property="hiCA" set_property="hidn" target="smCP" />
+	</list>
+	
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+	<container id="lgCP" hidden="true">
+
+		<attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="middle"/>
+		
+		<animation class="fade_animation" start_value="0" end_value="1" duration="0.5" end_mode="hold_end" trigger_id="hidden" trigger_value="false"/>
+		<animation class="fade_animation" start_value="1" end_value="0" duration="0.5" end_mode="hold_end" trigger_id="hidden" trigger_value="true"/>
+
+		<container height="216" width="540"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="picture" file="pictures/touchline var board" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"/>
+			<container id="chVR">
+				<attachment_group class="vertical_arrange" vertical_layout="46,-1,40" vertical_offset="0" vertical_gap="0" horizontal_inset="12"/>
+				<container height="46"><layout class="centre_in_parent_attachment" alignment="all" offset="0" apply_to_children="true"/><widget class="picture" file="icons/custom/match/logos/VAR" red_replacement="white" image_alignment="centre" scale_picture="true" keep_aspect_ratio="true" width="120" height="32"/></container>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="6" horizontal_inset="0"/>
+				<widget class="text" id="vrST" text="CHECKING title" auto_size="vertical" alignment="centre" size="24" font="fonts/touchline heading" colour="selection">
+					<animation class="fade_animation" trigger_id="hidden" trigger_value="false" start_value="0.1" end_value="1.0" duration="0.7" end_mode="cycle" />
+				</widget><widget class="text" id="vrMD" text="CHECKING description" auto_size="vertical" alignment="centre" size="13" font="fonts/touchline heading" colour="white"/>
+				</container>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="0" horizontal_inset="0"/><widget class="text" id="vrRS" text="CHECKING subtitle" auto_size="vertical" alignment="centre" size="12" font="fonts/touchline heading" colour="white"/></container>
+			</container>
+			<container id="DeVR">
+				<attachment_group class="vertical_arrange" vertical_layout="46,-1,40" vertical_offset="0" vertical_gap="0" horizontal_inset="12"/>
+				<container height="46"><layout class="centre_in_parent_attachment" alignment="all" offset="0" apply_to_children="true"/><widget class="picture" file="icons/custom/match/logos/VAR" red_replacement="white" image_alignment="centre" scale_picture="true" keep_aspect_ratio="true" width="120" height="32"/></container>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="6" horizontal_inset="0"/>
+				<widget class="text" id="vrDT" text="DECISION title" auto_size="vertical" alignment="centre" size="13" font="fonts/touchline heading" colour="white">
+					<animation class="translate_animation" trigger_id="hidden" trigger_value="false" start_value="0.0,2.0" end_value="0.0,0.0" duration="0.8" >
+						<record id="finished_event">
+							<flags id="event_target" value="vrDD" />
+							<flags id="event_id" value="FMMH" />
+						</record>
+					</animation>
+				</widget><widget class="text" id="vrDD" text="DECISION description" auto_size="vertical" alignment="centre" size="26" font="fonts/touchline heading" colour="selection" hidden="true">
+					<animation class="fade_animation" trigger_id="hidden" trigger_value="false" start_value="0.0" end_value="1.0" delay="0.3" duration="0.6"/>
+
+					<attachment class="event_relay_attachment" event_id="FMMH">
+						<record id="action_event">
+							<flags id="event_id" value="SETP"/>
+							<flags id="event_target" value="vrDD"/>
+							<flags id="id" value="hidn"/>
+							<flags id="value" value="false"/>
+						</record>
+					</attachment>
+				</widget>
+				</container>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="0" horizontal_inset="0"/><widget class="text" id="vrDS" text="DECISION subtitle" auto_size="vertical" alignment="centre" size="12" font="fonts/touchline heading" colour="white"/></container>
+			</container>
+		</container>
+
+	</container>
+
+	<container>
+
+		<attachment_group class="horizontal_arrange" horizontal_alignment="middle" vertical_alignment="bottom" vertical_offset="30"/>
+	
+		<container id="smCP" file="match/match caption panel small" height="100" width="500"/>
+
+	</container>
+</panel>

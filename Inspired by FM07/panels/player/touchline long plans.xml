@@ -1,0 +1,7 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="table" id="lftt" layout="1,-1" mode="hide_headings" row_height="24" row_spacing="0" auto_size_rows="false" fixed_size_rows="true" row_appearance="tables/custom/touchline/clear/row" stripe_appearance="tables/custom/touchline/clear/row" row_over_appearance="tables/custom/touchline/clear/row" selected_appearance="tables/custom/touchline/clear/row" highlighted_appearance="tables/custom/touchline/clear/row" highlight_appearance="tables/custom/touchline/clear/row">
+		<list id="column_table_properties"><record id="bull"><record id="widget_info" class="picture" file="icons/16px/bullet" hidden="true"/></record><record id="text" left="0"><record id="widget_info" class="text" colour="selection" multiline="false" alignment="left,centre_y"/></record></list>
+	</widget>
+	<container hidden="true" height="24"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="table" id="futt" layout="16,-1" mode="hide_headings"><list id="column_table_properties"><record id="bull"><record id="widget_info" class="picture" file="icons/16px/bullet"/></record><record id="text"><record id="widget_info" class="text"/></record></list></widget></container>
+</panel>

@@ -1,0 +1,16 @@
+<!-- shown while a replay plays: what it is, and Skip -->
+<panel height="36" width="380">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container class="main_box" appearance="boxes/custom/touchline/popup info/paper" id="bgrn">
+		<attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="5" horizontal_gap="8" vertical_inset="1"/>
+		<container>
+			<attachment_group class="horizontal_arrange" horizontal_alignment="left,extend" horizontal_offset="0" horizontal_gap="8" vertical_inset="0"/>
+			<widget class="text" auto_size="horizontal" alignment="left,centre_y" multiline="false" font="title" colour="fg accent"><string id="text" value="Replay"/></widget>
+			<widget class="text" id="repT" alignment="left,centre_y" multiline="false" font="title" colour="text"/>
+		</container>
+		<widget class="icon_button" id="exre" icon_enabled="false" appearance="buttons/custom/touchline/bar button/button" width="70" alignment="centre" font="title" click_event="exre" controller_button="b_button">
+			<translation id="text" translation_id="332276" type="use" value="Skip[COMMENT: match_time_slider; instruction to skip the replay]"/>
+			<translation id="hint" translation_id="332275" type="use" value="Skip this replay[COMMENT: match_time_slider; instruction to skip this replay, hint tooltip]"/>
+		</widget>
+	</container>
+</panel>

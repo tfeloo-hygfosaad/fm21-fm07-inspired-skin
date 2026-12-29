@@ -1,0 +1,291 @@
+<panel>
+
+    <translation id="title" translation_id="247232" type="use" value="Fixture Details"/>
+    <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+    <container class="main_subtle_box" allow_single_bar_click="true" navigation_container="true">
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+        <container id="FREE">
+
+        </container>
+
+        <container id="NOFR">
+
+            <attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0"
+                              horizontal_alignment="horizontal" horizontal_inset="0"/>
+
+            <container class="scrolling_box" navigation_container="true">
+
+                <container>
+                    <attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="10"
+                                      horizontal_inset="0"/>
+
+                    <container>
+                        <attachment_group class="vertical_arrange_autosize" vertical_gap="2"/>
+
+                        <!--comp picture-->
+                        <widget class="object_portrait_picture" id="fxCo" scale_picture="true" height="30">
+                            <boolean id="keep_aspect_ratio" value="true"/>
+                            <flags id="image_alignment" value="centre"/>
+                            <record id="object_property">
+                                <integer id="get_property" value="fxCo"/>
+                            </record>
+                        </widget>
+
+                        <!--comp-->
+                        <widget class="fixture_name_text" id="FxNm" colour="white" alignment="centre_x"
+                                auto_size="vertical">
+                            <record id="object_property">
+                                <integer id="get_property" value="FxNm"/>
+                            </record>
+                        </widget>
+
+                        <!--date-->
+                        <widget class="date_cell" id="fxdt" alignment="centre_x" colour="white" auto_size="vertical"
+                                size="10"
+                                font="bold" navigation_focus_target="false">
+                            <string id="format" value="[%date#1-long]"/>
+                            <record id="object_property">
+                                <integer id="get_property" value="fxdt"/>
+                            </record>
+                        </widget>
+
+                        <!--how many days away-->
+                        <widget class="text" id="days" alignment="centre_x" auto_size="vertical"/>
+
+                    </container>
+
+                    <widget class="horizontal_divider"/>
+
+                    <container height="18">
+                        <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                        <!--stadium-->
+                        <widget class="stadium_button" id="stad" alignment="centre" auto_size="vertical"
+                                size="small" font="bold" colour="white" icon_alignment="centre"
+                                navigation_focus_target="false">
+                            <record id="object_property">
+                                <integer id="get_property" value="stad"/>
+                            </record>
+                        </widget>
+
+                    </container>
+
+                    <container height="240">
+                        <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+                        <widget class="stadium_picture" id="STAp" image_alignment="centre_x, centre_y"
+                                scale_picture="true" keep_aspect_ratio="true">
+                            <record id="object_property">
+                                <integer id="get_property" value="objt"/>
+                                <integer id="set_property" value="objt"/>
+                            </record>
+                        </widget>
+                    </container>
+
+
+                    <widget class="horizontal_divider"/>
+
+                    <!--logos, kits, stadium background etc-->
+                    <container height="50" priority="1">
+                        <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                        <container>
+                            <layout class="arrange_vertical_attachment" alignment="middle" offset="6"/>
+                            <layout class="stick_to_sides_attachment" alignment="horizontal" inset="10"
+                                    apply_to_children="true"/>
+
+
+                            <!--opposition logo-->
+                            <widget class="fixture_opponent_picture" id="fopP" scale_picture="true" height="50">
+                                <boolean id="keep_aspect_ratio" value="true"/>
+                                <flags id="image_alignment" value="centre"/>
+
+                                <record id="object_property">
+                                    <integer id="get_property" value="fopP"/>
+                                    <boolean id="dont_set_object" value="true"/>
+                                </record>
+                            </widget>
+
+                            <!--opponent-->
+                            <!--                            <widget class="fixture_opponent_team_button" id="fopt" icon_enabled="false"-->
+                            <!--                                    alignment="centre" size="12" font="title" height="25"-->
+                            <!--                                    navigation_focus_target="true">-->
+                            <!--                                <record id="object_property">-->
+                            <!--                                    <integer id="get_property" value="fopt"/>-->
+                            <!--                                </record>-->
+                            <!--                            </widget>-->
+
+                            <!--big badge display-->
+                            <container height="120" id="resB">
+                                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/>
+
+                                <container class="main_box" appearance="boxes/custom/darken/standard/paper">
+                                    <layout class="stick_to_sides_attachment" alignment="vertical" inset="45"/>
+                                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/>
+                                </container>
+
+                                <widget class="client_object_viewer_xml_panel" id="badg"
+                                        file="team/team upcoming fixture badges no versus">
+                                    <layout class="stick_to_sides_attachment" alignment="vertical" inset="23"/>
+                                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="20"/>
+
+                                    <record id="object_property">
+                                        <integer id="get_property" value="objt"/>
+                                        <integer id="set_property" value="objt"/>
+                                    </record>
+                                </widget>
+
+                                <widget class="fixture_full_result_text" id="FxFR"
+                                        format="[%scoreline#1-result_h_a_result]" font="title" size="20"
+                                        alignment="centre" reverse_teams="false" auto_size="all" colour="white">
+                                    <layout class="centre_in_parent_attachment" alignment="all"/>
+                                    <record id="object_property">
+                                        <integer id="get_property" value="FxFR"/>
+                                    </record>
+                                </widget>
+                            </container>
+
+                        </container>
+                    </container>
+
+                    <container>
+
+                        <attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="8"
+                                          horizontal_inset="0"/>
+
+                        <!--venue-->
+                        <widget class="fixture_venue_label" id="FxVn" alignment="centre_x" auto_size="vertical"
+                                format="1">
+                            <record id="object_property">
+                                <integer id="get_property" value="FxVn"/>
+                            </record>
+                        </widget>
+
+                        <widget class="horizontal_divider"/>
+
+                        <container>
+
+                            <attachment_group class="vertical_arrange_autosize" vertical_gap="2"/>
+
+                            <!--weather-->
+                            <widget class="weather_indicator_panel_centred" id="FxWe">
+                                <record id="object_property">
+                                    <integer id="get_property" value="FxWe"/>
+                                </record>
+                            </widget>
+
+                            <!--attendance-->
+                            <widget class="number_label" id="FxAt" alignment="centre_x" auto_size="vertical">
+                                <record id="object_property">
+                                    <integer id="get_property" value="FxAt"/>
+                                </record>
+                            </widget>
+
+                        </container>
+
+                        <container>
+                            <attachment_group class="vertical_arrange_autosize" vertical_offset="0"
+                                              horizontal_inset="0"/>
+
+                            <!--line up-->
+                            <container id="lucc">
+                                <attachment_group class="vertical_arrange_autosize" vertical_offset="0"
+                                                  horizontal_inset="0"/>
+                                <widget class="fixture_lineup_table" id="FxCL" mode="stripe_rows" auto_size="vertical">
+                                    <record id="GoaI" file="icons/16px/goal"/>
+                                    <record id="OwnI" file="icons/16px/own goal"/>
+                                    <record id="object_property">
+                                        <integer id="get_property" value="FxCL"/>
+                                    </record>
+                                    <list id="column_table_properties">
+                                        <record index="0" top="4" bottom="4" alignment="left,centre_y"/>
+                                        <record index="1" top="4" bottom="4" alignment="left,centre_y"/>
+                                        <record index="2" top="4" bottom="4" alignment="left,centre_y"/>
+                                    </list>
+                                </widget>
+
+                            </container>
+
+                            <!--team news-->
+                            <container class="inner_box" id="tmnw">
+                                <layout class="arrange_vertical_attachment" alignment="top" gap="6" offset="5"/>
+                                <layout class="fit_children_attachment" alignment="vertical,fill" gap="6" offset="5"/>
+                                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="5"
+                                        apply_to_children="true"/>
+
+                                <!--home team news title-->
+                                <widget class="text" id="htnt" auto_size="vertical" font="title" alignment="centre"/>
+
+                                <!--home team news-->
+                                <widget class="fixture_news_text" id="FxHN" auto_size="vertical" mode="stripe_rows"
+                                        auto_size_rows="true" fixed_size_rows="false" column_spacing="4"
+                                        row_spacing="2">
+                                    <record id="object_property">
+                                        <integer id="get_property" value="FxHN"/>
+                                    </record>
+
+                                    <list id="column_table_properties">
+                                        <record index="0" top="4" bottom="4" alignment="left,centre_y"/>
+                                        <record index="1" top="4" bottom="4" alignment="left,centre_y"/>
+                                    </list>
+
+                                </widget>
+
+                                <widget class="horizontal_divider"/>
+
+                                <!--away team news title-->
+                                <widget class="text" id="atnt" auto_size="vertical" font="title" alignment="centre"/>
+
+                                <!--away team news-->
+                                <widget class="fixture_news_text" id="FxAN" auto_size="vertical" mode="stripe_rows"
+                                        auto_size_rows="true" fixed_size_rows="false" column_spacing="4"
+                                        row_spacing="2">
+                                    <record id="object_property">
+                                        <integer id="get_property" value="FxAN"/>
+                                    </record>
+
+                                    <list id="column_table_properties">
+                                        <record index="0" top="4" bottom="4" alignment="left,centre_y"/>
+                                        <record index="1" top="4" bottom="4" alignment="left,centre_y"/>
+                                    </list>
+
+                                </widget>
+
+                            </container>
+                        </container>
+
+                    </container>
+
+                </container>
+            </container>
+
+            <!-- buttons area -->
+            <container id="btna">
+
+                <layout class="fit_children_attachment" alignment="vertical,extend" offset="0" gap="0"/>
+                <layout class="arrange_horizontal_attachment" alignment="right" gap="0" offset="0" wrap="true"/>
+
+                <!--past meetings button-->
+                <widget class="link_appearance_button" id="psmt" multiline="false" default_focus="true">
+                    <translation id="text" translation_id="247248" type="use" value="Past Meetings"/>
+                </widget>
+
+                <!--view match button-->
+                <widget class="link_appearance_button" id="vema">
+                    <translation id="text" translation_id="242332" type="use" value="View Match"/>
+                </widget>
+
+                <!--cancel friendly button-->
+                <widget class="button" id="cafr" click_event="caf?" multiline="false" auto_size="horizontal">
+                    <translation id="text" translation_id="242410" type="use" value="Cancel Friendly"/>
+                </widget>
+
+
+            </container>
+
+        </container>
+
+    </container>
+
+</panel>
+        <!-- main container widget -->

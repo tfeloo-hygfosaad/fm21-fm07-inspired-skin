@@ -1,0 +1,39 @@
+<!-- crests and second line on player pages, after FM07; staff keep the game's own line -->
+<panel>
+<container width="700" height="100"><layout class="stick_to_sides_attachment" alignment="left" inset="0"/><layout class="stick_to_sides_attachment" alignment="top" inset="0"/><widget class="client_object_viewer_xml_panel" file="generic/touchline person comps" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/><record id="object_property" dont_set_hint="true" get_property="Pclb" set_property="objt"/></widget></container>
+<container width="170" height="93"><layout class="stick_to_sides_attachment" alignment="right" inset="0"/><layout class="stick_to_sides_attachment" alignment="top" inset="0"/><widget class="object_portrait_picture" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre" width="150" height="80" wants_mouse_events="false"><layout class="centre_in_parent_attachment" alignment="all" offset="0"/><attachment class="test_setting_attachment" get_setting="show_badges" default_value="true" set_property="hidden"><boolean id="value" value="false"/></attachment><record id="object_property" dont_set_hint="true" get_property="Pclb" set_property="objt"/></widget></container>
+<container height="18"><layout class="stick_to_sides_attachment" alignment="top" inset="46"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="180"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+<record id="object_property"><integer id="get_property" value="Pipl"/><integer id="set_property" value="hidn"/><boolean id="dont_set_hint" value="true"/></record>
+<widget class="text" id="tcs2" size="small" font="fonts/touchline heading small" alignment="centre_x,top" multiline="false" auto_size="vertical" dont_give_default_focus="true" colour="fg alpha">
+					<record id="object_property">
+						<list id="get_properties">
+							<record>
+								<integer id="get_property" value="subt" />
+								<integer id="set_property" value="atxt" />
+								<boolean id="dont_set_hint" value="true" />
+							</record>
+							<record>
+								<integer id="get_property" value="subL" />
+								<integer id="set_property" value="text" />
+								<boolean id="dont_set_hint" value="true" />
+							</record>
+							<record>
+                    <integer id="get_property" value="ttcl" />
+                    <integer id="set_property" value="colr" />
+                  </record>
+						</list>
+					</record>
+				</widget>
+</container>
+<container height="18"><layout class="stick_to_sides_attachment" alignment="top" inset="46"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="180"/>
+<layout class="arrange_horizontal_attachment" alignment="middle" offset="0" gap="0"/>
+<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+<record id="object_property"><integer id="get_property" value="Pipl"/><integer id="set_property" value="Shwn"/><boolean id="dont_set_hint" value="true"/></record>
+<widget class="nation_button" id="tcfl" width="26" icon_only="true" label_disabled="true" format=" " colour="transparent" icon_alignment="left,centre_y"><record id="object_property" get_property="PNat"/></widget>
+<widget class="position_label" id="tcps" size="small" font="fonts/touchline heading small" display_format="0" disable_link="true" multiline="false" auto_size="horizontal" alignment="left,centre_y"><record id="object_property" dont_set_hint="true"><list id="get_properties"><record get_property="Ppos" set_property="valu"/><record get_property="ttcl" set_property="colr"/></list></record></widget>
+<widget class="text" id="tccm" size="small" font="fonts/touchline heading small" width="9" alignment="left,centre_y"><string id="text" value=","/><record id="object_property" dont_set_hint="true"><list id="get_properties"><record get_property="ttcl" set_property="colr"/></list></record></widget>
+<widget class="club_button" id="tccl" size="small" font="fonts/touchline heading small" icon_enabled="false" format="[%club#1-short]" multiline="false" auto_size="horizontal" alignment="left,centre_y"><record id="object_property" dont_set_hint="true"><list id="get_properties"><record get_property="Pclb" set_property="valu"/><record get_property="ttcl" set_property="colr"/></list></record></widget>
+<container width="5"/>
+<widget class="formatted_label" id="tuid" size="small" font="fonts/touchline heading small" alignment="left,centre_y" format="(ID:[%number#1])" dont_format_numeric_grouping="true" multiline="false" auto_size="horizontal" wants_mouse_events="false"><attachment class="test_setting_attachment" get_setting="show_unique_ids" default_value="true" set_property="hidden"><boolean id="value" value="false"/></attachment><record id="object_property" dont_set_hint="true"><list id="get_properties"><record get_property="duni" set_property="valu"/><record get_property="ttcl" set_property="colr"/></list></record></widget>
+</container>
+</panel>

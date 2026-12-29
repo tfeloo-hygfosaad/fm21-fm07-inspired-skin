@@ -1,0 +1,7 @@
+<!-- blank; the left margin equals the arrow space on the right, so the name is centred -->
+<properties>
+	<record id="image_borders" left="19" right="0" top="0" bottom="0"/>
+	<record id="image_slices" left="4" right="4" top="4" bottom="4"/>
+	<record id="font_spec"><flags id="font" value="fonts/title"/><flags id="colour" value="white"/></record>
+	<record id="secondary_icon_properties" red_replacement="white"/>
+</properties>

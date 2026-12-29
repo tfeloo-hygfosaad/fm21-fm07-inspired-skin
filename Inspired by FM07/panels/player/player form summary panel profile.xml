@@ -1,0 +1,87 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="left" inset="10" apply_to_children="true" />
+			<widget class="text" font="table_heading" colour="text" alignment="left,centre_y" auto_size="horizontal">
+				<translation id="text" translation_id="348167" type="use" value="Last 5 Games" />
+			</widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container>
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+				<widget class="label" id="nfrm" size="11" alignment="centre" hidden="true">
+					<translation id="text" translation_id="338020" type="use" value="None available" />
+				</widget>
+				<container class="vertical_adaptive_container" id="cont">
+					<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+					<widget class="graph" id="grap" draw_shadows="true" inset="1" priority="1000" minimum_height="98" show_instant_hint="false">
+						<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+						<record id="instant_hint">
+							<string id="format" value="[%fraction#1-3.2]" />
+						</record>
+						<record id="default_series_properties" colour="selection" type="bar" />
+						<record id="x_axis">
+							<string id="format" value="[%fraction#1-3.0]" />
+							<translation id="title" translation_id="242774" type="use" value="Match" />
+						</record>
+						<record id="y_axis">
+							<string id="format" value="[%fraction#1-3.0]" />
+							<record id="title_font" style="vertical" />
+							<translation id="title" translation_id="242661" type="use" value="Rating" />
+						</record>
+						<list id="grid_line_styles">
+							<record colour="graph row" />
+							<record colour="graph row" />
+						</list>
+					</widget>
+					<widget class="table" id="summ" layout="-1,-1" mode="fill_rows, stripe_rows" priority="1" row_height="19" row_spacing="0" minimum_height="114">
+						<list id="column_widget_properties">
+							<record indx="1" spec="text" colour="selection" alignment="right" />
+						</list>
+						<record id="default_properties">
+							<flags id="alignment" value="left,centre_y" />
+						</record>
+						<list id="column_table_properties">
+							<record indx="0" sort_disabled="true" />
+							<record indx="1" sort_disabled="true" />
+						</list>
+						<widget class="label" col="0" row="0">
+							<translation id="text" translation_id="247584" type="use" value="Appearances" />
+						</widget>
+						<widget class="label" id="apps" col="1" row="0" />
+						<widget class="label" col="0" row="1">
+							<translation id="text" translation_id="247585" type="use" value="Maximum Rating" />
+						</widget>
+						<widget class="number_label" id="mxrt" col="1" row="1" />
+						<widget class="label" col="0" row="2">
+							<translation id="text" translation_id="247586" type="use" value="Minimum Rating" />
+						</widget>
+						<widget class="number_label" id="mnrt" col="1" row="2" />
+						<widget class="label" col="0" row="3">
+							<translation id="text" translation_id="247587" type="use" value="Average Rating" />
+						</widget>
+						<widget class="number_label" id="avrt" col="1" row="3" />
+						<widget class="label" col="0" row="4">
+							<translation id="text" translation_id="247588" type="use" value="Goals Scored" />
+						</widget>
+						<widget class="label" id="glsc" col="1" row="4" />
+						<widget class="label" col="0" row="5">
+							<translation id="text" translation_id="247589" type="use" value="Goals Conceded" />
+						</widget>
+						<widget class="label" id="glcd" col="1" row="5" />
+						<widget class="label" col="0" row="6">
+							<translation id="text" translation_id="247590" type="use" value="Assists" />
+						</widget>
+						<widget class="label" id="asst" col="1" row="6" />
+					</widget>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

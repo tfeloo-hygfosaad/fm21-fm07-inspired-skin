@@ -1,0 +1,7 @@
+<panel height="25">
+  <translation id="hint" translation_id="242285" type="use" value="Schedule" />
+
+  <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+  <widget class="picture" id="pict" file="icons/26px/schedule" image_alignment="centre" red_replacement="sidebar text"/>
+</panel>

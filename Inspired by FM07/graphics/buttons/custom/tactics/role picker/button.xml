@@ -1,0 +1,11 @@
+<!-- touchline -->
+<properties>
+	<record id="image_borders" left="6" right="4" top="1" bottom="1"/>
+	<record id="image_slices" left="4" right="4" top="4" bottom="4"/>
+	<record id="font_spec">
+		<flags id="font" value="fonts/button"/>
+		<flags id="colour" value="white"/>
+	</record>
+	<record id="primary_icon_properties" red_replacement="white"/>
+	<record id="secondary_icon_properties" red_replacement="white"/>
+</properties>

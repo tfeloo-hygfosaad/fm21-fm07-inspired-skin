@@ -1,0 +1,4 @@
+<properties>
+	<record id="image_borders" left="0" right="0" top="0" bottom="0"/>
+	<record id="font_spec"><flags id="font" value="fonts/button"/><colour id="colr" name="text"/></record>
+</properties>

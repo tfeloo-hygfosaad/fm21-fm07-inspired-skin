@@ -1,0 +1,22 @@
+<record>
+	<string id="file_name" value="TouchlineSans-Bold.ttf"/>
+	<real id="font_size_small" value="7" />
+	<real id="font_size_normal" value="8.5" />
+	<real id="font_size_large" value="10" />
+	<real id="font_size_xlarge" value="12" />
+	<real id="font_size_xxlarge" value="15" />
+
+	<colour id="fill_colour" name="text"/>
+
+	<list id="shadows">
+		<record>
+			<integer id="x_offset" value="1"/>
+			<integer id="y_offset" value="1"/>
+			<integer id="blur_radius" value="2"/>
+			<integer id="colour_red" value="0"/>
+			<integer id="colour_green" value="0"/>
+			<integer id="colour_blue" value="0"/>
+			<integer id="colour_alpha" value="95"/>
+		</record>
+	</list>
+</record>

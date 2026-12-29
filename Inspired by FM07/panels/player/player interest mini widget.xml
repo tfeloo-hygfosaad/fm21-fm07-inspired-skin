@@ -1,0 +1,38 @@
+<panel height="60" width="300">
+	<list id="draw_order">
+		<record entity_layout_id="at00" />
+		<record entity_layout_id="at01" />
+		<record entity_layout_id="at02" />
+	</list>
+	<widget class="spacer" id="main">
+		<boolean id="exclude_from_find" value="true" />
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+	</widget>
+	<widget class="spacer" id="fmin" embed_in_frame="true">
+		<boolean id="exclude_from_find" value="true" />
+		<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+	</widget>
+	<widget class="client_action_icon_button" entity_layout_id="at02" id="acBT" width="96" height="28" alignment="centre" name="speak to agent button">
+		<translation id="text" translation_id="515101" type="use" value="Ask Agent[COMMENT: AREA: Player Shortlist; SUB-AREA:Shortlisted player table player interest widget FR-BN: 32754; NOTE: Discuss interest with agent button text]" />
+		<string id="ignore_top_level_submenus" value="true" />
+		<string id="force_display_text" value="true" />
+		<string id="action_id" value="aPdA" />
+		<layout class="centre_in_parent_attachment" alignment="vertical" />
+		<layout class="stick_to_object_attachment" id="align_right" offset="-10" get_side="right" set_side="right" move_side="true" target="main" />
+	</widget>
+	<widget class="link_button_title" entity_layout_id="at00" id="lnKB" height="30" name="link">
+		<string id="section" value="Ptin" />
+		<string id="font" value="bold" />
+		<string id="colour" value="text" />
+		<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="top" set_side="top" move_side="true" target="main" />
+		<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main" />
+		<layout class="stick_to_object_attachment" id="align_right" offset="-10" get_side="left" set_side="right" target="at02" />
+	</widget>
+	<widget class="text" entity_layout_id="at01" id="desT" name="description" alignment="centre_y, left" colour="faded text">
+		<translation id="text" translation_id="515102" type="use" value="No information[COMMENT: AREA: Player Shortlist; SUB-AREA:Shortlisted player table player interest widget FR-BN: 32754; NOTE: Discuss interest with agent widget default text]" />
+		<layout class="stick_to_object_attachment" id="align_top" get_side="bottom" set_side="top" target="at00" />
+		<layout class="stick_to_object_attachment" id="align_bottom" get_side="bottom" set_side="bottom" target="main" />
+		<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main" />
+		<layout class="stick_to_object_attachment" id="align_right" offset="-10" get_side="left" set_side="right" target="at02" />
+	</widget>
+</panel>

@@ -1,0 +1,15 @@
+<!-- art from the FM2012 "2007" skin by Cleiria -->
+<properties>
+	<record id="image_borders" left="8" right="8" top="33" bottom="8"/>
+	<record id="image_slices" left="36" right="36" top="53" bottom="30"/>
+	<integer id="text_top_inset" value="4"/>
+	<integer id="text_bottom_inset" value="0"/>
+	<integer id="text_left_inset" value="12"/>
+	<integer id="text_right_inset" value="12"/>
+	<record id="font_spec">
+		<flags id="font" value="bold"/>
+		<colour id="colr" name="selection"/>
+		<flags id="size" value="normal"/>
+	</record>
+	<boolean id="blurred" value="false"/>
+</properties>

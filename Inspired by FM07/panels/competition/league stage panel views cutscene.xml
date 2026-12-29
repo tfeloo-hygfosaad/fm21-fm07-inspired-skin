@@ -1,0 +1,25 @@
+<record>
+  <list id="views">
+
+    <!-- Overall stats with position change-->
+    <!-- Used in the match -->
+    <record id="ovrC">
+      <translation id="text" translation_id="359652" type="use" value="Overall[COMMENT: league_table; use top 10 matches; category for stats relating to performance at home or away]" />
+      <record id="view">
+        <!-- Main league position -->
+        <record id="Lpos"  style="bold" colour="white" font="fonts/touchline sheet" alignment="centre" width="60"/>
+        <!-- Team name -->
+        <record id="Ttea" font="fonts/touchline sheet" colour="white"/>
+					
+        <!-- Overall played -->
+        <record id="LOpl" font="fonts/touchline sheet" colour="white"/>
+        <!-- Overall goal difference -->
+        <record id="LOgd" font="fonts/touchline sheet" colour="white"/>
+				<!-- Overall goal difference -->
+        <record id="LOpo" font="fonts/touchline sheet" colour="white" style="bold"/>
+
+      </record>
+    </record>
+
+  </list>
+</record>

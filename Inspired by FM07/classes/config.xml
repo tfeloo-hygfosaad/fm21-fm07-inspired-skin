@@ -1,0 +1,5 @@
+<record>
+	<!-- required: without preload the classes in this folder are ignored and hide the originals -->
+	<boolean id="preload" value="true"/>
+	<boolean id="cache" value="true"/>
+</record>

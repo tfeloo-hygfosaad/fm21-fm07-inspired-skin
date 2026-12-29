@@ -1,0 +1,45 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+	<boolean id="should_force_refresh" value="true" />
+	<container class="main_box" appearance="boxes/custom/touchline/panel/paper" hide_title="true">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+		<container class="horizontal_adaptive_container" draw_vertical_dividers="true" mode="distribute_equally">
+			<global id="gap" name="ui.main_box_gap" />
+			<container class="vertical_adaptive_container" default_width="280" minimum_width="100">
+				<widget class="picture" id="prop" height="310" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre_x, centre_y">
+					<record id="object_property">
+						<list id="get_properties">
+							<record get_property="fcgn" />
+							<record get_property="Pfke" />
+							<record get_property="prpc" set_property="valu" />
+						</list>
+					</record>
+				</widget>
+				<widget class="player_extra_details_text" height="25" font="title" alignment="centre_x,centre_y" multiline="false">
+					<record id="object_property" get_property="PExD" />
+				</widget>
+			</container>
+			<container class="vertical_adaptive_container" default_width="-1">
+				<global id="gap" name="ui.main_box_gap" />
+				<container default_height="-1">
+					<widget class="object_portrait_picture" id="pclB" image_alignment="centre" scale_picture="true" wants_mouse_events="true">
+						<layout class="stick_to_sides_attachment" alignment="all" inset="0,0,0,0" />
+						<record id="object_property" dont_set_hint="true" get_property="Pclb" set_property="objt" />
+					</widget>
+				</container>
+				<container id="ppaa" default_height="-1">
+					<layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal,top" apply_to_children="true" inset="0" />
+					<container class="inner_box" id="ovrv" appearance="">
+						<string id="title" value="" />
+						<layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0" />
+						<layout class="stick_to_sides_attachment" alignment="top" inset="0" />
+						<layout class="stick_to_sides_attachment" alignment="horizontal,top" apply_to_children="true" inset="0" />
+						<widget class="person_attributes_analyser_panel" id="ofap" file="player/player attribute analyser outfield" hidden="false" auto_size="vertical" />
+						<widget class="person_attributes_analyser_panel" id="gkap" file="player/player attribute analyser goalkeeper" hidden="true" auto_size="vertical" />
+					</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

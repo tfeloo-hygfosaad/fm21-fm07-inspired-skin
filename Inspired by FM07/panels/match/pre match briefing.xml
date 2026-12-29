@@ -1,0 +1,37 @@
+<!-- briefing: grass, info bar, one titled panel per topic -->
+<panel>
+	<flags id="intro_appearance" value="boxes/custom/reactions/intro/paper" />
+	<flags id="manager_comment_appearance" value="boxes/custom/reactions/statement/paper" />
+	<flags id="player_reaction_good_appearance" value="boxes/custom/reactions/positive/paper" />
+	<flags id="player_reaction_neutral_appearance" value="boxes/custom/reactions/neutral/paper" />
+	<flags id="player_reaction_bad_appearance" value="boxes/custom/reactions/negative/paper" />
+	<flags id="outro_appearance" value="boxes/custom/reactions/intro/paper" />
+	<flags id="player_reaction_good_image" value="icons/16px/thumbs up" />
+	<flags id="player_reaction_bad_image" value="icons/16px/thumbs down" />
+	<boolean id="save_session_state" value="true" />
+
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="background" file="backgrounds/default" id="tcBg"/>
+	<container>
+		<layout class="stick_to_sides_attachment" alignment="all" inset="6" apply_to_children="true"/>
+		<container>
+			<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="6"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+			<container class="main_transparent_box" height="56" appearance="boxes/custom/touchline/panel/paper">
+				<attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="4"/>
+				<widget class="text" alignment="centre" auto_size="vertical">
+					<translation id="text" translation_id="509182" type="use" value="The chosen matchday squad has been informed of the team and tactical plan for the upcoming match[COMMENT: AREA: Pre-match briefing; SUB-AREA: description for the panel; FR-BN: 30879; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: ]" />
+				</widget>
+				<widget class="text" alignment="centre" font="title" auto_size="vertical">
+					<translation id="text" translation_id="509183" type="use" value="Notable Reactions[COMMENT: AREA: Pre-match briefing; SUB-AREA: title for a section; FR-BN: 30879; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: The section is showing noteable reactions to the confirmed tactics for the match]" />
+				</widget>
+			</container>
+
+			<!-- the game adds the topics here -->
+			<container id="brMN">
+				<attachment_group class="horizontal_arrange" horizontal_alignment="fill" horizontal_offset="0" horizontal_gap="6" vertical_alignment="vertical" vertical_inset="0" />
+			</container>
+		</container>
+	</container>
+</panel>

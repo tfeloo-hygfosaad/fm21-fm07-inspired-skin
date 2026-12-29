@@ -1,0 +1,50 @@
+<panel>
+    <container id="SUBP" class="main_box" appearance="boxes/custom/touchline/titled/paper">
+        <layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="4"/>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+    </container>
+
+    <widget class="popup_button" id="popv" auto_size="horizontal" height="20" click_event="msis"
+            appearance="buttons/custom/customise panel/button" fixed="true" prme="false" navigation_focus_target="true">
+        <layout class="stick_to_sides_attachment" alignment="right,top" inset="4"/>
+    </widget>
+
+    <!--  Pros e contras-->
+    <widget class="player_scout_reports_panel" id="srp1" file="player/selector/player scout report small procons"
+            late_loading="true">
+        <translation id="title" type="use" value="ProCons"/>
+    </widget>
+
+    <!--  Biografia-->
+    <widget class="person_history_biography_panel" id="phb1" file="person/person history biography no title"
+            late_loading="true">
+        <translation id="title" translation_id="295868" type="use"
+                     value="Biography[COMMENT: player history panel; title of biography titled box]"/>
+    </widget>
+
+    <!--Comparação-->
+    <widget class="player_scout_reports_panel" id="pscR" file="player/player scout report comparison small"
+            late_loading="true">
+        <translation id="title" translation_id="248428" type="use" value="Comparison"/>
+    </widget>
+
+    <!--Grafico-->
+    <widget file="player/player attribute analyser panel" id="paAn" class="client_object_viewer_xml_panel"
+            late_loading="true">
+        <translation id="title" translation_id="334971" type="use"
+                     value="Attribute Analysis[COMMENT: player overview; title for a panel showing an attribute analyisis diagram]"/>
+    </widget>
+
+    <widget class="playing_history_summary_panel" file="player/playing history summary small" id="Pcrs"
+            late_loading="true">
+        <translation id="title" translation_id="247605" type="use" value="Career Stats"/>
+    </widget>
+
+    <!--Performance-->
+    <widget class="data_analyst_visualisation_widget" id="visU" visualisation_type="3" data_type="2" category="11"
+            file="player/kojuro/global performance">
+        <record id="object_property" get_property="objt" set_property="objt"/>
+        <translation id="title" value="Performance"/>
+    </widget>
+
+ </panel>

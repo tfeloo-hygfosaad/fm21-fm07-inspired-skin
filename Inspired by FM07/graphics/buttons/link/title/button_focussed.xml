@@ -1,0 +1,6 @@
+<properties>
+	<record id="image_borders" left="0" right="19" top="0" bottom="0"/>
+	<record id="image_slices" left="8" right="19"/>
+	<record id="font_spec"><flags id="font" value="title"/><colour id="colour" name="title"/></record>
+	<colour id="red_replacement" name="title"/>
+</properties>

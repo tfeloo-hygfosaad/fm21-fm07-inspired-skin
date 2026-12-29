@@ -1,0 +1,5 @@
+<panel height="25" navigation_focus_target="false">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+	<widget class="picture" id="pict" file="icons/26px/goal" image_alignment="centre" red_replacement="sidebar text"/>
+</panel>

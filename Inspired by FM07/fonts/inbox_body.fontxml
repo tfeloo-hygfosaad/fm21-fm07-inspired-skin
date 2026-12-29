@@ -1,0 +1,6 @@
+<record>
+	<string id="file_name" value="text.xml"/>
+	<!--<colour id="fill_colour" name="text"/>-->
+	<real id="extra_height" value="4.0"/>
+	<colour id="fill_colour" name="text"/>
+</record>

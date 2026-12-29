@@ -1,0 +1,10 @@
+<properties>
+	<record id="image_borders" left="4" right="4" top="24" bottom="4"/>
+	<record id="image_slices" left="4" right="4" top="4" bottom="4"/>
+	<integer id="text_top_inset" value="4"/>
+	<integer id="text_left_inset" value="4"/>
+	<record id="font_spec">
+		<flags id="font" value="bold"/>
+		<colour id="colr" name="selection"/>
+	</record>
+</properties>

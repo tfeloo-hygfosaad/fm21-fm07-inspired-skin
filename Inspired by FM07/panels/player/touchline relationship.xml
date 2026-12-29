@@ -1,0 +1,12 @@
+<panel>
+	<colour id="pVgC" name="selection"/>
+	<colour id="pgCl" name="selection"/>
+	<colour id="pACl" name="selection"/>
+	<colour id="pCTr" name="selection"/>
+	<colour id="prVr" name="selection"/>
+	<colour id="pAdv" name="selection"/>
+	<colour id="pCds" name="selection"/>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container hidden="true"><widget class="picture" id="hrcI" width="18"/></container>
+	<widget class="label" id="relL" colour="selection" alignment="left,centre_y" auto_size="none"/>
+</panel>

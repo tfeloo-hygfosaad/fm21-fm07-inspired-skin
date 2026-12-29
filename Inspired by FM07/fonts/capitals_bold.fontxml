@@ -1,0 +1,8 @@
+<record>
+	<string id="file_name" value="TouchlineSans-Bold.ttf" />
+	
+  <integer id="extra_spacing" value="0.5" />
+	
+
+	<colour id="fill_colour" name="text"/>
+</record>

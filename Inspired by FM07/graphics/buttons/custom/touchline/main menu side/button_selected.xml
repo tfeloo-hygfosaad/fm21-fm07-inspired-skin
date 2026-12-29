@@ -1,0 +1,8 @@
+<properties>
+	<record id="image_borders" left="8" right="8" top="3" bottom="3"/>
+	<record id="image_slices" left="4" right="4" top="0" bottom="0"/>
+	<record id="font_spec">
+		<flags id="font" value="fonts/text"/>
+		<flags id="colour" value="white"/>
+	</record>
+</properties>

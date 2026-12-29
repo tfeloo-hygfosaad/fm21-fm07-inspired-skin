@@ -1,0 +1,5 @@
+<!-- icon bar in its object's own colours -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="main_box" appearance="boxes/custom/touchline/icon bar/paper"><record id="object_property"><list id="get_properties"><record get_property="tbcl" set_property="rrep"/></list></record></widget><widget class="main_box" appearance="boxes/custom/touchline/icon bar gloss/paper"/><widget class="main_box" appearance="boxes/custom/touchline/icon bar line/paper"><record id="object_property"><list id="get_properties"><record get_property="ttcl" set_property="rrep"/></list></record></widget>
+</panel>

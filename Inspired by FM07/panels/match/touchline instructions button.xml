@@ -1,0 +1,7 @@
+<!-- same parts as team/team instructions button panel match.xml, sized for the match sidebar -->
+<panel height="24">
+	<boolean id="actions" value="true"/>
+	<list id="properties_to_forward"><record get_property="text" target="teIn"/><record get_property="clke" target="teIn"/><record get_property="aprn" target="teIn"/></list>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="icon_button" id="teIn" secondary_icon_enabled="false" font="title" size="normal" alignment="left,centre_y" icon_enabled="false"><translation id="text" translation_id="343974" type="use" value="Instructions"/></widget>
+</panel>

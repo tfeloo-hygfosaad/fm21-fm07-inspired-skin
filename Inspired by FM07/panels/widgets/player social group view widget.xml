@@ -1,0 +1,5 @@
+<panel>
+	<list id="properties_to_forward"><record get_property="colr" set_property="colr" target="socL"/></list>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="link_text" id="socL" multiline="false" alignment="left,centre_y"/>
+</panel>

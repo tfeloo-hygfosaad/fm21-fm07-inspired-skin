@@ -1,0 +1,59 @@
+<panel>
+	<!--FMCreators.com-->
+	<!--This panel is for the mini overview stats we get on the match overview page-->
+	<attachment_group class="vertical_arrange_autosize" />
+
+	<boolean id="show_bars" value="false" />
+
+	<list id="preset_stats_list">
+		<record id="m_sg" /> <!-- Shots -->
+		<record id="m_on" /> <!-- On Target -->
+		<record id="m_xg" /> <!-- Xg -->
+		<record id="m_ww" /> <!-- Woodwork -->
+		<record id="m_hc" /> <!-- Half Chances -->
+		<record id="m_cl" /> <!-- Clearcut Chances -->
+		<record id="m_ls" /> <!-- Long Shots -->		
+		<record id="m_cr" /> <!-- Corners -->
+		<record id="m_fl" /> <!-- Fouls -->
+		<record id="m_fk" /> <!-- Free Kicks -->		
+		<record id="m_os" /> <!-- Offsides -->
+		<record id="m_yc" /> <!-- Yellow Cards -->
+		<record id="m_rc" /> <!-- Red Cards -->
+		<record id="m_pc" /> <!-- Passes Completed -->
+		<record id="m_tw" /> <!-- Tackles Won -->
+		<record id="m_hw" /> <!-- Headers Won -->
+		<record id="m_cc" /> <!-- Crosses Completed -->				
+		<record id="m_ps" /> <!-- Possession -->
+		<record id="m_av" /> <!-- Possession -->		
+		
+		<!--- BELOW ARE SOME ADDITIONAL STATS YOU CAN ADD> JUST REMOVE THE COMMENT TAGS AROUND THE RECORD  -->
+		
+		<!-- <record id="m_pd" /> -->	 <!-- Passes Defence -->
+		<!-- <record id="m_pm" /> --> <!-- Passes Midfield -->		
+		<!-- <record id="m_pa" /> --> <!-- Passes Attack -->
+
+		<!-- <record id="m_st" /> --> <!-- Saves Tipped -->
+		<!-- <record id="m_sh" /> --> <!-- Saves Held -->
+		<!-- <record id="m_sp" /> --> <!-- Saves Parried -->
+		<!-- <record id="m_ti" /> --> <!-- Throw Ins -->
+		
+		
+	</list>
+
+	<widget class="table" id="mstn" layout="5,-2,-6,-2,5" mode="printable" row_spacing="2" row_height="22" fixed_size_rows="true" auto_size="vertical">
+
+		<list id="column_widget_properties">
+			<record indx="1" alignment="left,centre_y" colour="text" style="bold"/>
+			<record indx="2" alignment="centre" colour="text" />
+			<record indx="3" alignment="right,centre_y" colour="text" style="bold"/>
+		</list>
+
+		<list id="column_table_properties">
+			<record indx="1" id="home" sort_disabled="true" />
+			<record indx="2" id="labl" sort_disabled="true" />
+			<record indx="3" id="away" sort_disabled="true" />
+		</list>
+
+	</widget>
+
+</panel>

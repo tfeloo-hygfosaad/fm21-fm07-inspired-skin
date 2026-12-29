@@ -1,0 +1,127 @@
+<!-- a finished match; laid out like match/match day header panel.xml -->
+<panel height="101">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<boolean id="should_force_refresh" value="true"/>
+	
+	<widget class="picture" file="boxes/custom/touchline/header curve/grass" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></widget>
+	<container><attachment_group class="horizontal_arrange" horizontal_layout="-1,-1" horizontal_gap="0" horizontal_offset="0" vertical_inset="0"/><widget class="client_object_viewer_xml_panel" file="match/touchline match half left"><record id="object_property" dont_set_hint="true" get_property="home" set_property="objt"/></widget><widget class="client_object_viewer_xml_panel" file="match/touchline match half right"><record id="object_property" dont_set_hint="true" get_property="away" set_property="objt"/></widget></container>
+	<container navigation_container="true">
+		<container><layout class="stick_to_sides_attachment" alignment="all" inset="0"/><container class="main_box" appearance="boxes/custom/touchline/scoreboard/paper" width="368" height="56"><layout class="centre_in_parent_attachment" alignment="horizontal" offset="0"/><layout class="stick_to_sides_attachment" alignment="top" inset="16"/>
+			<attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_gap="2" horizontal_inset="4"/>
+			<container height="25"><layout class="arrange_horizontal_attachment" alignment="middle" offset="0" gap="6"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+				<widget class="text" id="T1sc" size="20" font="fonts/touchline heading" colour="selection" alignment="centre" auto_size="horizontal"/><widget class="text" text="-" size="20" font="fonts/touchline heading" colour="selection" alignment="centre" auto_size="horizontal"/><widget class="text" id="T2sc" size="20" font="fonts/touchline heading" colour="selection" alignment="centre" auto_size="horizontal"/>
+			</container>
+			<container height="16"><layout class="arrange_horizontal_attachment" alignment="middle" offset="0" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="comp_button" alignment="left, centre_y" auto_size="horizontal" colour="white" icon_enabled="false" no_object_text="" navigation_focus_target="false" size="small" font="fonts/touchline heading small">
+			<record id="object_property" get_property="fxCo" set_property="valu" />
+		</widget><widget class="text" alignment="left, centre_y" auto_size="horizontal" colour="white" value="-" size="small" font="fonts/touchline heading small"/><widget class="date_cell" id="fxdV" format="[%date#1-long]" auto_size="horizontal" alignment="left, centre_y" colour="white" navigation_focus_target="false" size="small" font="fonts/touchline heading small">
+			<record id="object_property">
+				<integer id="get_property" value="fxdt" />
+			</record>
+		</widget></container>
+			<container hidden="true" height="1"><widget class="text_button" id="T1nm"/><widget class="text_button" id="T2nm"/></container>
+		</container></container>
+		<container height="28"><layout class="stick_to_sides_attachment" alignment="bottom" inset="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="150"/>
+			<layout class="arrange_horizontal_attachment" alignment="left" offset="506" gap="4"/>
+			<layout class="centre_in_parent_attachment" alignment="vertical" offset="0" apply_to_children="true"/>
+			<container id="ctnu" file="generic/continue" height="26" width="170"/><container width="16" height="10"/><widget class="screen_history_button" id="back" fixed="true" width="26" appearance="buttons/custom/touchline/centred/back/button" icon_alignment="centre" controller_button="b_button" height="26" gamepad_icon_alignment="top,centre_x">
+			<attachment class="get_global_attachment" get_property="hnpt" set_property="itms" />
+			<record id="primary_icon_properties" red_replacement="text" />
+			<record id="click_event" event_id="GOTO" event_target="brow" scin="-3" />
+
+		</widget><container width="20" height="10"/><widget class="screen_history_button" id="forw" fixed="true" width="26" appearance="buttons/custom/touchline/centred/next/button" icon_alignment="centre" gamepad_icon_alignment="top,centre_x" height="26">
+				<attachment class="get_global_attachment" get_property="hnit" set_property="itms" />
+				<record id="click_event" event_id="GOTO" event_target="brow" scin="-2" />
+				<string id="controller_button" value="right_shoulder" />
+				<attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+			</widget><container width="36" height="10"/><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="popup_button" id="tcMg" fixed="true" appearance="buttons/custom/touchline/centred/manager/button" height="25" disable_wheel="true" secondary_icon_enabled="false" auto_size="horizontal" alignment="left,centre_y"><string id="text" value="Manager"/><attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+<record id="items" fixed="true"><flags id="event_target" value="scrC"/><list id="items"><record><translation id="text" translation_id="452630" type="use" value="Homepage"/><flags id="event_id" value="GCMH"/><flags id="event_target" value="glob"/></record><record><translation id="text" translation_id="292811" type="use" value="Inbox"/><flags id="event_id" value="INBX"/><flags id="event_target" value="scrC"/></record><record><translation id="text" translation_id="242285" type="use" value="Schedule"/><flags id="event_id" value="sFIX"/><flags id="event_target" value="scrC"/></record><record id="----"/><record><translation id="text" translation_id="365175" type="use" value="Change Manager"/><flags id="event_id" value="CPLR"/><flags id="event_target" value="glob"/></record><record><translation id="text" translation_id="295849" type="use" value="Add New Manager"/><flags id="event_id" value="ADDM"/><flags id="event_target" value="glob"/></record><record id="----"/><record><translation id="text" translation_id="247121" type="use" value="Game Status"/><flags id="event_id" value="STAT"/><flags id="event_target" value="scrC"/></record></list></record>
+<attachment class="test_multiple_globals_attachment" default_value="true">
+					<list id="get_properties">
+						<record get_property="gset" test_mode="equal" value="false" />
+						<record get_property="iVMg" test_mode="equal" comparison_mode="or" value="true" />
+					</list>
+					<integer id="set_property" value="hidn" />
+				</attachment></widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="popup_button" id="ChMN" secondary_icon_enabled="false" appearance="buttons/custom/touchline/centred/manager/button" disable_wheel="true" height="25" auto_size="horizontal" text="-" alignment="left,centre_y">
+				<event id="click_notification_event" event_id="FM" item="NULL" />
+				<event id="menu_layout_notification_event" event_id="mlne" event_target="ChMN" />
+				<attachment class="get_global_attachment" get_property="Hmen" set_property="itms" />
+				<attachment class="get_global_attachment" get_property="HmeV" set_property="Shwn" skip_if_null="false" />
+				<attachment class="get_global_attachment" get_property="HmeD" set_property="disa" skip_if_null="false" />
+				<attachment class="get_global_attachment" get_property="CHum" set_property="slct" />
+				<attachment class="test_screen_size_attachment">
+					<list id="properties">
+						<record>
+							<flags id="alignment" value="horizontal" />
+							<integer id="min_value" value="1280" />
+							<integer id="max_value" value="10000" />
+							<symbol id="set_property" value="auto_size_maximum_width" />
+							<integer id="true_value" value="400" />
+							<integer id="false_value" value="65" />
+						</record>
+					</list>
+				</attachment>
+			</widget><widget class="world_popup_button" id="wrld" height="25" appearance="buttons/custom/touchline/centred/world/button" secondary_icon_enabled="false" alignment="left,centre_y" auto_size="horizontal"><translation id="text" translation_id="227362" type="use" value="World"/><attachment class="test_global_attachment" get_property="MnuS" mode="not_equal" value="true" set_property="disa" skip_if_null="true" />
+				<attachment class="test_multiple_globals_attachment" default_value="true">
+					<list id="get_properties">
+						<record get_property="gset" test_mode="equal" value="false" />
+						<record get_property="iVMg" test_mode="equal" comparison_mode="or" value="true" />
+					</list>
+					<integer id="set_property" value="hidn" />
+				</attachment>
+			</widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="icon_button" appearance="buttons/custom/touchline/centred/help/button" disabled="true" height="25" auto_size="horizontal" alignment="left,centre_y"><translation id="text" translation_id="466619" type="use" value="Help[COMMENT: Help button on titlebar]"/></widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/><widget class="popup_button" id="fmst" fixed="true" appearance="buttons/custom/touchline/centred/options/button" height="25" disable_wheel="true" secondary_icon_enabled="false" controller_button="select_button" auto_size="horizontal" alignment="left,centre_y"><translation id="text" translation_id="292829" type="use" value="Options[COMMENT: menubar game options button]"/>
+				<event id="click_notification_event" event_id="FM" item="NULL" />
+				<event id="menu_layout_notification_event" event_id="mlne" event_target="fmst" />
+				<record id="items" file="menus/game" />
+				<translation id="hint" translation_id="292829" type="use" value="Options[COMMENT: menubar game options button]" />
+			</widget><widget class="main_box" appearance="boxes/custom/touchline/slash/paper" width="12" height="22"/>
+		</container>
+		<container height="28" width="700"><layout class="stick_to_sides_attachment" alignment="bottom" inset="0"/><layout class="stick_to_sides_attachment" alignment="right" inset="4"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><container class="match_playback_control_container" file="">
+			<attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="0" />
+
+			<record id="object_property" get_property="maCo" set_property="maCo" />
+
+			<widget class="spacer" />
+
+			
+			<widget class="icon_button" id="uplo" click_event="uplo" auto_size="horizontal" appearance="buttons/standard/normal/button">
+				
+				<attachment class="get_global_attachment" get_property="SnHd" set_property="hidn" skip_if_null="true" />
+				<global id="hidden" name="platform_is_stadia" />
+				<translation id="text" translation_id="394580" type="use" value="Share[COMMENT: FR 11059 button text; Share your team selection on social networks]" />
+			</widget>
+
+			
+			<widget class="icon_button" id="svmt" click_event="svmt" auto_size="horizontal" icon="icons/custom/highlights/save" appearance="buttons/standard/normal/button">
+				<translation id="text" translation_id="232965" type="use" value="Save Match" />
+			</widget>
+
+			<widget id="View" class="priority_action_popup_button" auto_size="horizontal" file="">
+				<attachment_group class="horizontal_arrange_autosize" horizontal_offset="0" />
+
+				<string id="main_button_appearance" value="buttons/custom/over state only/button" />
+				<string id="split_main_button_appearance" value="buttons/custom/over state only/button" />
+				<string id="split_popup_button_appearance" value="buttons/custom/over state only/button" />
+				<string id="popup_button_appearance" value="buttons/custom/over state only/button" />
+
+				<widget class="icon_button" id="mbut" auto_size="horizontal" font="fonts/touchline heading" icon="icons/26px/play" controller_button="right_trigger" gamepad_icon_alignment="centre_right" icon_alignment="centre_left" alignment="centre" />
+				<widget class="popup_button" id="mpop" auto_size="horizontal" fixed="true" />
+
+				<list id="items">
+					<record id="vgls" event_id="vgls" type="5" priority="1">
+						<translation id="name" translation_id="454724" type="use" value="Watch Goals[COMMENT: command to watch some match highlights]" />
+					</record>
+					<record id="vkey" event_id="vkey" type="3">
+						<translation id="name" translation_id="454725" type="use" value="Watch Key Highlights[COMMENT: command to watch some match highlights]" />
+					</record>
+					<record id="vext" event_id="vext" type="2">
+						<translation id="name" translation_id="454726" type="use" value="Watch Extended Highlights[COMMENT: command to watch some match highlights]" />
+					</record>
+					<record id="vcom" event_id="vcom" type="1">
+						<translation id="name" translation_id="454727" type="use" value="Watch Comprehensive Highlights[COMMENT: command to watch some match highlights]" />
+					</record>
+				</list>
+			</widget>
+
+		</container></container>
+	</container>
+</panel>

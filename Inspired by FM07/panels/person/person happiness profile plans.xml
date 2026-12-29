@@ -1,0 +1,33 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+		<container height="23">
+			<string id="skin_style" value="title link" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="left" inset="10" apply_to_children="true" />
+			<widget class="link_button" section="Ppin" auto_size="horizontal" alignment="left,centre_y">
+				<translation id="text" translation_id="365298" type="use" value="Plans" />
+			</widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="4" apply_to_children="true" />
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="10" apply_to_children="true" />
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+				<container>
+					<layout class="fit_children_attachment" alignment="vertical" offset="0" />
+					<layout class="stick_to_sides_attachment" alignment="top" apply_to_children="true" inset="0" />
+					<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="4" />
+					<widget class="link_text" id="stpC" auto_size="all" style="semi_bold" section="Ppin" />
+				</container>
+				<widget class="link_text" id="ltpC" auto_size="vertical" section="Ppin" />
+				<container class="scrolling_box">
+					<widget class="text" id="splw" auto_size="vertical" colour="faded text" size="small" />
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

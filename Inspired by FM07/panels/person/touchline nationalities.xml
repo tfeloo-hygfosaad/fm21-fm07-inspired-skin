@@ -1,0 +1,65 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+	<container class="scrolling_box">
+		<container>
+			<attachment_group class="vertical_arrange_autosize">
+				<global id="vertical_gap" name="ui.main_box_gap" />
+			</attachment_group>
+			<widget class="table" id="left" layout="-2,-3" mode="fill_rows" auto_size_rows="true" fixed_size_rows="false" auto_size="vertical" row_spacing="0">
+				<list id="column_table_properties">
+					<record index="0" sort_disabled="true" alignment="left,centre_y" top="3" bottom="3" left="4" />
+					<record index="1" sort_disabled="true" alignment="left,centre_y" top="3" bottom="3" left="4" />
+				</list>
+				<widget class="label" alignment="left,centre_y" col="0" row="0">
+					<translation id="text" translation_id="227841" type="use" value="Nationality" />
+				</widget>
+				<container col="1" row="0">
+					<attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_alignment="horizontal" horizontal_inset="0" vertical_gap="2" />
+					<widget class="person_nationality_button" id="natw" auto_size="vertical" alignment="left,centre_y" icon_alignment="left,centre_y" multiline="true" />
+					<widget class="international_appearances_label" id="inta" auto_size="vertical" alignment="left,centre_y" spec="text" multiline="true" />
+				</container>
+				<widget class="label" col="0" row="1" alignment="left,centre_y" auto_size="vertical">
+					<translation id="text" translation_id="230158" type="use" value="Other Nationalities" />
+				</widget>
+				<widget class="table" col="1" row="1" id="otnt" layout="-1" auto_size_rows="true" fixed_size_rows="true" auto_size="vertical" row_spacing="2" row_appearance="tables/custom/touchline/clear/row" stripe_appearance="tables/custom/touchline/clear/row" row_over_appearance="tables/custom/touchline/clear/row" selected_appearance="tables/custom/touchline/clear/row">
+					<list id="column_table_properties">
+						<record index="0" sort_disabled="true" alignment="left,centre_y" />
+					</list>
+				</widget>
+				<widget class="label" id="cobp" col="0" row="2" alignment="left,centre_y" auto_size="vertical">
+					<translation id="text" translation_id="227960" type="use" value="Place Of Birth" />
+				</widget>
+				<widget class="place_of_birth_label" id="cobw" col="1" row="2" alignment="left,centre_y" auto_size="vertical" spec="text" />
+				<widget class="label" id="nefl" col="0" row="3" alignment="left,centre_y" auto_size="vertical">
+					<translation id="text" translation_id="282077" type="use" value="Nations Eligible For" />
+				</widget>
+				<widget class="container" id="neft" col="1" row="3" auto_size="vertical" alignment="left,centre_y">
+					<layout class="fit_children_attachment" alignment="vertical,extend" offset="0" gap="2" />
+					<layout class="arrange_horizontal_attachment" alignment="left" offset="0" wrap_widgets="true" />
+				</widget>
+				<widget class="label" col="0" row="4" alignment="left,centre_y" auto_size="vertical">
+					<translation id="text" translation_id="295874" type="use" value="Languages Spoken" />
+				</widget>
+				<widget class="languages_text" id="lngw" col="1" row="4" alignment="left,centre_y" auto_size="vertical" spec="text" />
+				<widget class="label" col="0" row="5" alignment="left,centre_y" auto_size="vertical">
+					<translation id="text" translation_id="312493" type="use" value="National Service Status" />
+				</widget>
+				<widget class="text" id="ntst" col="1" row="5" auto_size="horizontal" alignment="left,centre_y" icon_alignment="left,centre_y" spec="text" />
+				<widget class="label" col="0" row="6" alignment="left,centre_y" auto_size="vertical" multiline="true">
+					<translation id="text" translation_id="289169" type="use" value="International Debut Against" />
+				</widget>
+				<widget class="nation_button" id="intd" col="1" row="6" auto_size="all" alignment="left,centre_y" icon_alignment="left,centre_y" />
+				<widget class="label" col="0" row="7" alignment="left,centre_y" auto_size="vertical" multiline="true">
+					<translation id="text" translation_id="291326" type="use" value="First International Goal Against" />
+				</widget>
+				<widget class="nation_button" id="intg" col="1" row="7" alignment="left,centre_y" auto_size="all" icon_alignment="left,centre_y" />
+			</widget>
+			<widget class="player_nation_qualifications_panel" id="pnqu">
+				<record id="object_property">
+					<integer id="get_property" value="objt" />
+					<integer id="set_property" value="objt" />
+				</record>
+			</widget>
+		</container>
+	</container>
+</panel>

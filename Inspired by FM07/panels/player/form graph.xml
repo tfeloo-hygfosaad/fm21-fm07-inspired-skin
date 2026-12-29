@@ -1,0 +1,17 @@
+<panel navigation_focus_target="true">
+
+  <string id="title" value="Form Graph" />
+  <!-- layout -->	
+	<layout class="arrange_horizontal_attachment" alignment="right,extend" />
+	<layout class="stick_to_sides_attachment" alignment="vertical" inset="3" apply_to_children="true" />
+
+  <!--bar chart-->
+  <widget class="vertical_bar_chart" id="barc" show_labels="false" show_negative_values="false" animation_file="none"/>
+
+  <!--average player rating label-->
+	<widget class="match_rating_label_formatted" id="Prat" auto_size="horizontal" alignment="centre" format="[%fraction#1-3.2]" dont_format_numeric_grouping="true" navigation_focus_target="false">
+		<translation id="hint_if_no_value" translation_id="260962" type="use" value="No matches played yet[COMMENT comp player stats panel: no matches: title]" />
+	</widget>
+
+</panel>
+<!-- main container -->

@@ -1,0 +1,64 @@
+<panel floating_container_appearance="boxes/floating/standard/paper"
+       hot_area_right_image="icons/custom/docking/right"
+       default_display_position="8,140">
+
+	<record id="docking_zone_appearance">
+		<flags id="appearance" value="boxes/main/standard/paper"/>
+		<flags id="background_colour" value="bg darker"/>
+	</record>
+
+	<boolean id="save_session_state" value="true" />
+	<boolean id="save_default_state" value="true" />
+	<boolean id="wants_mouse_events" value="true" />
+
+	<float id="minimised_docking_zone_width" value="42.0" />
+	<float id="minimised_docking_zone_height" value="42.0" />
+
+	<!--dockable content-->
+	<list id="items">
+		<!-- Match widget - this is a document so fills the rest of the remaining screen space-->
+		<record id="hilp" content_type="1">
+			<string id="text" value="Match Highlights" />
+			<record id="widget_info">
+				<symbol id="class" value="match_highlights_panel" />
+				<string id="file" value="match/match highlights small" />
+			</record>
+		</record>
+
+		<!-- Match full window widget - this is a document so fills the rest of the remaining screen space-->
+		<record id="over" content_type="1">
+			<string id="text" value="Match Full Window Panel" />
+			<record id="widget_info">
+				<symbol id="class" value="match_full_window_panel" />
+			</record>
+		</record>
+
+	</list>
+
+
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+	<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+		<container><container id="Pitc" navigation_focus_target="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0,3,47,3"/></container></container>
+		<container wants_mouse_events="false"><widget class="picture" file="pictures/touchline grass/below" height="46" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="bottom" inset="-1"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="-1"/></widget></container>
+		<container wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0,0,44,0" apply_to_children="true"/><widget class="main_box" appearance="boxes/custom/touchline/view frame/paper" wants_mouse_events="false"/></container>
+		<container><layout class="stick_to_sides_attachment" alignment="all" inset="0,0,44,0" apply_to_children="true"/>
+			<container>
+				<attachment_group class="horizontal_arrange" horizontal_alignment="left,extend" horizontal_offset="12" vertical_inset="0"/>
+				<widget class="match_feed_panel" id="CnFD" width="333" hpco="true"><layout class="stick_to_sides_attachment" alignment="bottom" inset="8"/><record id="object_property" get_property="objt" set_property="objt"/></widget>
+				<widget class="spacer"/>
+			</container>
+		</container>
+		<container><container height="34"><layout class="stick_to_sides_attachment" alignment="bottom" inset="4"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="2"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><container wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="main_box" appearance="boxes/custom/touchline/commentary idle/paper" wants_mouse_events="false"/><widget class="match_info_panel" id="tcVn" file="match/touchline match venue"><record id="object_property" get_property="objt" set_property="objt"/></widget></container><widget class="match_commentary_panel" id="cmif"><animation class="fade_animation" start_value="0" end_value="1" duration="0.5" delay="1.0" end_mode="hold_end"/><record id="object_property"><integer id="get_property" value="objt"/><integer id="set_property" value="objt"/></record></widget></container></container>
+	</container>
+
+		<widget class="match_caption_panel" id="MCap">
+			<layout class="stick_to_sides_attachment" alignment="bottom" inset="62" />
+			<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+			<record id="object_property" get_property="objt" set_property="objt" />
+		</widget>
+
+
+
+
+</panel>

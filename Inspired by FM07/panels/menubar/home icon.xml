@@ -1,0 +1,7 @@
+<panel height="17">
+  <translation id="hint" translation_id="257222" type="use" value="Home[COMMENT: quick link icon hint]" />
+
+  <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+  <widget class="picture" id="pict" file="icons/26px/home" image_alignment="centre" red_replacement="sidebar text"/>
+</panel>

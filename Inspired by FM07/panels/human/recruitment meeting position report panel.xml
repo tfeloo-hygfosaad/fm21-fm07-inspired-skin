@@ -1,0 +1,103 @@
+<panel width="950">
+	<layout class="stick_to_sides_attachment" alignment="vertical" />
+	<layout class="centre_in_parent_attachment" alignment="horizontal" />
+	<list id="draw_order">
+		<record entity_layout_id="at00" />
+		<record entity_layout_id="at05" />
+		<record entity_layout_id="at06" />
+		<record entity_layout_id="at01" />
+		<record entity_layout_id="at03" />
+		<record entity_layout_id="at04" />
+		<record entity_layout_id="at02" />
+	</list>
+	<widget class="spacer" id="main">
+		<boolean id="exclude_from_find" value="true" />
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+	</widget>
+	<widget class="spacer" id="fmin" embed_in_frame="true">
+		<boolean id="exclude_from_find" value="true" />
+		<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+	</widget>
+	<container class="bordered_box_transparent" entity_layout_id="at00" id="prTB" name="base background box" appearance="boxes/custom/touchline/meeting card/paper" navigation_container="true">
+		<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" target="main" />
+		<layout class="stick_to_object_attachment" id="align_bottom" get_side="bottom" set_side="bottom" target="main" />
+		<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main" />
+		<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main" />
+		<widget class="spacer" id="main">
+			<boolean id="exclude_from_find" value="true" />
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+		</widget>
+		<widget class="spacer" id="fmin" embed_in_frame="true">
+			<boolean id="exclude_from_find" value="true" />
+			<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+		</widget>
+		<widget class="text" entity_layout_id="at05" id="posS" auto_size="vertical" width="200" needs_height="true">
+			<string id="font" value="title" />
+			<string id="colour" value="text" />
+			<string id="size" value="large"/>
+			<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="top" set_side="top" move_side="true" target="main" />
+			<layout class="stick_to_object_attachment" id="align_left" offset="10" get_side="left" set_side="left" move_side="true" target="main" />
+		</widget>
+		<widget class="text" entity_layout_id="at06" id="rleS" auto_size="vertical" width="200" needs_height="true">
+			<string id="colour" value="faded text" />
+			<layout class="stick_to_object_attachment" id="align_top" offset="5" get_side="bottom" set_side="top" move_side="true" target="at05" />
+			<layout class="stick_to_object_attachment" id="align_left" offset="10" get_side="left" set_side="left" move_side="true" target="main" />
+		</widget>
+		<container class="titled_box" entity_layout_id="at01" id="include_current_subs" name="in current squad titled box">
+			<translation id="title" translation_id="509179" type="use" value="In Current Squad[COMMENT: AREA: Recruitment meeting; FR-BN: 32765; NOTE: Recruitment meeting position report table title]" />
+			<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="bottom" set_side="top" target="at06" />
+			<layout class="stick_to_object_attachment" id="align_bottom" offset="-20" get_side="bottom" set_side="bottom" target="main" />
+			<layout class="stick_to_object_attachment" id="align_left" offset="10" get_side="left" set_side="left" target="main" />
+			<layout class="stick_to_object_attachment" id="align_right" offset="-10" get_side="right" set_side="right" target="main" />
+			<widget class="spacer" id="main">
+				<boolean id="exclude_from_find" value="true" />
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+			</widget>
+			<widget class="spacer" id="fmin" embed_in_frame="true">
+				<boolean id="exclude_from_find" value="true" />
+				<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+			</widget>
+			<container class="client_object_list_table" entity_layout_id="at02" id="psRP" name="position team report list table" navigation_container="true">
+				<boolean id="fixes_size_rows" value="true" />
+				<integer id="fixed_row_height" value="30" />
+				<string id="customisation_context" value="play" />
+				<string id="mode" value="stripe_rows, printable, keyboard,select_multiple, select_rows, show_bullets" />
+				<integer id="database_table_type" value="1" />
+				<boolean id="should_force_refresh" value="true" />
+				<record id="viewed_property_ids">
+					<record id="PnmP" width="-3" />
+					<record id="player_overall_appearances" width="-1" />
+					<record id="player_overall_average_rating" width="-1" />
+					<record id="person_context_contract_end_date" width="-2" />
+					<record id="Pctr" width="-8" />
+					<record id="PCPr" width="-2" />
+				</record>
+				<list id="default_sort_column">
+					<integer value="PCPr" />
+				</list>
+				<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" target="main" />
+				<layout class="stick_to_object_attachment" id="align_bottom" get_side="bottom" set_side="bottom" target="main" />
+				<layout class="stick_to_object_attachment" id="align_left" get_side="left" set_side="left" target="main" />
+				<layout class="stick_to_object_attachment" id="align_right" get_side="right" set_side="right" target="main" />
+			</container>
+		</container>
+		<container class="inner_box" entity_layout_id="at03" id="at03" width="180" height="40">
+			<layout class="stick_to_object_attachment" id="align_top" offset="10" get_side="top" set_side="top" move_side="true" target="main" />
+			<layout class="stick_to_object_attachment" id="align_right" offset="-10" get_side="right" set_side="right" move_side="true" target="main" />
+			<widget class="spacer" id="main">
+				<boolean id="exclude_from_find" value="true" />
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+			</widget>
+			<widget class="spacer" id="fmin" embed_in_frame="true">
+				<boolean id="exclude_from_find" value="true" />
+				<layout class="stick_to_sides_attachment" embed_in_frame="true" alignment="all" inset="0" />
+			</widget>
+			<widget class="icon_button" entity_layout_id="at04" id="sugs" appearance="" auto_size="horizontal" needs_width="true" colour="fg positive">
+				<!--<string id="red_replacement" value="accent"/>-->
+				<layout class="stick_to_object_attachment" id="align_top" get_side="top" set_side="top" target="main" />
+				<layout class="stick_to_object_attachment" id="align_bottom" get_side="bottom" set_side="bottom" target="main" />
+				<layout class="stick_to_object_attachment" id="align_left" offset="10" get_side="left" set_side="left" move_side="true" target="main" />
+			</widget>
+		</container>
+	</container>
+</panel>

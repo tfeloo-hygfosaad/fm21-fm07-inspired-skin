@@ -1,0 +1,14 @@
+<!-- converted from the FM2012 "2007" skin by Cleiria -->
+<!-- image properties -->
+<properties>
+
+	<!-- image slices determine the points at which the image will be sliced to enable scaling -->
+	<!-- the image will only slice in the directions slicing values are provided for-->
+
+	<record id="font_spec">
+		<flags id="font" value="fonts/table_heading"/> 
+		<colour id="colr" name="text"/> 
+	</record>
+	<record id="image_borders" left="4" right="4" top="0" bottom="0"/>
+	<record id="image_slices" left="3" right="3" top="11" bottom="2"/>
+</properties>

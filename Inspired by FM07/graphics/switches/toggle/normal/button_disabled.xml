@@ -1,0 +1,5 @@
+<properties>
+	<record id="image_borders" left="12" right="12" top="3" bottom="4"/>
+	<record id="image_slices" left="11" right="10" top="10" bottom="9"/>
+	<record id="font_spec"><flags id="font" value="fonts/button"/><flags id="colour" value="faded text"/></record>
+</properties>

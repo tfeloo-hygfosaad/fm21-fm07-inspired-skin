@@ -1,0 +1,162 @@
+<panel navigation_focus_target="true">
+
+    <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+    <flags id="selected_appearance" value="boxes/custom/tactics kit/selected/paper"/>
+    <flags id="appearance" value="boxes/custom/tactics kit/paper"/>
+    <boolean id="should_force_refresh" value="true"/>
+
+
+    <container>
+
+        <layout class="stick_to_sides_attachment" alignment="top,left" inset="0" apply_to_children="true"/>
+
+        <!--injury/red/yellow card -->
+        <container class="goal_icon" id="goal" height="16" width="16"/>
+
+    </container>
+
+    <container>
+        <layout class="arrange_vertical_attachment" layout="-1, 42" offset="0" gap="0"/>
+        <layout class="stick_to_sides_attachment" alignment="horizontal" inset="1" apply_to_children="true"/>
+        <layout class="stick_to_sides_attachment" alignment="left" inset="10"/>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+        <widget class="tactics_kit_picture" id="kitp" keep_aspect_ratio="true" alignment="center" scale_picture="true"
+                number_inset_left="0" number_inset_top="0" number_height="45"/>
+
+        <container class="spacer" id="kitS"/>
+    </container>
+
+    <!--Caras dos jogadores-->
+    <container>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="25" apply_to_children="true"/>
+        <widget class="picture" id="prop" scale_picture="true" keep_aspect_ratio="true">
+            <layout class="stick_to_sides_attachment" alignment="center" inset="0"/>
+            <layout class="stick_to_sides_attachment" alignment="bottom" inset="49"/>
+            <record id="object_property">
+                <list id="get_properties">
+                    <!--Facegen data request-->
+                    <record get_property="fcgn"/>
+                    <!--Fake name request-->
+                    <record get_property="Pfke"/>
+                    <record get_property="prpc" set_property="valu"/>
+                </list>
+            </record>
+        </widget>
+    </container>
+
+    <container>
+
+        <layout class="stick_to_sides_attachment" alignment="top,right" inset="0" apply_to_children="true"/>
+
+        <!--injury/red/yellow card -->
+        <container class="inner_box_no_margin" id="inji" height="16" width="16">
+        </container>
+
+    </container>
+
+    <container class="main_box" id="nmcN" appearance="boxes/custom/tactics kit/paper">
+        <layout class="arrange_vertical_attachment" alignment="bottom" offset="0" gap="0"/>
+        <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+
+        <container class="main_contrast_box_no_margin" id="bcIM" red_replacement="teal 900" height="48">
+            <layout class="arrange_vertical_attachment" alignment="fill" offset="1" gap="0"/>
+            <layout class="stick_to_sides_attachment" alignment="horizontal" inset="1" apply_to_children="true"/>
+
+            <container>
+
+                <container id="OUTE">
+                    <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                            apply_to_children="true"/>
+                    <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+                    <!--role/duty-->
+                    <widget class="role_duty_popup_button_mini" id="rodu" size="8" auto_size="none"
+                            secondary_icon="icons/custom/misc/small down" alignment="centre_x, centre_y"/>
+
+                    <!--info (morale, rating, condition)-->
+                    <container id="info" height="25">
+                        <layout class="arrange_horizontal_attachment" layout="12,-1,20" offset="4" gap="2"/>
+                        <layout class="stick_to_sides_attachment" alignment="vertical" inset="1"
+                                apply_to_children="true"/>
+
+                        <!--morale-->
+                        <widget class="morale_label" id="Mora" smpc="true" width="12" height="12" colour="faded white"
+                                ShTx="false" scale_picture="true"/>
+
+                        <!--rating and position share a slot - show one or the other-->
+                        <container>
+                            <layout class="stick_to_sides_attachment" alignment="all" inset="0"
+                                    apply_to_children="true"/>
+
+                            <widget class="dashed_number_label" id="avra" alignment="centre" size="small"
+                                    colour="white"/>
+                            <widget class="position_label" id="Ppos" alignment="centre" colour="text"
+                                    size="6.4"/>
+                        </container>
+
+                        <!--condition-->
+                        <widget class="pie_condition_label" id="cond" mode="2"
+                                file="widgets/pie condition label mixed"/>
+                    </container>
+
+
+                    <!--familiarity container-->
+                    <container id="fmiL" height="25">
+                        <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                        <widget class="player_tactical_familiarity_bar" id="fmBR"/>
+                    </container>
+
+                </container>
+
+
+            </container>
+
+            <!--Zona do nome do jogador-->
+            <container>
+                <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+
+                <container>
+                    <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+                    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/>
+
+
+                    <widget class="player_picker_button" entity_layout_id="it02" id="plPB" file="widgets/player selection button tactics" editor_group_id="it10" navigation_focus_target="true">
+                        <string id="draggable" value="false"/>
+                    </widget>
+
+                </container>
+
+            </container>
+
+        </container>
+
+    </container>
+
+    <!--Indicador de posição personalizada-->
+    <container id="gpIN">
+        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+        <widget class="picture" file="icons/custom/player instruction/player pitch" id="PInI"
+                image_alignment="bottom,left" scale_picture="false">
+            <layout class="stick_to_sides_attachment" alignment="all" inset="0,0,45,0"/>
+        </widget>
+    </container>
+
+
+    <!--    <container>-->
+    <!--        <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>-->
+
+    <!--        &lt;!&ndash;pos/role/duty indicator&ndash;&gt;-->
+    <!--        <widget class="position_role_duty_suitability_pie" id="prdF" width="26" height="26">-->
+    <!--            <layout class="stick_to_sides_attachment" alignment="left" inset="0"/>-->
+    <!--            <layout class="stick_to_sides_attachment" alignment="bottom" inset="26"/>-->
+    <!--        </widget>-->
+    <!--    </container>-->
+
+</panel>

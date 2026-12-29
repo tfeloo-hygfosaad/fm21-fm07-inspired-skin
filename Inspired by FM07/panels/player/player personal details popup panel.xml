@@ -1,0 +1,108 @@
+<!-- header of the card behind the icon next to a player's name -->
+<panel height="136">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<boolean id="should_force_refresh" value="true"/>
+	<widget class="main_box" appearance="boxes/custom/touchline/popup header/paper"><record id="object_property"><list id="get_properties"><record get_property="tbcl" set_property="rrep"/></list></record></widget>
+	<widget class="main_box" appearance="boxes/custom/touchline/popup header gloss/paper"/>
+	<container id="popu">
+		<layout class="arrange_horizontal_attachment" layout="112,-1" offset="8" gap="14"/>
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="8" apply_to_children="true"/>
+		<widget class="picture" id="prop" scale_picture="true" keep_aspect_ratio="true" >
+				<record id="object_property">
+					<list id="get_properties">
+						<!--Facegen data request-->
+						<record get_property="fcgn"/>
+						<!--Fake name request-->
+						<record get_property="Pfke"/>
+						<record get_property="prpc" set_property="valu"/>
+					</list>
+				</record>
+			</widget>
+		<container>
+			<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="2"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<container height="26">
+				<layout class="arrange_horizontal_attachment" alignment="right,extend" offset="0" gap="4"/>
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+				<widget class="text" font="fonts/menu" id="titl" alignment="left, centre_y" multiline="false" style="semi_bold" colour="secondary" size="16" height="26"/>
+				<widget class="player_status_all_button" id="secw" appearance="buttons/custom/status round" auto_size="all" alignment="right" offset_x="0" offset_y="0" gap="2" maximised="false" max_items_per_row_or_column="3"><record id="object_property"><list id="get_properties"><record get_property="Pnfo" dont_set_object="true"/></list></record><integer id="type" value="0"/></widget>
+				<widget class="player_status_all_button" id="secw" appearance="buttons/custom/status round" auto_size="all" alignment="right" offset_x="0" offset_y="0" gap="2" maximised="false" max_items_per_row_or_column="3"><record id="object_property"><list id="get_properties"><record get_property="Pnfo" dont_set_object="true"/></list></record><integer id="type" value="1"/></widget>
+			</container>
+			<widget class="text" font="fonts/menu" id="subs" multiline="false" hidden="true" colour="secondary"/>
+			<container id="cnts" height="18"><attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0"/><record id="default_properties" font="fonts/menu"/></container>
+			<container>
+				<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="8"/>
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+				<container>
+					<layout class="arrange_horizontal_attachment" layout="52,-1" offset="0" gap="10"/>
+					<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+					<container><layout class="centre_in_parent_attachment" alignment="all" offset="0" apply_to_children="true"/><widget class="object_portrait_picture" image_alignment="centre" scale_picture="true" keep_aspect_ratio="true" width="52" height="52" wants_mouse_events="true"><record id="object_property" dont_set_hint="true" get_property="PNat" set_property="objt"/></widget></container>
+					<container><layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+						<widget class="nation_button" font="fonts/menu" id="intc" icon_enabled="false"   format="[%nation#1-nationality]" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18">
+						<record id="object_property" dont_set_hint="true" get_property="PNat"/>
+					</widget><container height="18"><layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="5"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="formatted_label" font="fonts/menu" id="age " colour="secondary" size="normal" alignment="left,centre_y" multiline="false" auto_size="horizontal">
+							<translation id="format" translation_id="242551" type="use" value="[%number#1] years old"/>
+							<record id="object_property" get_property="Page"/>
+						</widget><widget class="game_formatted_label" font="fonts/menu" id="dobl"  format="([%date#1-short])"  colour="secondary" size="normal" alignment="left,centre_y" multiline="false" auto_size="horizontal">
+							<record id="object_property" get_property="Pdob"/>
+						</widget></container><widget class="international_appearances_label" font="fonts/menu" id="inta" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18">
+						<integer id="int_apps_label_format" value="8"/>
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="Pist"/>
+									<boolean id="dont_set_hint" value="true"/>
+								</record>
+							</list>
+						</record>
+					</widget><widget class="international_appearances_label" font="fonts/menu" id="inty" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18">
+						<integer id="int_apps_label_format" value="9"/>
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="Pist"/>
+									<boolean id="dont_set_hint" value="true"/>
+								</record>
+							</list>
+						</record>
+					</widget>
+					</container>
+				</container>
+				<container>
+					<layout class="arrange_horizontal_attachment" layout="52,-1" offset="0" gap="10"/>
+					<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+					<container><layout class="centre_in_parent_attachment" alignment="all" offset="0" apply_to_children="true"/><widget class="object_portrait_picture" image_alignment="centre" scale_picture="true" keep_aspect_ratio="true" width="52" height="52" wants_mouse_events="true"><record id="object_property" dont_set_hint="true" get_property="Pclb" set_property="objt"/></widget></container>
+					<container><layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+						<widget class="player_extra_details_text" font="fonts/menu" id="plex" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18">
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="PExD"/>
+								</record>
+							</list>
+						</record>
+					</widget><widget class="value_label" font="fonts/menu" id="valu" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18">
+						<translation id="format" translation_id="383826" type="use" value="Valued at [%cash#1-roundsmall-short][COMMENT: FR 10661; player overview; string diaplyed a player's estimated monetary value]"/>
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="Pdva"/>
+									<boolean id="dont_set_hint" value="true"/>
+								</record>
+							</list>
+						</record>
+					</widget><widget class="link_text" font="fonts/menu" id="wgex" section="Pcnr" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18"/><widget class="playing_time_label" font="fonts/menu" id="sqst" colour="secondary" size="normal" alignment="left,centre_y" multiline="false" height="18">
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="Pcpt"/>
+								</record>
+							</list>
+						</record>
+					</widget>
+					</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

@@ -1,0 +1,11 @@
+<!-- art from the FM2012 "2007" skin by Cleiria -->
+<properties>
+	<record id="image_borders" left="32" right="12" top="4" bottom="4"/>
+	<record id="image_slices" left="32" right="10" top="0" bottom="0"/>
+	<record id="font_spec">
+		<flags id="font" value="fonts/button"/>
+		<flags id="colour" value="white"/>
+	</record>
+	<record id="primary_icon_properties" red_replacement="white"/>
+	<record id="secondary_icon_properties" red_replacement="white"/>
+</properties>

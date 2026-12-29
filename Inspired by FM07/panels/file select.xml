@@ -1,0 +1,107 @@
+<!-- load / save game screen: the game's own layout; only the two row styles on the list are added -->
+<panel id="dlog" skin_style="dark box override">
+	<layout class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="10" horizontal_inset="0"/>
+	<layout class="moveable_attachment"/>
+	<widget class="picture" id="cico" file="icons/dialog/file" auto_size="all" embed_in_frame="true">
+		<layout class="stick_to_sides_attachment" alignment="right,top" inset="0" embed_in_frame="true"/>
+	</widget>
+	<container>
+		<layout class="vertical_arrange_autosize" vertical_alignment="top" vertical_offset="0" horizontal_inset="0"/>
+		<container id="namp" navigation_container="true">
+			<layout class="horizontal_arrange_vertical_autosize_centre" horizontal_alignment="middle" horizontal_gap="10"/>
+			<widget class="text" id="lbln" auto_size="all" alignment="right,centre_y">
+				<translation id="text" translation_id="255261" type="use" value="Name"/>
+			</widget>
+			<widget class="filter_edit_box" id="name" auto_size="vertical" width="300" size="large" sCTI="true" escape_event="canc" return_event="slct" chev="upbt">
+				<layout class="max_length_attachment" length="100"/>
+			</widget>
+			<widget class="picture" id="ifwi" auto_size="horizontal" height="16" hidden="true" file="icons/16px/warning" colour="negative">
+				<translation id="hint" translation_id="282093" type="use" value="The filename you have entered is invalid. Please enter a different filename."/>
+				<layout class="stick_to_sides_attachment" alignment="bottom" inset="8"/>
+			</widget>
+		</container>
+		<widget class="text" id="prpt" spec="text" size="normal" auto_size="vertical" alignment="centre"/>
+	</container>
+	<container>
+		<layout class="horizontal_arrange_vertical_autosize" horizontal_layout="-1,200,200,-1" horizontal_gap="-9" horizontal_offset="6" vertical_offset="0"/>
+		<container height="1"/>
+		<widget class="radio_toggle_switch_left" id="SLlo" group="0" selected="true" alignment="centre" hidden="true" secondary_icon_enabled="true" secondary_icon="icons/16px/local" secondary_icon_alignment="centre" Jcol="text" auto_size="vertical">
+			<translation id="text" translation_id="354044" type="use" value="Local"/>
+			<record id="click_event" event_id="slLO"/>
+		</widget>
+		<widget class="radio_toggle_switch_right" id="SLcl" group="0" selected="false" alignment="centre" hidden="true" secondary_icon_enabled="true" secondary_icon="icons/16px/cloud" secondary_icon_alignment="centre" Jcol="text" auto_size="vertical">
+			<translation id="text" translation_id="353875" type="use" value="Cloud"/>
+			<record id="click_event" event_id="slCL"/>
+		</widget>
+		<container height="1"/>
+	</container>
+	<container id="main" skin_style="plain box">
+		<layout class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0" horizontal_inset="0"/>
+		<container skin_style="gap">
+			<layout class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/>
+			<container class="main_box">
+				<layout class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="5" horizontal_inset="0"/>
+				<container navigation_container="true">
+					<layout class="horizontal_arrange_vertical_autosize" horizontal_layout="-1, 48, 200" horizontal_offset="0" vertical_alignment="vertical" vertical_offset="0"/>
+					<widget class="popup_button" id="path" select_event="path" auto_size="vertical" multiline="false"/>
+					<widget class="icon_button" id="prnt" click_event="prnt" auto_size="vertical" icon="icons/16px/directory up" alignment="centre_y,centre_x"/>
+					<widget class="popup_button" id="refo" select_event="refo" auto_size="vertical" fixed="true">
+						<translation id="text" translation_id="249632" type="use" value="Recent"/>
+					</widget>
+				</container>
+				<widget class="table" id="list" select_event="item" double_click_event="doub" row_height="34" ssst="true" navigation_container="true" default_focus="true" layout="50, -12, -2, -5, 4" mode="select_rows, select_multiple, fill_rows, keyboard, dont_allow_click_unselect_single" auto_size_rows="false" default_sort_column="date" row_over_appearance="tables/custom/touchline/pick over/row" selected_appearance="tables/custom/touchline/pick selected/row">
+					<list id="headings">
+						<record alignment="centre, centre_y">
+							<translation id="text" translation_id="249634" type="use" value="Type"/>
+						</record>
+						<record column_span="2" alignment="left,centre_y">
+							<translation id="text" translation_id="249635" type="use" value="Name"/>
+						</record>
+						<record column_span="2" alignment="centre, centre_y">
+							<translation id="text" translation_id="249636" type="use" value="Date"/>
+						</record>
+					</list>
+					<list id="column_table_properties">
+						<record indx="0" id="icon" column_alignment="centre"/>
+						<record indx="1" id="name"/>
+						<record indx="2" id="type"/>
+						<record indx="3" id="date" sort_ascending="false"/>
+					</list>
+					<list id="column_widget_properties">
+						<record indx="0" auto_size="all"/>
+						<record indx="1" alignment="left,centre_y" multiline="false"/>
+						<record indx="3" alignment="left,centre_y" size="small" colour="faded text"/>
+					</list>
+				</widget>
+			</container>
+			<container class="main_box" width="300" id="prev" hidden="true">
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			</container>
+		</container>
+		<container>
+			<layout class="vertical_arrange_autosize" vertical_alignment="top" vertical_offset="0" vertical_gap="4" horizontal_inset="0"/>
+			<container class="inner_box_no_margin" id="extp">
+				<layout class="vertical_arrange_autosize" vertical_alignment="top" vertical_offset="0" vertical_gap="4" horizontal_inset="0"/>
+			</container>
+			<container id="btns" navigation_container="true">
+				<layout class="horizontal_arrange_vertical_autosize" horizontal_alignment="left,extend" horizontal_offset="0" horizontal_gap="0" vertical_alignment="top" vertical_offset="2"/>
+				<container>
+					<layout class="arrange_horizontal_attachment" alignment="left" offset="2"/>
+					<layout class="fit_children_attachment" alignment="vertical" offset="0"/>
+					<layout class="fit_children_attachment" alignment="horizontal,fill" offset="2"/>
+					<layout class="stick_to_sides_attachment" alignment="bottom" inset="0" apply_to_children="true"/>
+					<widget class="button" id="newf" auto_size="all">
+						<translation id="text" translation_id="249638" type="use" value="New Folder"/>
+						<record id="click_event" event_id="new?"/>
+					</widget>
+					<widget class="icon_button" id="dele" auto_size="all" controller_button="x_button">
+						<translation id="text" translation_id="247202" type="use" value="Delete"/>
+						<record id="click_event" event_id="del?"/>
+					</widget>
+					<widget class="check_box" id="UtoS" auto_size="all" text="Upload to Test" click_event="Uplo"/>
+				</container>
+				<container file="file select buttons"/>
+			</container>
+		</container>
+	</container>
+</panel>

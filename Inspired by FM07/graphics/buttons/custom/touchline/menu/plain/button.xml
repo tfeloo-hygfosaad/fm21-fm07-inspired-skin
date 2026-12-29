@@ -1,0 +1,8 @@
+<!-- converted from the FM2012 "2007" skin by Cleiria -->
+<properties>
+	<record id="image_borders" left="8" right="8" top="2" bottom="2"/>
+	<record id="image_slices" left="6" right="6"/>
+	<record id="font_spec">
+		<flags id="colour" value="white"/>
+	</record>
+</properties>

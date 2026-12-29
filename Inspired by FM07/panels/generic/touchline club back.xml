@@ -1,0 +1,4 @@
+<!-- ghost of the league logo behind the heading, as on player pages -->
+<panel>
+<container width="170" height="92"><layout class="stick_to_sides_attachment" alignment="left" inset="0"/><layout class="stick_to_sides_attachment" alignment="top" inset="8"/><widget class="object_portrait_picture" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre" width="166" height="166" wants_mouse_events="false"><layout class="centre_in_parent_attachment" alignment="all" offset="0"/><attachment class="test_setting_attachment" get_setting="show_badges" default_value="true" set_property="hidden"><boolean id="value" value="false"/></attachment><record id="object_property" dont_set_hint="true" get_property="Tdiv" set_property="objt"/></widget></container>
+</panel>

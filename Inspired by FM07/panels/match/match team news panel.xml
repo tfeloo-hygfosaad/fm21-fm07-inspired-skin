@@ -1,0 +1,506 @@
+<panel>
+	<!-- this controls if we restrict the subs height to starter height or not in tables-->
+	<boolean id="RsuH" value="true"/>		
+	
+	<set_var name="sheet_text_colour">
+		<symbol value="black" />
+	</set_var>
+
+	<set_var name="name_view_props">
+		<record>
+			<var id="colour" name="sheet_text_colour" />
+			<flags id="font" value="fonts/touchline sheet" />
+			<boolean id="person_is_player" value="true" />
+			<boolean id="dslk" value="true" />
+			<boolean id="info_popup_enabled" value="false" />
+			<boolean id="links_enabled_in_popup" value="false" />
+			<string id="format" value="[%person#1-bold_surname]" />
+			<string id="alternate_format" value="[%person#1-initial_bold_surname]" />
+		</record>
+	</set_var>
+
+	<set_var name="captain_view_props">
+		<flags id="appearance" value="buttons/text/button" />
+		<flags id="font" value="fonts/touchline sheet" />
+		<flags id="alignment" value="centre" />
+		<translation id="text" translation_id="515078" type="use" value="(c)[COMMENT: AREA: Team lineups in the match; SUB-AREA: Captaincy; FR-BN: n/a; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: abbreviation for Captain; same as 260925 but with parentheses]" />
+		<var id="colour" name="sheet_text_colour" />
+		<integer id="width" value="18" />
+	</set_var>
+
+	<set_var name="home_views">
+		<list>
+			<record id="deta">
+				<record id="view">
+					<record id="Pnam" alignment="right,centre_y,auto_fit" info_popup_enabled="false" navigation_focus_target="false">
+						<var id="prop" name="name_view_props" />
+					</record>
+
+					<record id="PisC">
+						<var id="prop" name="captain_view_props" />
+					</record>
+				
+					<record id="Psnu" font="fonts/touchline sheet" alignment="right,centre_y,auto_fit" width="22">
+						<var id="colour" name="sheet_text_colour" />						
+					</record>
+					
+				<record id="PtsL" hidden="true">				
+					</record>
+					
+				</record>
+			</record>
+		</list>
+	</set_var>
+
+	<set_var name="away_views">
+		<list>
+			<record id="deta">
+				<record id="view">
+					
+					<record id="Psnu" font="fonts/touchline sheet" alignment="left,centre_y,auto_fit" width="22">
+						<var id="colour" name="sheet_text_colour" />
+					</record>
+
+					<record id="PisC" width="50">
+						<var id="prop" name="captain_view_props" />
+					</record>
+
+					<record id="Pnam" alignment="left,centre_y,auto_fit" info_popup_enabled="false" navigation_focus_target="false"> 
+						<var id="prop" name="name_view_props" />
+					</record>
+					
+						
+					<record id="PpsC" hidden="true">				
+					</record>
+					
+					
+				</record>
+			</record>
+		</list>
+	</set_var>
+	
+	<set_var name="players_table">
+		<widget class="tactic_player_list_table" database_table_type="1" mode="fill_rows,hide_headings">
+
+			<boolean id="auto_size_rows" value="false" />
+			<boolean id="fixed_size_rows" value="true" />
+			<integer id="row_height" value="21" />
+
+			<list id="Spid">
+				<integer value="PpsC" />
+			</list>
+			
+				<list id="default_sort_column">
+						<integer value="PtsL" />
+					</list>
+
+			<!--default view-->
+			<flags id="default_view" value="deta" />
+			
+
+
+		</widget>
+	</set_var>
+
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="background" file="backgrounds/default" id="tcBg"/>
+	<container>
+		<layout class="stick_to_sides_attachment" alignment="all" inset="6" apply_to_children="true"/>
+		<container>
+			<layout class="arrange_horizontal_attachment" layout="-1,580,-1" offset="0" gap="6"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+
+			<container navigation_container="false">
+				<attachment_group class="vertical_arrange" vertical_alignment="fill" vertical_offset="0" vertical_gap="6" horizontal_inset="0"/>
+			<container id="medc">
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper">
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+					<container>
+						<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+						<container height="25">
+							<attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/>
+							<widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false">
+								<translation id="text" translation_id="515079" type="use" value="Press Officer Social Roundup[COMMENT: AREA: Match; SUB-AREA: Team News; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for pre match flow screen that shows news items delivered by the press officer]" />
+							</widget>
+						</container>
+						<container>
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+							<widget class="news_feed_panel" id="socp" filter="Fsco" file="human/news feed embedded social panel" social_item_file="human/news feed social item content panel for match" />
+						</container>
+					</container>
+				</container>
+			</container>
+
+			<!-- staff reaction on narrow screens -->
+			<container>
+				<layout class="hide_medium_horizontal" min_value="1199" />
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper">
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+					<container>
+						<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+						<container height="25">
+							<attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/>
+							<widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false">
+								<translation id="text" translation_id="515080" type="use" value="Staff reaction to team news[COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for pre match flow screen that shows backroom advice and feedback on the opposition's team selection]" />
+							</widget>
+						</container>
+						<container>
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+							<widget class="match_feed_panel" id="sfed" file="match/match feed panel team news reaction" />
+						</container>
+					</container>
+				</container>
+			</container>
+			</container>
+
+			<!-- the team sheet, on a dark panel -->
+			<container>
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<widget class="main_box" appearance="boxes/custom/touchline/panel/paper"/>
+				<container>
+					<attachment_group class="vertical_arrange" vertical_alignment="middle" />
+		<container>
+			<attachment class="test_screen_size_attachment" skip_if_false="true">
+				<list id="properties">
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="0" />
+						<integer id="max_value" value="720" />
+						<symbol id="set_property" value="height" />
+						<integer id="true_value" value="550" />
+						<integer id="false_value" value="550" />
+					</record>
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="720" />
+						<integer id="max_value" value="868" />
+						<symbol id="set_property" value="height" />
+						<integer id="true_value" value="650" />
+						<integer id="false_value" value="650" />
+					</record>
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="868" />
+						<integer id="max_value" value="10000" />
+						<symbol id="set_property" value="height" />
+						<integer id="true_value" value="750" />
+						<integer id="false_value" value="700" />
+					</record>
+				</list>
+			</attachment>
+			<attachment_group class="horizontal_arrange" horizontal_alignment="middle" horizontal_gap="0" vertical_inset="0" />
+			<container>
+
+				<attachment class="test_screen_size_attachment" skip_if_false="true">
+					<list id="properties">
+						<record>
+							<flags id="alignment" value="vertical" />
+							<integer id="min_value" value="0" />
+							<integer id="max_value" value="720" />
+							<symbol id="set_property" value="width" />
+							<integer id="true_value" value="397" />
+							<integer id="false_value" value="397" />
+						</record>
+						<record>
+							<flags id="alignment" value="vertical" />
+							<integer id="min_value" value="721" />
+							<integer id="max_value" value="868" />
+							<symbol id="set_property" value="width" />
+							<integer id="true_value" value="472" />
+							<integer id="false_value" value="472" />
+						</record>
+						<record>
+							<flags id="alignment" value="vertical" />
+							<integer id="min_value" value="869" />
+							<integer id="max_value" value="10000" />
+							<symbol id="set_property" value="width" />
+							<integer id="true_value" value="544" />
+							<integer id="false_value" value="544" />
+						</record>
+					</list>
+				</attachment>
+
+
+				<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+				
+				<widget class="picture" id="shet" scale_picture="true" keep_aspect_ratio="true" file="boxes/custom/match/team sheet/paper" red_replacement="white">
+
+				</widget>
+
+				<container>
+
+					<attachment_group class="horizontal_arrange" horizontal_layout="-1,-22,-1" />
+
+					<container />
+
+					<container>
+
+						<attachment_group class="vertical_arrange" vertical_layout="-7,-32,-4,-12,-5,-151,-2,-6,-8" vertical_gap="0" />
+
+						    <container />
+
+							<!-- Logos, stadium, detials -->
+							<container>
+								<attachment_group class="horizontal_arrange" horizontal_layout="-4,-20,-5" horizontal_gap="0" />
+
+								<container>
+
+									<attachment_group class="vertical_arrange" vertical_layout="-1,-4,-1" vertical_inset="0" horizontal_offset="0" />
+
+									<container />
+
+									<widget class="object_portrait_picture" height="60" id="htpc" scale_picture="true" image_alignment="centre" />
+
+									<container />
+
+								</container>
+
+								<container>
+									<attachment_group class="vertical_arrange" vertical_gap="0" vertical_layout="-14,-2,-12,-18,-28" />
+
+									<widget class="text" font="team sheet title" alignment="centre, auto_fit" id="otst">
+										<translation id="text" translation_id="515081" type="use" value="Official Team Sheet[COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for pre match flow screen that shows the Teams sheets]" />
+									</widget>
+
+									<widget class="spacer" />
+
+									<widget class="stadium_button" font="title" alignment="centre, auto_fit" icon_enabled="false" disable_link="true" id="stad" navigation_focus_target="false">
+										<record id="object_property" get_property="stad" set_property="valu" />
+									</widget>
+
+									<widget class="spacer" />
+
+									<container>
+									<attachment_group class="vertical_arrange" vertical_gap="0" vertical_layout="-5,-4" />
+										<record id="default_properties">
+											<var id="colour" name="sheet_text_colour" />
+										</record>
+
+										<widget class="comp_button" font="fonts/touchline sheet" style="bold" alignment="centre, auto_fit" id="comp" icon_enabled="false" disable_link="true" navigation_focus_target="false">
+											<record id="object_property" get_property="fxCo" set_property="valu" />
+										</widget>
+
+										<widget class="game_formatted_label" font="fonts/touchline sheet" alignment="centre, auto_fit">
+											<translation id="format" translation_id="515082" type="use" value="[%date#2-long]. Kick-off [%date#3-time][COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: text for the kick off date and time]" />
+											<record id="object_property">
+												<list id="get_properties">
+													<record get_property="fxdt" set_property="var2" />
+													<record get_property="fxdt" set_property="var3" />
+												</list>
+											</record>
+										</widget>
+									</container>
+
+								</container>
+
+								<container>
+
+									<attachment_group class="vertical_arrange" vertical_layout="-1,-4,-1" vertical_inset="0" horizontal_offset="0" />
+
+									<container />
+
+									<widget class="object_portrait_picture" height="60" scale_picture="true" image_alignment="centre">
+										<record id="object_property" get_property="fxCo" set_property="valu" />
+									</widget>
+
+									<container />
+
+								</container>
+
+							</container>
+
+							<container />
+
+							<!-- Clubs and maanger -->
+							<container>
+								<attachment_group class="horizontal_arrange" horizontal_layout="-7,-1,-7" />
+
+								<record id="default_properties">
+									<var id="colour" name="sheet_text_colour" />
+								</record>
+
+								<container>
+									<attachment_group class="vertical_arrange" vertical_layout="-5,-5" vertical_gap="0" />
+
+									<widget class="client_object_label" id="htlb" font="fonts/touchline sheet" style="bold" alignment="right,auto_fit" disable_link="true">
+										<var id="colour" name="sheet_text_colour" />
+									</widget>
+
+									<container class="client_object_viewer_xml_panel" id="homm">
+
+										<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+
+										<widget class="person_button" font="fonts/touchline sheet" alignment="right,auto_fit" disable_link="true" navigation_focus_target="false">
+											<var id="colour" name="sheet_text_colour" />
+											<translation id="format" translation_id="515083" type="use" value="Manager: [%person#1-bold_surname][COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: bold_surname is a tag that prints the person's first name and surname, but puts the latter into bold text for presentation]" />
+											<translation id="alternate_format" translation_id="515084" type="use" value="Manager: [%person#1-initial_bold_surname][COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: bold_surname is a tag that prints the person's first name and surname, but puts the latter into bold text for presentation, this one changes the first name to an initial, like F.Lampard]" />
+
+											<record id="object_property" get_property="TMnR" set_property="valu" />
+										</widget>
+
+									</container>
+
+								</container>
+
+								<widget class="text" font="fonts/touchline sheet" alignment="centre, auto_fit" style="bold">
+									<translation id="text" translation_id="242324" type="use" value="v[versus]" />
+								</widget>
+
+								<container>
+									<attachment_group class="vertical_arrange" vertical_layout="-5,-5" vertical_gap="0" />
+
+									<record id="default_properties">
+										<var id="colour" name="sheet_text_colour" />
+									</record>
+
+									<widget class="client_object_label" id="atlb" font="fonts/touchline sheet" style="bold" alignment="left,auto_fit" disable_link="true" />
+
+									<container class="client_object_viewer_xml_panel" id="awam">
+
+										<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+
+										<widget class="person_button" font="fonts/touchline sheet" alignment="left,auto_fit" disable_link="true" navigation_focus_target="false">
+											<var id="colour" name="sheet_text_colour" />
+											<translation id="format" translation_id="515083" type="use" value="Manager: [%person#1-bold_surname][COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: bold_surname is a tag that prints the person's first name and surname, but puts the latter into bold text for presentation]" />
+											<translation id="alternate_format" translation_id="515084" type="use" value="Manager: [%person#1-initial_bold_surname][COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: bold_surname is a tag that prints the person's first name and surname, but puts the latter into bold text for presentation, this one changes the first name to an initial, like F.Lampard]" />
+											<record id="object_property" get_property="TMnR" set_property="valu" />
+										</widget>
+
+									</container>
+
+								</container>
+							</container>
+
+							<container />
+
+							<container>
+
+								<attachment_group class="vertical_arrange" vertical_layout="-24,-2,-22" vertical_gap="0" />
+
+								<!-- Starting XI -->
+								<container>
+									<attachment_group class="horizontal_arrange" horizontal_alignment="fill" vertical_inset="0" horizontal_offset="0" horizontal_gap="20" />
+
+									<container class="match_team_squad_panel" id="ht1t" file="" include_starting_xi="false" include_starting_subs="false" include_current_subs="false" auto_size="vertical" should_add_bullets="false" sast="true">
+										<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+										<list id="properties_to_forward">
+											<record get_property="viws" target="pltb" />
+											<record get_property="rhNS" target="pltb" />
+										</list>
+
+										<var id="viws" name="home_views" />
+
+										<var id="pltb" name="players_table"/>
+
+									</container>
+
+									<container class="match_team_squad_panel" id="at1t" file="" include_starting_xi="false" include_starting_subs="false" include_current_subs="false" auto_size="vertical" should_add_bullets="false" sast="true">
+										<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+										<list id="properties_to_forward">
+											<record get_property="viws" target="pltb" />
+											<record get_property="rhNS" target="pltb" />
+										</list>
+
+										<var id="viws" name="away_views" />
+
+										<var id="pltb" name="players_table"/>
+
+									</container>
+
+								</container>
+
+								<!-- Subs title -->
+								<widget class="text" font="fonts/touchline sheet" alignment="centre,auto_fit" style="bold">
+									<translation id="text" translation_id="318313" type="use" value="Substitutes[COMMENT: subs bench panel; subsection box which will list any designated substitutes]" />
+									<var id="colour" name="sheet_text_colour" />
+								</widget>
+
+								<!-- Subs -->
+								<container>
+									<attachment_group class="horizontal_arrange" horizontal_alignment="fill" vertical_inset="0" horizontal_offset="0" horizontal_gap="20" />
+
+									<container class="match_team_squad_panel" id="htst" file="" include_current_xi="false" include_starting_xi="false" include_starting_subs="false" should_add_bullets="false">
+										<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+										<list id="properties_to_forward">
+											<record get_property="viws" target="pltb" />
+											<record get_property="rhNS" target="pltb" />
+										</list>
+
+										<var id="viws" name="home_views" />
+
+										<var id="pltb" name="players_table"/>
+
+									</container>
+
+									<container class="match_team_squad_panel" id="atst" file="" include_current_xi="false" include_starting_xi="false" include_starting_subs="false" should_add_bullets="false" sast="true">
+										<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+										<list id="properties_to_forward">
+											<record get_property="viws" target="pltb" />
+											<record get_property="rhNS" target="pltb" />
+										</list>
+
+										<var id="viws" name="away_views" />
+
+										<var id="pltb" name="players_table"/>
+
+									</container>
+
+								</container>
+
+							</container>
+
+							<container />
+
+							<!-- Ref -->
+							<widget class="person_button" font="fonts/touchline sheet" alignment="centre, auto_fit" disable_link="true" navigation_focus_target="false">
+								<var id="colour" name="sheet_text_colour" />
+								<translation id="format" translation_id="515085" type="use" value="Referee: [%person#1-bold_surname][COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: bold_surname is a tag that prints the person's first name and surname, but puts the latter into bold text for presentation]" />
+								<record id="object_property" get_property="FRef" set_property="valu" />
+							</widget>
+
+							<container />
+
+					</container>
+
+					<container />
+
+				</container>
+
+				<widget class="picture" scale_picture="true" keep_aspect_ratio="true" file="boxes/custom/match/team sheet/texture/paper">
+
+				</widget>
+
+			</container>
+		</container>
+				</container>
+			</container>
+
+			<container>
+				<layout class="show_medium_horizontal" min_value="1200" />
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper">
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+					<container>
+						<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+						<container height="25">
+							<attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/>
+							<widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false">
+								<translation id="text" translation_id="515080" type="use" value="Staff reaction to team news[COMMENT: AREA: Match; SUB-AREA: Pre match flow; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for pre match flow screen that shows backroom advice and feedback on the opposition's team selection]" />
+							</widget>
+						</container>
+						<container>
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+							<widget class="match_feed_panel" id="lfed" file="match/match feed panel team news reaction" />
+						</container>
+					</container>
+				</container>
+			</container>
+		</container>
+	</container>
+</panel>

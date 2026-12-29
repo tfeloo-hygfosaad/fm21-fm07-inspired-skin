@@ -1,0 +1,46 @@
+<!-- the card behind the icon next to a staff member's name -->
+<panel>
+	<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+	<container height="3"/>
+	<container height="500">
+		<layout class="arrange_horizontal_attachment" layout="218,-1" offset="0" gap="3"/>
+		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+		<container>
+			<layout class="arrange_vertical_attachment" alignment="bottom,extend" offset="0" gap="3"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<container class="scrolling_box" height="150" id="nptp">
+			<container class="non_player_tendencies_panel" should_force_refresh="true" width="200">
+				<record id="object_property">
+					<integer id="set_property" value="objt"/>
+					<integer id="get_property" value="objt"/>
+				</record>
+			</container>
+		</container>
+			<widget class="non_player_roles_panel" id="nprp" file="non_player/touchline popup roles"/>
+		</container>
+		<container>
+			<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="3"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<container class="main_box" appearance="boxes/custom/touchline/panel/paper" height="300">
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container class="non_player_attributes_panel" id="patp"/>
+			</container>
+			<container height="115"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="player_history_achievements_panel" id="pac1" file="non_player/touchline popup history">
+			<record id="object_property">
+				<list id="get_properties">
+					<record>
+						<integer id="get_property" value="objt"/>
+						<integer id="set_property" value="objt"/>
+					</record>
+				</list>
+			</record>
+		</widget></container>
+			<widget class="person_happiness_panel" id="phap" file="person/person happiness profile plans">
+			<record id="object_property">
+				<integer id="get_property" value="objt"/>
+				<integer id="set_property" value="objt"/>
+			</record>
+		</widget>
+		</container>
+	</container>
+</panel>

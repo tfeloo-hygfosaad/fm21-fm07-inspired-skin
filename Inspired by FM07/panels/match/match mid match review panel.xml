@@ -1,0 +1,72 @@
+<!-- half time review: match stats, player ratings and the staff column, as on the pitch screen between highlights -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="picture" file="pictures/touchline grass/view" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"/><widget class="main_box" appearance="boxes/custom/touchline/panel/paper" wants_mouse_events="false"/>
+	<container><attachment_group class="horizontal_arrange" horizontal_layout="330,-1,340" horizontal_offset="0" horizontal_gap="4" vertical_inset="0"/>
+		<widget class="match_notable_events_panel"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper" ><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+		<container height="25"><attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="247329" type="use" value="Player Ratings"/></widget></container>
+		<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<container>
+			<attachment_group class="horizontal_arrange" horizontal_layout="-1,-1" horizontal_offset="0" horizontal_gap="4" vertical_inset="0"/>
+			<widget class="match_team_stats_panel" id="HMts" file="match/touchline ratings team" team_index="0"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+			<widget class="match_team_stats_panel" id="AMts" file="match/touchline ratings team" team_index="1"><record id="object_property" get_property="objt" set_property="objt"/></widget>
+		</container>
+		</container>
+	</container>
+</container>
+		<container>
+			<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+			<container height="25" class="main_box" appearance="boxes/custom/touchline/heading bar/paper"><attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515060" type="use" value="Half-Time Backroom Advice[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing backroom advice delivered at half time]" /></widget></container>
+			<container>
+				<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+				<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="6" vertical_gap="6" horizontal_inset="8"/>
+					<widget class="text" id="blrb" auto_size="vertical" alignment="centre" colour="faded text">
+				        <attachment class="test_screen_size_attachment" skip_if_false="true">
+							<list id="properties">
+								<record>
+									<flags id="alignment" value="vertical" />
+									<integer id="min_value" value="0" />
+									<integer id="max_value" value="720" />
+									<symbol id="set_property" value="hidden" />
+									<integer id="true_value" value="true" />
+									<integer id="false_value" value="true" />
+								</record>
+								<record>
+									<flags id="alignment" value="vertical" />
+									<integer id="min_value" value="720" />
+									<integer id="max_value" value="10000" />
+									<symbol id="set_property" value="hidden" />
+									<integer id="true_value" value="false" />
+									<integer id="false_value" value="false" />
+								</record>
+							</list>
+						</attachment>
+					</widget>
+					<container><attachment_group class="vertical_arrange" vertical_alignment="fill" vertical_offset="0" vertical_gap="8" horizontal_inset="0"/>
+						<widget class="data_analyst_visualisation_widget" id="smVi" visualisation_type="6" data_type="3" file="widgets/data analyst visualisation mini" navigation_container="true">
+
+							</widget>
+						<widget class="match_feed_panel" file="match/halftime match feed panel advice" id="feed" show_half_time_advice_only="true">
+
+							</widget>
+						<widget class="data_analyst_visualisation_widget" id="sfVi" visualisation_type="8" data_type="3" file="widgets/data analyst visualisation mini" navigation_container="true">
+								<record id="object_property" get_property="objt" set_property="objt" />
+							</widget>
+					</container>
+				</container>
+				<container height="25" class="main_box" appearance="boxes/custom/touchline/heading bar/paper"><attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515061" type="use" value="Stats &amp; Analysis[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing statistical and analytical data at full time]" /></widget></container>
+				<container height="40"><attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="middle" horizontal_gap="4"/><widget class="icon_button" auto_size="all" alignment="centre" click_event="FpsD" icon="icons/16px/man" secondary_icon_enabled="true" secondary_icon="icons/16px/maximise" secondary_icon_alignment="right" appearance="buttons/subtle/normal/button">
+											<translation id="text" translation_id="515058" type="use" value="Player Statistics[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing player statistics from the match just finished]" />
+										</widget><widget class="icon_button" auto_size="all" alignment="centre" click_event="AnDD" icon="icons/16px/stats" secondary_icon_enabled="true" secondary_icon="icons/16px/maximise" secondary_icon_alignment="right" appearance="buttons/subtle/normal/button">
+											<translation id="text" translation_id="515054" type="use" value="Analytical Data[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing key analytics data post-match]" />
+										</widget></container>
+				<container height="25" class="main_box" appearance="boxes/custom/touchline/heading bar/paper"><attachment_group class="horizontal_arrange" horizontal_layout="-1" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515055" type="use" value="Around the grounds[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing results and info from other matches going on elsewhere; around the grounds is a common English way of phrasing this, not least because it rhymes, but go with whatever works in your regions]" /></widget></container>
+				<container height="40"><attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="middle" horizontal_gap="4"/><widget class="icon_button" auto_size="all" alignment="centre" click_event="ScTD" icon="icons/16px/competition" secondary_icon_enabled="true" secondary_icon="icons/16px/maximise" secondary_icon_alignment="right" appearance="buttons/subtle/normal/button">
+											<translation id="text" translation_id="515062" type="use" value="Latest Scores &amp; Table[COMMENT: AREA: Match panel; SUB-AREA: match caption; FR: 32364; TONE: Formal; CHARLIMIT: None; NOTE: title text for showing latest scores from other matches and the live league table]" />
+										</widget></container>
+			</container>
+		</container>
+	</container>
+</panel>

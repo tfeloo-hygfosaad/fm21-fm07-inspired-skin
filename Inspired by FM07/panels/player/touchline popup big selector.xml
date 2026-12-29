@@ -1,0 +1,44 @@
+<panel>
+    <container id="SUBP"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></container>
+	<widget class="popup_button" id="popv" auto_size="horizontal" height="20" click_event="msis" appearance="buttons/custom/customise panel/button" fixed="true"><layout class="stick_to_sides_attachment" alignment="right" inset="4"/><layout class="stick_to_sides_attachment" alignment="top" inset="1"/></widget>
+
+
+    
+    <widget class="player_scout_reports_panel" id="srp1" file="player/touchline popup procons"
+            late_loading="true">
+        <translation id="title" type="use" value="Pros and Cons"/>
+    </widget>
+
+    
+    <widget class="person_history_biography_panel" id="phb1" file="player/touchline popup biography"
+            late_loading="true">
+        <translation id="title" translation_id="295868" type="use"
+                     value="Biography[COMMENT: player history panel; title of biography titled box]"/>
+    </widget>
+
+    
+    <widget class="player_scout_reports_panel" id="pscR" file="player/comparison"
+            late_loading="true">
+        <translation id="title" translation_id="248428" type="use" value="Comparison"/>
+    </widget>
+
+    
+    <widget file="player/touchline card analyser" id="paAn" class="client_object_viewer_xml_panel"
+            late_loading="true">
+        <translation id="title" translation_id="334971" type="use"
+                     value="Attribute Analysis[COMMENT: player overview; title for a panel showing an attribute analyisis diagram]"/>
+    </widget>
+
+    <widget class="playing_history_summary_panel" file="player/playing history summary small" id="Pcrs"
+            late_loading="true">
+        <translation id="title" translation_id="247605" type="use" value="Career Stats"/>
+    </widget>
+
+    
+    <widget class="data_analyst_visualisation_widget" id="visU" visualisation_type="3" data_type="2" category="11"
+            file="player/touchline popup performance">
+        <record id="object_property" get_property="objt" set_property="objt"/>
+        <translation id="title" value="Performance"/>
+    </widget>
+
+ </panel>

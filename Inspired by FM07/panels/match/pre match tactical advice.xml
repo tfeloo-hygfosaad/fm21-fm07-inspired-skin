@@ -1,0 +1,175 @@
+<panel>
+
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="background" file="backgrounds/default" id="tcBg"/>
+	<container>
+		<layout class="stick_to_sides_attachment" alignment="all" inset="6" apply_to_children="true"/>
+	<container>
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="6"/>
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+
+		<container class="main_transparent_box" height="80" appearance="boxes/custom/touchline/panel/paper">
+			<layout class="arrange_horizontal_attachment" layout="-4,-10,-4" offset="8" gap="5"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+
+			<container>
+
+				<attachment_group class="vertical_arrange" vertical_alignment="middle"/>
+
+				<!--weather icon-->
+				<widget class="weather_indicator_panel" id="FxWe" file="match/weather indicator with wind horizontal">
+					<record id="object_property">
+						<integer id="get_property" value="FxWe" />
+						<integer id="set_property" value="valu" />
+					</record>
+				</widget>
+
+			</container>
+
+			<!--head to head-->
+			<container navigation_container="true">
+				<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_gap="2" vertical_offset="4"/>
+
+				<container>
+					<attachment_group class="horizontal_arrange" horizontal_alignment="middle,fill" horizontal_gap="15"/>
+
+					<!--home-->
+					<container >
+						<attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="right,extend" horizontal_gap="12"/>
+
+						<container>
+							<attachment_group class="vertical_arrange_autosize" vertical_gap="0"/>
+
+							<!--home team-->
+							<widget class="team_button" id="home" alignment="right,centre_y" icon_enabled="false" size="xlarge" style="bold" auto_size="vertical">
+								<record id="object_property">
+									<integer id="get_property" value="home" />
+								</record>
+							</widget>
+
+							<!--home position-->
+							<widget class="text" id="homl" alignment="right,top" auto_size="vertical" multiline="false">
+							</widget>
+						</container>
+
+						<widget class="object_portrait_picture" id="picH" height="40" width="40" scale_picture="true">
+							<boolean id="keep_aspect_ratio" value="true" />
+							<flags id="image_alignment" value="centre" />
+
+							<record id="object_property">
+								<integer id="get_property" value="home" />
+								<integer id="set_property" value="objt" />
+							</record>
+						</widget>
+
+					</container>
+
+					<!--v-->
+					<widget class="text" alignment="centre" auto_size="horizontal" size="xlarge" style="bold">
+						<translation id="text" translation_id="242324" type="use" value="v[versus]" />
+					</widget>
+
+					<!--away-->
+					<container>
+						<attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="left,extend" horizontal_gap="12"/>
+
+						<!--away team badge-->
+						<widget class="object_portrait_picture" id="picA" height="40" width="40" scale_picture="true">
+							<boolean id="keep_aspect_ratio" value="true" />
+							<flags id="image_alignment" value="centre" />
+
+							<record id="object_property">
+								<integer id="get_property" value="away" />
+								<integer id="set_property" value="objt" />
+							</record>
+						</widget>
+
+						<container>
+							<attachment_group class="vertical_arrange_autosize" vertical_gap="0"/>
+
+							<!--away team-->
+							<widget class="team_button" id="away" alignment="left,centre_y" icon_enabled="false" size="xlarge" style="bold" auto_size="vertical">
+								<record id="object_property">
+									<integer id="get_property" value="away" />
+								</record>
+							</widget>
+
+							<!--away position-->
+							<widget class="text" id="awal" alignment="left,top" auto_size="vertical" multiline="false">
+							</widget>
+						</container>
+
+					</container>
+
+				</container>
+
+				<widget class="label" id="nMat" format="date_and_days" auto_size="vertical" alignment="centre" colour="faded text"/>
+
+			</container>
+
+			<!--conditions-->
+			<widget class="match_conditions_panel" id="matc" file="none">
+				<record id="object_property" get_property="objt" set_property="objt" />
+
+				<attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="right,extend" horizontal_offset="0" vertical_alignment="vertical" vertical_inset="0" />
+
+				<container>
+					<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_alignment="horizontal" horizontal_inset="0" />
+
+					<!--stadium-->
+					<widget class="stadium_button" id="tcSt" spec="text" size="large" style="bold" alignment="right,centre_y" icon_enabled="false" multiline="false" auto_size="vertical">
+						<translation id="no_object_text" translation_id="227505" type="use" value="Unknown Stadium"/>
+						<record id="object_property" get_property="stad" set_property="valu"/>
+					</widget>
+
+					<!--pitch condition-->
+					<widget class="pitch_condition_label" id="pico" spec="text" auto_size="vertical" add_suffix="true" alignment="right">
+						<record id="object_property">
+							<integer id="get_property" value="Sptc" />
+							<integer id="set_property" value="valu" />
+						</record>
+					</widget>
+
+					<!--tickets-->
+					<widget class="text" id="tiso" auto_size="vertical" alignment="right" />
+
+				</container>
+
+				<widget class="picture" file="icons/custom/facilities/stadium" width="48" height="48" scale_picture="true" red_replacement="normal_icon"/>
+
+			</widget>
+
+		</container>
+
+		<container>
+			<layout class="arrange_horizontal_attachment" alignment="left, extend" offset="0" gap="6"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+
+			<container width="440">
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<container class="team_opposition_report_predicted_tactic_panel" id="prLI" file="none">
+					<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="6" horizontal_alignment="horizontal" horizontal_inset="0"/>
+					<container class="inner_box" appearance="boxes/custom/touchline/meeting titled/paper" height="112">
+						<translation id="title" translation_id="317867" type="use" value="Opposition Report[COMMENT: pre match screen linking to team report section]" />
+						<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+						<widget class="text" id="RpDe" alignment="left,top"/>
+					</container>
+					<container class="inner_box" appearance="boxes/custom/touchline/meeting titled/paper">
+						<translation id="title" translation_id="447657" type="use" value="Expected Tactic[COMMENT: oppositon team report; heading]" />
+						<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+						<widget class="pitch_with_tactics" id="otpc" pitch_vertical_padding="0" pitch_alignment="centre,can_scale" vertical="true" draw_analysis_overlay="false" player_icon_file="tactics/tactics icon opposition predicted team kits" icon_flags="show_name,show_number,show_role_duty_labels,dont_colour_names,dont_fade_icons,show_preview_info_popup,use_player_kits_back" pitch_draw_grass="false" pitch_line_colour="faded text" />
+					</container>
+				</container>
+			</container>
+
+			<container class="main_transparent_box_no_margin" id="bkRA" appearance="boxes/custom/touchline/clear/paper" navigation_container="true" default_focus="true">
+				<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+			</container>
+
+		</container>
+
+	</container>
+	</container>
+</panel>

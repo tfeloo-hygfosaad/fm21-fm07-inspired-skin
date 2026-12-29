@@ -1,0 +1,7 @@
+<properties>
+	<record id="image_borders" left="4" right="4" top="2" bottom="2"/>
+	<record id="image_slices" left="4" right="4" top="4" bottom="4"/>
+	<record id="font_spec"><flags id="font" value="fonts/button"/><flags id="colour" value="faded text"/></record>
+	<record id="primary_icon_properties" red_replacement="white"/>
+	<record id="secondary_icon_properties" red_replacement="white"/>
+</properties>

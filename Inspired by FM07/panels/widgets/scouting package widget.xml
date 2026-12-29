@@ -1,0 +1,117 @@
+<panel height="46">
+	<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+
+	<container class="main_box" appearance="boxes/custom/touchline/pref row/paper">
+		
+
+		<attachment_group class="horizontal_arrange_vertical_centre" horizontal_alignment="left,extend" horizontal_offset="6" horizontal_gap="8" vertical_offset="0" />
+
+		<widget class="picture" width="36" height="36" scale_picture="false" keep_aspect_ratio="true">
+			<record id="object_property">
+				<integer id="get_property" value="file" />
+				<integer id="set_property" value="file" />
+			</record>
+		</widget>
+
+		<container>
+				<attachment_group class="vertical_arrange_autosize" vertical_alignment="middle" vertical_gap="0" horizontal_inset="0" />
+
+				<container height="16">
+					<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+					<widget class="text" font="title" size="small" colour="text" alignment="left,centre_y" multiline="false">
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="text" />
+									<integer id="set_property" value="text" />
+								</record>
+								<record>
+									<integer id="get_property" value="sltd" />
+									<integer id="set_property" value="hidn" />
+								</record>
+							</list>
+						</record>
+					</widget>
+					<widget class="text" font="title" size="small" colour="selection" alignment="left,centre_y" multiline="false">
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="text" />
+									<integer id="set_property" value="text" />
+								</record>
+								<record>
+									<integer id="get_property" value="sltd" />
+									<integer id="set_property" value="Shwn" />
+								</record>
+							</list>
+						</record>
+					</widget>
+				</container>
+
+		<container>
+			<attachment_group class="horizontal_arrange_vertical_autosize_centre" horizontal_alignment="right,extend" horizontal_offset="0" horizontal_gap="4" vertical_offset="0" />
+
+				<widget class="text" auto_size="vertical" colour="faded text" size="small" multiline="true" id="1111">
+					<record id="object_property">
+						<integer id="get_property" value="atxt" />
+						<integer id="set_property" value="text" />
+					</record>
+				</widget>
+			
+			<container height="28" width="180" >				
+				<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+
+				<container>				
+					<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+
+					<widget class="text" alignment="centre" colour="selection">
+						<record id="object_property">
+							<list id="get_properties">
+								<record>
+									<integer id="get_property" value="TvsC" />
+									<integer id="set_property" value="text" />
+								</record>
+								<record>
+									<integer id="get_property" value="sltd" />
+									<integer id="set_property" value="Shwn" />
+								</record>
+
+							</list>
+						</record>
+					</widget>
+
+				</container>
+
+				<widget class="button">
+					<record id="object_property">
+						<list id="get_properties">
+							<record>
+								<integer id="get_property" value="TvsC" />
+								<integer id="set_property" value="text" />
+							</record>
+							<record>
+								<integer id="get_property" value="click_event" />
+								<integer id="set_property" value="click_event" />
+							</record>
+							<record>
+								<integer id="get_property" value="sltd" />
+								<integer id="set_property" value="hidn" />
+							</record>
+							<record>
+								<integer id="get_property" value="disa" />
+								<integer id="set_property" value="disa" />
+							</record>
+						</list>
+					</record>
+
+				</widget>
+			</container>
+
+			</container>
+
+		</container>
+
+
+	</container>
+
+</panel>

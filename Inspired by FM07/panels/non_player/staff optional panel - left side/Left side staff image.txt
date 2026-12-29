@@ -1,0 +1,22 @@
+
+This panel will replace the current file that displays the staff images in the center
+of the page.
+
+
+ 
+Place the new file >> 'non player profile'
+
+into the >> 'non_player folder' of the skin you use.
+(reload skin when done)
+
+The left side staff panel will now appear in game.
+The staff image will be displayed at the left side of the page.
+
+
+- BACK UP FIRST! -
+Make a back up first for the existing file 'non player profile'
+before overwriting the file.
+
+
+
+

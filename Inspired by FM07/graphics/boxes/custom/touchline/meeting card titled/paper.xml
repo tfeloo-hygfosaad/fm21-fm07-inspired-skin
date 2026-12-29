@@ -1,0 +1,7 @@
+<properties>
+	<record id="image_borders" left="8" right="8" top="31" bottom="8"/>
+	<record id="image_slices" top="25" bottom="0"/>
+	<integer id="text_top_inset" value="4"/>
+	<integer id="text_left_inset" value="10"/>
+	<record id="font_spec"><flags id="font" value="fonts/table_heading"/><colour id="colr" name="text"/></record>
+</properties>

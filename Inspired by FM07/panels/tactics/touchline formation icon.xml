@@ -1,0 +1,9 @@
+<!-- shirt with the player's name below, white text -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<container>
+		<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_gap="0" vertical_offset="0"/>
+		<widget class="tactics_kit_picture" id="kitp"/>
+		<widget class="text" id="name" height="17" alignment="centre" multiline="false" size="small" style="semi_bold" colour="white"/>
+	</container>
+</panel>

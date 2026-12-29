@@ -1,0 +1,343 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+	<!-- Handheld background image -->
+	<widget class="picture" id="bkg1" file="main menu/background" scale_picture="true" keep_aspect_ratio="false">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+		<global id="shown" name="platform_is_handheld" />
+	</widget>
+
+	<!-- Switch background image -->
+	<widget class="picture" id="bkg2" file="main menu/background" scale_picture="true" keep_aspect_ratio="false">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+		<global id="shown" name="platform_is_switch" />
+	</widget>
+
+	<!-- 3D manager and scene -->
+	<container class="add_manager_panel" id="adMP" file="none" manager_appearance_side="left">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+
+		<!-- Late loading and being hidden on handheld here is CRITICAL 
+		when we play matches outside of the game on tablet at the start and end we will briefly drop to
+		the intro panel - we need to avoid creating the add manager panel unecessarily as it will create
+		a large texture when we are at a critical memory point - creating this can tip us over the edge
+		-->
+		<boolean id="late_loading" value="true" />
+		<global id="hidden" name="platform_is_handheld" />
+
+		<container id="CHWc">
+			<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+		</container>
+
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0" />
+
+			<!-- Edit manager appearance - a wizard panel to provide standard wizard buttons and panel handling -->
+			<container class="wizard_panel" id="wzrd" hidden="true">
+
+				<layout class="arrange_horizontal_attachment" layout="-40,-60" offset="10" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="10" />
+
+				<container id="emCW" file="game/manager man buttons">
+				</container>
+
+				<container id="mWiC" class="main_transparent_box" appearance="boxes/custom/touchline/editor panel/paper">
+					<layout class="arrange_vertical_attachment" alignment="bottom,extend" offset="0" gap="0" />
+					<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+					<!-- wizard panel container, the actual panels will be added here -->
+					<container id="plco">
+						<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+						<container class="manager_profile_panel" id="fPan" check_profile="true" hide_manager="true">
+							<translation id="wizard_panel_title" translation_id="292599" type="use" value="Personal Details[COMMENT: add manager screen; panel title]" />
+						</container>
+						<container class="manager_profile_panel" id="sPan" check_profile="true" file="human/add manager appearance panel" manager_appearance_side="left" hidden="true">
+							<translation id="wizard_panel_title" translation_id="395141" type="use" value="Appearance[COMMENT: add manager screen; panel title; appearance of the manager]" />
+						</container>
+
+					</container>
+
+					<!-- row of buttons -->
+					<container class="main_box" height="60" navigation_container="true" appearance="boxes/custom/touchline/editor clear/paper">
+						<layout class="arrange_horizontal_attachment" alignment="middle" offset="0" />
+						<layout class="stick_to_sides_attachment" alignment="top" apply_to_children="true" inset="0" />
+
+						<!-- row of buttons -->
+						<container id="btns" height="40" width="500">
+							<layout class="arrange_horizontal_attachment" alignment="right,extend" offset="0" gap="0" />
+
+
+							<container height="30">
+								<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="0" />
+								<layout class="stick_to_sides_attachment" alignment="bottom" inset="0" apply_to_children="true" />
+								<layout class="centre_in_parent_attachment" alignment="vertical" />
+
+								<widget class="icon_button" id="ltEr" hidden="true" click_event="cPrL" auto_size="all" controller_button="b_button">
+									<translation id="text" translation_id="424577" type="use" value="Later[COMMENT: wizard dialog: default previous button text]" />
+								</widget>
+
+							</container>
+
+							<widget class="icon_button" id="prev" click_event="prpa" auto_size="all" icon="icons/16px/left">
+								<layout class="centre_in_parent_attachment" alignment="vertical" />
+								<translation id="text" translation_id="496359" type="use" value="Previous[COMMENT: AREA: UI Navigation; SUB-AREA: Move Between Screens; FR-BN: n/a; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: go to previous screen, bespoke version needed for some languages]" />
+							</widget>
+							<widget class="primary_icon_button" id="nxt1" click_event="n1pa" auto_size="all" icon="icons/16px/right" icon_alignment="right" controller_button="right_trigger">
+								<layout class="centre_in_parent_attachment" alignment="vertical" />
+								<translation id="text" translation_id="496360" type="use" value="Next[COMMENT: AREA: UI Navigation; SUB-AREA: Move Between Screens; FR-BN: n/a; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: go to next screen, bespoke version needed for some languages]" />
+							</widget>
+							<widget class="primary_icon_tick_button" id="fini" click_event="fNPr" hidden="true" controller_button="y_button">
+								<layout class="centre_in_parent_attachment" alignment="vertical" />
+								<translation id="text" translation_id="229918" type="use" value="Confirm" />
+							</widget>
+
+						</container>
+
+						<container id="sVgm" height="40" width="500" hidden="true">
+
+							<widget class="icon_button" click_event="cMEa" auto_size="all" controller_button="b_button">
+								<layout class="centre_in_parent_attachment" alignment="vertical" />
+								<layout class="stick_to_sides_attachment" alignment="left" inset="0" />
+								<translation id="text" translation_id="229828" type="use" value="Cancel" />
+							</widget>
+
+							<widget class="primary_icon_tick_button" click_event="cMNf" controller_button="y_button">
+								<layout class="centre_in_parent_attachment" alignment="vertical" />
+								<layout class="stick_to_sides_attachment" alignment="right" inset="0" />
+								<translation id="text" translation_id="229918" type="use" value="Confirm" />
+							</widget>
+
+						</container>
+
+					</container>
+				</container>
+
+			</container>
+
+		</container>
+	</container>
+
+	<container id="mIco">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" layout_children="true" />
+
+		<!-- grass, manager and footer: covers the 3D room, which only shows while the manager's appearance is edited -->
+		<widget class="picture" file="pictures/touchline main menu/background" scale_picture="true" keep_aspect_ratio="false">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+		</widget>
+
+		<container id="mPic" navigation_container="true">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+
+			<!-- links in fixed rows counted from the bottom, so none drop out if the page height changes -->
+			<container>
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0,0,0,4"/>
+			<layout class="arrange_vertical_attachment" layout="-1,210,12,38" offset="0" gap="0"/>
+			<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+			<widget class="spacer"/>
+			<!-- side links -->
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="bottom" offset="0" gap="6"/>
+
+				<widget class="icon_button" id="WNbt" click_event="what" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/updates" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+					
+				</widget>
+
+				<widget class="icon_button" id="reeB" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/manager" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+					<translation id="text" translation_id="443654" type="use" value="Edit Manager Appearance" />
+					<record id="click_event" event_id="eMnG" />
+				</widget>
+
+				<widget class="icon_button" id="mnBT" click_event="soUM" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/manual" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+					<translation id="text" translation_id="326982" type="use" value="Manual" />
+				</widget>
+
+				<widget class="icon_button" click_event="PLSM" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/view match" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+					<translation id="text" translation_id="242332" type="use" value="View Match" />
+				</widget>
+
+				<widget class="icon_button" click_event="CRED" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/credits" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+					<translation id="text" translation_id="247992" type="use" value="Credits" />
+				</widget>
+
+				<widget class="subtle_popup_button" id="more" fixed="true" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/more" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<layout class="stick_to_sides_attachment" alignment="right" inset="0"/>
+					<flags id="draw_arrow" value="false"/>
+					<flags id="icon_enabled" value="true"/>
+					<flags id="secondary_icon_enabled" value="false"/>
+					<translation id="text" translation_id="382316" type="use" value="More..." />
+					<list id="items">
+						<record id="1" event_id="STOR" fssa="0"><translation id="text" translation_id="349581" type="use" value="Downloads" /></record>
+						<record id="2" event_id="LDRB"><translation id="text" translation_id="335142" type="use" value="Leaderboards" /></record>
+					</list>
+				</widget>
+			</container>
+
+			<!-- footer links -->
+			<widget class="spacer"/>
+			<container>
+				<layout class="arrange_horizontal_attachment" alignment="right" offset="0" gap="20"/>
+				<layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true"/>
+
+				<widget class="icon_button"  height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/preferences" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<translation id="text" translation_id="229824" type="use" value="Preferences" />
+					<record id="click_event">
+						<flags id="event_id" value="PREF" />
+						<flags id="event_target" value="scrC" />
+					</record>
+				</widget>
+
+				<widget class="icon_button" id="qttx" height="30" auto_size="horizontal" appearance="buttons/custom/touchline/main menu side/button" alignment="right,centre_y" icon="pictures/touchline main menu/quit" icon_alignment="right,centre_y" navigation_focus_target="false">
+					<translation id="text" translation_id="248058" type="use" value="Quit" />
+					<translation id="hint" translation_id="255120" type="use" value="Choose this option to exit [%string#1 - current name of game, e.g. FM2007] and return to the real world...[COMMENT - hint text for button to exit game]" />
+					<record id="click_event">
+						<flags id="event_id" value="QUIT" />
+						<flags id="event_target" value="scrC" />
+					</record>
+				</widget>
+			</container>
+			</container>
+
+			<widget class="picture" file="pictures/touchline main menu/logo" width="691" height="256">
+				<layout class="stick_to_sides_attachment" alignment="top" inset="58"/>
+				<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+			</widget>
+
+			<!-- the big icons -->
+			<container width="680" height="166">
+				<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+				<layout class="centre_in_parent_attachment" alignment="vertical" offset="-3"/>
+				<layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+				<container height="100">
+					<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="0"/>
+					<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+					<container width="170">
+						<widget class="picture" file="pictures/touchline main menu/new game" width="72" height="72">
+							<layout class="stick_to_sides_attachment" alignment="top" inset="0"/>
+							<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+						</widget>
+						<widget class="subtle_popup_button" appearance="buttons/custom/touchline/main menu/button" alignment="centre_x,centre_y" multiline="false" navigation_focus_target="false" fixed="true">
+							<flags id="draw_arrow" value="false"/>
+							<flags id="icon_enabled" value="false"/>
+							<flags id="secondary_icon_enabled" value="false"/>
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+							<translation id="text" translation_id="339126" type="use" value="Start a new game" />
+							<list id="items">
+									<record id="1" event_id="NEWO" is_fmc_game="false">
+										<translation id="text" translation_id="420633" type="use" value="Career[COMMENT: FR 16138, intro screen, takes the user to all Career game options]" />
+										<translation id="hint" translation_id="420634" type="use" value="Pick a team of your choice and start your career[COMMENT: FR 16138, intro screen, cannot be feminised]" />
+									</record>
+									<record id="2" event_id="nFdG">
+										<translation id="text" translation_id="251420" type="use" value="Fantasy Draft[COMMENT - Title of draft for the Fantasy Draft draft type]" />
+										<translation id="hint" translation_id="383597" type="use" value="Pick a new team online and play against friends[COMMENT: intro panel; hint text for Versus Mode online, cannot be feminised as outside of saved game environment]" />
+										<integer id="mode" value="0" />
+									</record>
+									<record id="3" event_id="NEWN" is_fmc_game="false">
+										<translation id="text" translation_id="420635" type="use" value="Online Career[COMMENT: FR 16138, intro screen, takes the user to all Online game options]" />
+										<translation id="hint" translation_id="420636" type="use" value="Host an online game and invite your friends to join[COMMENT: FR 16138, intro screen, cannot be feminised]" />
+									</record>
+									<record id="4" event_id="NEWO" is_fmc_game="false" is_create_a_club_game="true">
+										<translation id="text" translation_id="420637" type="use" value="Create-a-Club[COMMENT: FR 16138, refer to ID 396025 as this is just a streamlined version of that for UI purposes, both are intro panel items to begin this game mode]" />
+										<translation id="hint" translation_id="420638" type="use" value="Create your own club and lead them to glory[COMMENT: FR 16138, explanation of Create-a-Club mode, cannot be feminised]" />
+									</record>
+								</list>
+						</widget>
+					</container>
+
+					<container width="170">
+						<widget class="picture" file="pictures/touchline main menu/load last game" width="72" height="72">
+							<layout class="stick_to_sides_attachment" alignment="top" inset="0"/>
+							<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+						</widget>
+						<widget class="button" id="resb" appearance="buttons/custom/touchline/main menu/button" alignment="centre_x,centre_y" multiline="false" navigation_focus_target="false">
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+							<translation id="text" translation_id="260987" type="use" value="Load Last Game" />
+							<record id="click_event" event_id="RLGA" event_target="glob" />
+						</widget>
+					</container>
+
+					<container width="170">
+						<widget class="picture" file="pictures/touchline main menu/load game" width="72" height="72">
+							<layout class="stick_to_sides_attachment" alignment="top" inset="0"/>
+							<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+						</widget>
+						<widget class="button" appearance="buttons/custom/touchline/main menu/button" alignment="centre_x,centre_y" multiline="false" navigation_focus_target="false">
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+							<translation id="text" translation_id="248149" type="use" value="Load Game" />
+							<translation id="hint" translation_id="320428" type="use" value="Choose this option to load a previously saved game" />
+							<record id="click_event" event_id="OPN?" event_target="glob" />
+							<record id="contextual_event" event_id="ldgc" />
+						</widget>
+					</container>
+
+					<container width="170">
+						<widget class="picture" file="pictures/touchline main menu/network" width="72" height="72">
+							<layout class="stick_to_sides_attachment" alignment="top" inset="0"/>
+							<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+						</widget>
+						<widget class="button" id="netb" appearance="buttons/custom/touchline/main menu/button" alignment="centre_x,centre_y" multiline="false" navigation_focus_target="false">
+							<layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+							<translation id="text" translation_id="339054" type="use" value="Join Online Game" />
+							<translation id="hint" translation_id="338948" type="use" value="Choose this option to join an online game." />
+							<record id="click_event" event_id="join" />
+						</widget>
+					</container>
+				</container>
+				<container height="66">
+					<widget class="picture" file="pictures/touchline main menu/line" width="680" height="2">
+						<layout class="stick_to_sides_attachment" alignment="top" inset="33"/>
+						<layout class="centre_in_parent_attachment" alignment="horizontal"/>
+					</widget>
+					<!-- name of the last saved game -->
+					<widget class="label" id="resT" height="24" alignment="centre_x,centre_y" colour="white" size="small">
+						<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/>
+						<layout class="stick_to_sides_attachment" alignment="bottom" inset="0"/>
+						<translation id="text" translation_id="260987" type="use" value="Load Last Game" />
+					</widget>
+				</container>
+			</container>
+
+			<!-- version label-->
+			<widget class="text" id="vers" auto_size="all" colour="white" size="small">
+				<layout class="stick_to_sides_attachment" alignment="right,top" inset="8" />
+			</widget>
+
+			<!-- parts of the original menu the game still looks for -->
+			<container hidden="true" width="1" height="1">
+				<widget class="picture" id="resp" width="1" height="1"/>
+				<widget class="label" id="morl" width="1" height="1"/>
+				<widget class="demo_quick_start_popup_button" id="demo" height="40"/>
+				<container id="clst" class="icon_button" height="40"/>
+				<widget class="picture" id="prob" width="1" height="1"/>
+				<widget class="picture" id="xbGC" width="1" height="1"/>
+				<widget class="label" id="xbGT" width="1" height="1"/>
+			</container>
+		</container>
+	</container>
+
+	<!-- when visible, this panel will cover the movie test panel and take mouse/key events -->
+	<!-- this is visible by default, otherwise the client object system re-applies the 'hidden=true' property when it sets up sections, which may happen before the panel should be hidden -->
+	<container class="splash_movie_panel" id="spmp" movie_finish_event="spmf">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+	</container>
+
+	<container id="wiBK" class="inner_box_no_margin" background_colour="black">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+		<animation class="fade_animation" trigger_id="hidden" trigger_value="true" start_value="1.0" end_value="0.0" duration="2.0" end_mode="hold_end">
+			<record id="finished_event" event_id="FdIN" event_target="root" event_flags="7" />
+		</animation>
+		<animation class="fade_animation" trigger_start="hiMN" start_value="0.0" end_value="1.0" duration="0.2" end_mode="stop">
+			<record id="finished_event" event_id="fnHI" event_target="root" event_flags="7" />
+		</animation>
+	</container>
+
+</panel>

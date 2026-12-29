@@ -1,0 +1,8 @@
+<!-- smaller heading inside a green-headed panel -->
+<properties>
+	<record id="image_borders" left="0" right="0" top="24" bottom="0"/>
+	<record id="image_slices" left="4" right="4" top="4" bottom="4"/>
+	<integer id="text_top_inset" value="4"/>
+	<integer id="text_left_inset" value="10"/>
+	<record id="font_spec"><flags id="font" value="bold"/><colour id="colr" name="selection"/></record>
+</properties>

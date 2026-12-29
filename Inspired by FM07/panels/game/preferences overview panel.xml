@@ -1,0 +1,118 @@
+<!-- same rows as the Advanced tab; ids are the game's own -->
+<panel>
+	<attachment_group class="vertical_arrange_autosize" vertical_alignment="top" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+
+	<container class="titled_box" appearance="boxes/custom/touchline/pref titled/paper">
+		<translation id="title" translation_id="329984" type="use" value="General[COMMENT: preferences: General settings section title]" />
+		<layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0" />
+		<layout class="fit_children_attachment" alignment="vertical, fill" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="39" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,275" />
+			<widget class="text" id="at0I" style="bold" auto_size="vertical" alignment="left,centre_y"><translation id="text" value="Language" translation_id="227843" type="use" /></widget>
+			<container class="game_settings_viewer_panel" id="at0F" height="30">
+				<record id="table_properties"><flags id="mode" value="" /><list id="column_table_properties"><record hidden="true"><string id="disabled" value="true" /><integer id="index" value="0" /></record></list><list id="column_widget_properties"><record><integer id="index" value="1" /><string id="change_db_langauge" value="true" /></record></list></record>
+				<list id="viewed_property_ids"><symbol id="a_button" value="current_language" /></list>
+			</container>
+		</container>
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="39" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,275" />
+			<widget class="text" id="at0K" style="bold" auto_size="vertical" alignment="left,centre_y"><translation id="text" value="Currency" translation_id="229908" type="use" /></widget>
+			<container class="game_settings_viewer_panel" id="at0G" height="30">
+				<record id="table_properties"><flags id="mode" value="" /><list id="column_table_properties"><record hidden="true"><string id="disabled" value="true" /><integer id="index" value="0" /></record></list></record>
+				<list id="viewed_property_ids"><symbol id="a_button" value="selected_currency" /></list>
+			</container>
+		</container>
+	</container>
+
+	<container class="titled_box" appearance="boxes/custom/touchline/pref titled/paper">
+		<translation id="title" translation_id="333864" type="use" value="Interface[COMMENT: preferences: User Interface settings section title]" />
+		<layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0" />
+		<layout class="fit_children_attachment" alignment="vertical, fill" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="39" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,275" />
+			<widget class="text" id="at0&gt;" style="bold" auto_size="vertical" alignment="left,centre_y"><translation id="text" translation_id="256712" type="use" value="Mode[COMMENT: Start New Game screen: league mode header in column where user picks Playable or View-Only]" /></widget>
+			<container height="30">
+				<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="-10" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+				<widget class="radio_button" id="rdFL" appearance="switches/toggle/left/button" alignment="centre">
+					<string id="icon" value="" />
+					<string id="show_button_appearance" value="true" />
+					<translation id="text" value="Full Screen Mode" translation_id="247118" type="use" />
+				</widget>
+				<widget class="radio_button" id="rdWI" appearance="" alignment="centre">
+					<string id="icon" value="" />
+					<string id="show_button_appearance" value="true" />
+				</widget>
+			</container>
+		</container>
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="90" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,275" />
+			<widget class="text" id="at0?" style="bold" auto_size="vertical" alignment="left,centre_y"><translation id="text" translation_id="230230" type="use" value="Skin" /></widget>
+			<container class="game_settings_viewer_panel" id="at05" height="80">
+				<record id="table_properties"><flags id="mode" value="" /><list id="column_table_properties"><record hidden="true"><string id="disabled" value="true" /><integer id="index" value="0" /></record></list></record>
+				<list id="viewed_property_ids"><symbol id="a_button" value="skin" /></list>
+			</container>
+		</container>
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="68" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,450" />
+			<widget class="text" id="at0@" style="bold" auto_size="vertical" alignment="left,centre_y"><translation id="text" translation_id="496114" type="use" value="Scaling[COMMENT: AREA: Game Settings; SUB-AREA: Interface; FR-BN: n/a; TONE: Informal; CHARLIMIT: None; REF-ID: n/a; NOTE: game preferences, user interface, set the UI scaling level]" /></widget>
+			<container class="settings_viewer_panel" entity_layout_id="at0J" id="at0J" width="450" height="59">
+				<container entity_layout_id="at06" id="at06" file="game/preferences zoom options" height="59" name="scaling options">
+					<layout class="stick_to_sides_attachment" alignment="all" inset="0" />
+				</container>
+			</container>
+		</container>
+	</container>
+
+	<container class="titled_box" appearance="boxes/custom/touchline/pref titled/paper">
+		<translation id="title" translation_id="329999" type="use" value="Graphics Quality[COMMENT: preferences: graphical detail level, title]" />
+		<layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0" />
+		<layout class="fit_children_attachment" alignment="vertical, fill" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="39" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,275" />
+			<container height="25">
+				<layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="10" />
+				<layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true" />
+				<widget class="text" id="at0&lt;" style="bold" auto_size="all"><translation id="text" translation_id="348427" type="use" value="This PC's 3D Graphics Capability[COMMENT: game preferences; label text indicating the user's capacity to accomodate the 3D match display]" /></widget>
+				<widget class="graphical_level_stars_label" id="at0;" alignment="left,centre_y" width="100" height="14" />
+			</container>
+			<container class="match_settings_viewer_panel" id="at0:" height="30">
+				<record id="table_properties"><flags id="mode" value="" /><list id="column_table_properties"><record hidden="true"><string id="disabled" value="true" /><integer id="index" value="0" /></record></list></record>
+				<list id="viewed_property_ids"><symbol id="a_button" value="graphical_detail" /></list>
+			</container>
+		</container>
+	</container>
+
+	<container class="titled_box" appearance="boxes/custom/touchline/pref titled/paper">
+		<translation id="title" translation_id="332277" type="use" value="Sounds[COMMENT:Label for selecting whether sound is on or off]" />
+		<layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0" />
+		<layout class="fit_children_attachment" alignment="vertical, fill" offset="0" gap="0" />
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="29" navigation_container="true">
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+			<container class="settings_viewer_panel" id="at08" height="25">
+				<record id="table_properties"><flags id="mode" value="" /><list id="column_table_properties" /></record>
+				<list id="viewed_property_ids"><symbol id="a_button" value="play_sounds" /></list>
+			</container>
+		</container>
+
+		<container class="inner_subtle_box" appearance="boxes/custom/touchline/pref row/paper" height="39" navigation_container="true">
+			<attachment_group class="horizontal_arrange_vertical_centre" horizontal_layout="-1,275" />
+			<widget class="text" id="at0D" style="bold" auto_size="vertical" alignment="left,centre_y"><translation id="text" translation_id="330754" type="use" value="Volume[COMMENT: game settings; sound options, volume level control]" /></widget>
+			<container class="settings_viewer_panel" id="at09" height="30">
+				<record id="table_properties"><flags id="mode" value="" /><list id="column_table_properties"><record hidden="true"><string id="disabled" value="true" /><integer id="index" value="0" /></record></list></record>
+				<list id="viewed_property_ids"><symbol id="a_button" value="sound_volume" /></list>
+			</container>
+		</container>
+	</container>
+</panel>

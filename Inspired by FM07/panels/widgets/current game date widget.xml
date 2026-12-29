@@ -1,0 +1,21 @@
+<panel height="26" width="170">
+  <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+  <container >
+    <layout class="arrange_horizontal_attachment" alignment="fill" gap="0" offset="0"/>
+    <layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+
+    <container>
+      <layout class="arrange_horizontal_attachment" layout="84,-1" gap="4" offset="9"/>
+      <layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+
+      <widget class="text" id="dtam" size="small" alignment="left,centre_y" colour="white" disabled_colour="faded text"/>
+      <widget class="text" id="dytm" size="small" alignment="left,centre_y" colour="white" disabled_colour="faded text"/>
+    </container>
+  </container>
+
+  <widget class="button" show_button_appearance="false" id="actn" click_event="opcl" focus_appearance="chrome/buttons/date/button_controller"/>
+
+
+
+</panel>

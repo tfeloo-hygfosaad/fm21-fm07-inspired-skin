@@ -1,0 +1,7 @@
+<properties>
+	<record id="image_borders" left="2" right="2" top="2" bottom="2"/>
+	<record id="image_slices" left="5" right="5" top="5" bottom="5"/>
+	<colour id="red_replacement" name="bg"/>
+	<colour id="green_replacement" name="black"/>
+	<colour id="blue_replacement" name="white"/>
+</properties>

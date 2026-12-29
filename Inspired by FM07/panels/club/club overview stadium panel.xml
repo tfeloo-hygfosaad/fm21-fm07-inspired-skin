@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<panel>
+
+    <layout class="arrange_vertical_attachment" alignment="bottom,extend" offset="0"/>
+    <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+    <container>
+        <layout class="arrange_vertical_attachment" layout="-1,40" offset="0"/>
+        <layout class="stick_to_sides_attachment" alignment="horizontal,fill" inset="0" apply_to_children="true"/>
+
+        <container class="main_subtle_box" minimum_width="-1" >
+            <layout class="arrange_vertical_attachment" alignment="top" layout="-1,25" offset="0"/>
+            <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+            <widget class="stadium_picture" id="STAp" scale_picture="false"
+                    keep_aspect_ratio="false" priority="1" offset="-1" image_alignment="centre_x, centre_y" transparency=".9">
+                <record id="object_property">
+                    <integer id="get_property" value="objt"/>
+                    <integer id="set_property" value="objt"/>
+                </record>
+            </widget>
+
+            <container>
+                <layout class="arrange_vertical_attachment" layout="-1" offset="0" gap="-1"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+                <container class="plain_box" appearance="boxes/custom/teal50/paper" red_replacement="dark accent">
+                    <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+                    <container>
+                        <layout class="arrange_vertical_attachment" alignment="top" offset="0" gap="0"/>
+                        <layout class="fit_children_attachment" alignment="vertical,fill" offset="0" gap="0"/>
+                        <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"
+                                apply_to_children="true"/>
+
+                        <container class="vertical_adaptive_container" gap="0">
+                            <layout class="stick_to_sides_attachment" alignment="vertical" inset="0"/>
+
+                            <container height="70" priority="1">
+                                <layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0"/>
+                                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"/>
+                                <layout class="stick_to_sides_attachment" alignment="vertical" inset="0"
+                                        apply_to_children="true"/>
+
+                                <!--town-->
+                                <widget class="city_label" id="nomL" spec="text,medium" alignment="top" size="10" font="label"
+                                        colour="white" auto_size="vertical">
+                                    <record id="object_property">
+                                        <integer id="get_property" value="SctI"/>
+                                    </record>
+                                </widget>
+
+                                <!--name-->
+                                <widget class="client_object_label" style="bold" id="nomV" size="10" font="title"
+                                        colour="white"
+                                        alignment="bottom">
+                                    <record id="object_property">
+                                        <integer id="get_property" value="objt"/>
+                                    </record>
+                                </widget>
+
+                            </container>
+
+                        </container>
+
+
+                    </container>
+
+
+                </container>
+
+            </container>
+
+        </container>
+
+        <container class="bordered_box" appearance="" inset="0" offset="0" gap="0">
+            <layout class="arrange_horizontal_attachment" layout="-1,-1,-1,-1" offset="0" gap="0"/>
+            <layout class="stick_to_sides_attachment" alignment="vertical" inset="-10" apply_to_children="true"/>
+
+            <!--stadium condition-->
+            <container>
+                <layout class="arrange_vertical_attachment" layout="-3,-3" alignment="bottom,extend" offset="15"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+                <widget class="label" id="SdcL" spec="text,small" font="label" colour="white" size="9"
+                        alignment="centre_x,centre" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="Sdcy"/>
+                        <boolean id="name" value="true"/>
+                    </record>
+                </widget>
+
+                <widget class="stadium_condition_label" spec="text" font="text" id="SdcV" size="10" colour="white"
+                        alignment="centre_x,top" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="Sdcy"/>
+                    </record>
+                </widget>
+            </container>
+
+            <!--capacity-->
+            <container>
+                <layout class="arrange_vertical_attachment" layout="-3,-3" alignment="bottom,extend" offset="15"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+                <widget class="label" id="ScpL" spec="text,small" font="label" colour="white" size="9"
+                        alignment="centre_x,centre" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="Scpy"/>
+                        <boolean id="name" value="true"/>
+                    </record>
+                </widget>
+
+                <widget class="dashed_number_label" spec="text" font="text" id="ScpV" size="10" colour="white"
+                        alignment="centre_x,top" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="Scpy"/>
+                    </record>
+                </widget>
+            </container>
+
+            <!--surface-->
+            <container>
+                <layout class="arrange_vertical_attachment" layout="-3,-3" alignment="bottom,extend" offset="15"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+                <widget class="label" id="SsfL" spec="text,small" colour="white" font="label" size="9"
+                        alignment="centre_x,centre" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="SsfT"/>
+                        <boolean id="name" value="true"/>
+                    </record>
+                </widget>
+
+                <widget class="pitch_surface_type_label" spec="text" font="text" id="SsfV" size="10" colour="white"
+                        alignment="centre_x,top" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="SsfT"/>
+                    </record>
+                </widget>
+            </container>
+
+            <!--Ano de Construção-->
+            <container>
+                <layout class="arrange_vertical_attachment" layout="-3,-3" alignment="bottom,extend" offset="15"/>
+                <layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+
+                <widget class="label" id="SbdL" spec="text,small" font="label" alignment="centre_x,centre" size="9"
+                        auto_size="vertical" colour="white">
+                    <record id="object_property">
+                        <integer id="get_property" value="Sbdy"/>
+                        <boolean id="name" value="true"/>
+                    </record>
+                </widget>
+
+                <widget class="dashed_number_label" spec="text" font="text" id="SbdV" NumF="0" size="10" colour="white"
+                        alignment="centre_x,top" auto_size="vertical">
+                    <record id="object_property">
+                        <integer id="get_property" value="Sbdy"/>
+                    </record>
+                </widget>
+            </container>
+
+
+
+
+        </container>
+
+    </container>
+
+
+</panel>

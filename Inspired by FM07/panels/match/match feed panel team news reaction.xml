@@ -1,0 +1,22 @@
+<panel>
+
+	<boolean id="cancel_mouse_hide" value="true"/>
+	<integer id="max_feed_items" value="-1"/>
+	<boolean id="always_enable_feed" value="true"/>
+
+	<record id="match_feed_item_panel_properties">
+		<boolean id="dfou" value="true"/>
+		<boolean id="htim" value="true"/>
+		<boolean id="shfp" value="true"/>
+		<boolean id="isPM" value="true"/>
+		<flags id="iapp" value="boxes/custom/touchline/pref row/paper"/>
+	</record>
+
+
+	<attachment_group class="vertical_arrange_autosize" vertical_offset="8" horizontal_inset="8" />
+
+	<container id="feed">
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="8" horizontal_inset="0" />
+	</container>
+
+</panel>

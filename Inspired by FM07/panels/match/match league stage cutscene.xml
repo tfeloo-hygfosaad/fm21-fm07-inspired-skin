@@ -1,0 +1,62 @@
+<panel background_colour="grey 900">
+	<layout class="fit_children_attachment" alignment="vertical" offset="0"/>
+	<layout class="stick_to_sides_attachment" alignment="horizontal,top" apply_to_children="true" inset="0" />
+
+	<translation id="title" translation_id="247324" type="use" value="League Stage Panel" />
+
+	<widget class="table" id="list" mode="fill_rows, stripe_rows" auto_size="vertical"
+          customise_view_panel_class="customise_view_advanced_panel"
+          customisation_context="league_table"
+          contextual_handler_column_id="Ttea"
+          auto_size_rows="false"
+          fixed_size_rows="true"
+          heading_class="column_heading"
+					column_spacing="4">
+
+		<flags id="stripe_appearance" value="tables/custom/touchline/pick over/row"/>
+
+			<attachment class="test_screen_size_attachment" skip_if_false="true">
+				<list id="properties">
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="0" />
+						<integer id="max_value" value="730" />
+						<symbol id="set_property" value="row_height" />
+						<integer id="true_value" value="21" />
+						<integer id="false_value" value="21" />
+					</record>
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="730" />
+						<integer id="max_value" value="845" />
+						<symbol id="set_property" value="row_height" />
+						<integer id="true_value" value="23" />
+						<integer id="false_value" value="23" />
+					</record>
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="845" />
+						<integer id="max_value" value="950" />
+						<symbol id="set_property" value="row_height" />
+						<integer id="true_value" value="26" />
+						<integer id="false_value" value="26" />
+					</record>
+					<record>
+						<flags id="alignment" value="vertical" />
+						<integer id="min_value" value="950" />
+						<integer id="max_value" value="10000" />
+						<symbol id="set_property" value="row_height" />
+						<integer id="true_value" value="28" />
+						<integer id="false_value" value="28" />
+					</record>
+				</list>
+			</attachment>
+
+
+
+
+	</widget>
+
+	<!-- To avoid copy-pasting views into the variation of this panel all of the views are in a aerparate file -->
+	<string id="views_file" value="panels/competition/league stage panel views cutscene"/>
+</panel>

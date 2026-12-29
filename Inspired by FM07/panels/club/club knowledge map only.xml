@@ -1,0 +1,80 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+	<container class="inner_subtle_box" appearance="boxes/custom/touchline/titled/paper" navigation_container="true">
+					<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0" />
+					<container height="25">
+						<attachment_group class="horizontal_arrange" horizontal_alignment="left" horizontal_offset="8" vertical_inset="0" />
+						<widget class="link_button_title" section="tkno" auto_size="horizontal" alignment="left,centre_y">
+							<translation id="text" translation_id="363717" type="use" value="Regional Knowledge[COMMENT: FR 8138, scouting label, displays information about the regional knowledge of a scout/the scouting team]" />
+						</widget>
+					</container>
+					<container>
+						<layout class="stick_to_sides_attachment" alignment="all" inset="4,8,4,8" apply_to_children="true" />
+						<container>
+							<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="4" horizontal_inset="0" />
+							<container class="team_scouting_knowledge_map" id="map " height="130"/>
+							<widget class="table" mode="fill_rows, stripe_rows, select_rows, hide_headings" id="tabe" layout="20,-1,72" auto_size_rows="false" row_height="26" row_spacing="0" select_event="ZOM!" dont_restore_selection="true" navigation_container="true">
+				<boolean id="fixed_size_rows" value="true" />
+				<boolean id="sdst" value="true" />
+
+				
+
+				<list id="column_widget_properties">
+					<record indx="0" image_alignment="centre" />
+					<record indx="1" alignment="left,centre_y" />
+				</list>
+
+				<list id="column_table_properties">
+					<record indx="0" top="2" bottom="2">
+						<boolean id="sort_disabled" value="true" />
+						<record id="widget_info" class="picture" file="icons/16px/search" scale_picture="false"/>
+					</record>
+					<record indx="1" left="5" />
+					<record indx="2" top="3" bottom="3" />
+				</list>
+			</widget>
+						</container>
+					</container>
+				</container>
+	<container hidden="true">
+		<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+		<widget class="table" mode="fill_rows, stripe_rows, select_rows" id="tabl" hidden="true" layout="20,-3,-3,-2" auto_size_rows="true" select_event="ZOMN" dont_restore_selection="true" navigation_container="true">
+				<boolean id="fixed_size_rows" value="false" />
+				<boolean id="auto_size_rows" value="true" />
+
+				<boolean id="save_session_state" value="true" />
+				<boolean id="sdst" value="true" />
+
+				<list id="headings">
+					<record/>
+					<record alignment="left,centre_y">
+						<translation id="text" translation_id="251843" type="use" value="Nation[COMMENT: team screen; title of panel showing scouting knowledge]" />
+					</record>
+					<record alignment="left,centre_y">
+						<translation id="text" translation_id="251861" type="use" value="Knowledge[COMMENT: non player profile panel; title of panel showing scouting knowledge]" />
+					</record>
+					<record alignment="left,centre_y">
+						<translation id="text" translation_id="251845" type="use" value="Source[COMMENT: team screen; title of panel showing scouting knowledge]" />
+					</record>
+				</list>
+
+				<list id="column_widget_properties">
+					<record indx="0" image_alignment="centre" />
+					<record indx="1" alignment="left,centre_y" navigation_focus_target="false" />
+					<record indx="2" alignment="left,centre_y" />
+					<record indx="3" alignment="left,centre_y" navigation_focus_target="false" />
+				</list>
+
+				<list id="column_table_properties">
+					<record indx="0" top="2" bottom="2">
+						<boolean id="sort_disabled" value="true" />
+						<record id="widget_info" class="picture" file="icons/16px/search" scale_picture="false"/>
+					</record>
+					<record indx="1" left="5" />
+					<record indx="2" top="3" bottom="3" />
+					<record indx="3" left="10" />
+				</list>
+
+			</widget>
+	</container>
+</panel>

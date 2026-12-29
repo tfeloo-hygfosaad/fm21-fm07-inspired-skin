@@ -1,0 +1,11 @@
+<!-- art from the FM2012 "2007" skin by Cleiria -->
+<properties>
+	<record id="image_borders" left="40" right="40" top="21" bottom="21"/>
+	<record id="image_slices" left="40" right="40"/>
+	<colour id="red_replacement" name="touchline menu dialog"/>
+	<colour id="blue_replacement" name="white"/>
+	<record id="font_spec">
+		<flags id="font" value="fonts/button"/>
+		<flags id="colour" value="white"/>
+	</record>
+</properties>

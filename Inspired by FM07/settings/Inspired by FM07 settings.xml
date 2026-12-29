@@ -1,0 +1,376 @@
+<properties version="1.0">
+
+    <!--
+     ============================================================
+     Default Settings Modified By This Skin
+
+     The definitions below will override the defaults contained
+     in the parent skins, or in the various global and application
+     settings files.
+
+     ============================================================
+     -->
+
+    <!-- misc properties -->
+    <flags id="hint_font" value="fonts/menu"/>
+    <real id="background_opacity" value="1.0"/>
+
+    <integer id="dcht" value="30"/>
+    <integer id="average_attribute_boundary" value="7"/>
+    <integer id="good_attribute_boundary" value="14"/>
+    <integer id="excellent_attribute_boundary" value="17"/>
+    <boolean id="disable_accent_colour" value="true"/>
+    <boolean id="disable_dark_accent_colour" value="false"/>
+    <boolean id="disable_primary_colour" value="false"/>
+    <boolean id="disable_secondary_colour" value="false"/>
+
+    <!-- Colour Scheme -->
+    <!-- The following colours define the base colours scheme for the skin. The colours are references by other colour names in fm colours.xml -->
+
+    <!-- Foreground colours - used for text, icon etc -->
+
+
+    <!-- Background colours - used for background, boxes etc -->
+    <colour name="bg lighter" value="rgba(66,96,58,0.85)"/>
+    <colour name="bg" value="rgba(34,54,32,0.88)"/>
+    <colour name="bg darker" value="rgba(24,40,23,0.80)"/>
+    <colour name="bg accent" value="rgba(62,92,54,0.80)"/>
+
+    <!-- Card colours - used for places where the colours are inverted in the default skin. Inbox, Report cards, etc -->
+    <colour name="card fg lighter" value="rgb(255,255,255)"/>
+    <colour name="card fg darker" value="rgb(205,205,205)"/>
+    <colour name="card bg lighter" value="rgb(58,63,71)"/>
+    <colour name="card bg" value="rgb(44,48,55)"/>
+    <colour name="card bg darker" value="rgb(36,40,46)"/>
+
+    <colour name="processing_box_background" value="rgb(28,45,26)"/>
+
+    <!-- UI colours -->
+    <!-- These colours are used to recolour the appearance graphics used throughout the game, by replacing the red, green and blues of the graphics. -->
+    <!-- This allows fast creation of different colour schemes without having to modify and re-export the graphic assets -->
+
+    <!-- fixtures rows calendar view -->
+
+    <!-- Box colours -->
+    <colour name="background" value="bg darker"/>
+    <colour name="ui_background" value="bg darker"/>
+    <colour name="touchline printer line" value="rgb(84,90,128)"/>
+    <colour name="calendar reserve fixture" value="rgba(20,24,44,0.35)"/>
+    <colour name="calendar_cell_border" value="rgb(84,112,76)"/>
+
+    <!-- Touchline Classic, stage 1 -->
+    <colour name="touchline pick" value="rgb(20,66,34)"/>
+	<colour name="touchline sub" value="rgb(92,100,108)"/>
+	<colour name="touchline menu dialog" value="rgb(46,76,42)"/>
+	<colour name="default primary" value="rgb(46,76,42)"/>
+    <colour name="default dark accent" value="rgb(46,76,42)"/>
+    <colour name="dialog_background" value="rgb(44,48,55)"/>
+    <colour name="dialog_box_background" value="rgb(58,63,71)"/>
+    <colour name="popup_box_background" value="rgb(58,63,71)"/>
+    <colour name="alpha_box_background" value="rgb(34,54,32)"/>
+    <colour name="alt_dark_box_background" value="rgb(24,40,23)"/>
+    <colour name="alt_box_background" value="rgb(28,45,26)"/>
+    <colour name="hint_background" value="rgb(44,48,55)"/>
+    <colour name="standard_menu" value="rgb(80,85,95)"/>
+
+    <!-- attributes: brighter means better -->
+
+
+	<!-- white text, little colour coding -->
+	<colour name="title" value="rgb(255,255,255)"/>
+	<colour name="link_button" value="rgb(255,255,255)"/>
+	<colour name="fg tertiary" value="rgb(255,255,255)"/>
+	<colour name="dark text" value="rgb(255,255,255)"/>
+	<colour name="continue text" value="rgb(255,255,255)"/>
+	<colour name="continue text match" value="rgb(255,255,255)"/>
+	<colour name="subsection tab text" value="rgb(255,255,255)"/>
+	<colour name="link_button_inbox" value="rgb(255,255,255)"/>
+	<!-- inbox and social feed items: same see-through dark as the other panels -->
+	<colour name="inbox_content_background" value="rgb(44,48,55)"/>
+	<colour name="inbox_button_box_background" value="rgb(36,40,46)"/>
+	<colour name="inbox_attachment_background" value="rgb(44,48,55)"/>
+	<colour name="feed box" value="rgb(44,48,55)"/>
+	<colour name="social media linked box" value="rgb(36,40,46)"/>
+	<colour name="feed background" value="rgb(36,40,46)"/>
+	<colour name="follow list background" value="rgb(44,48,55)"/>
+	<colour name="inbox_text" value="rgb(255,255,255)"/>
+	<colour name="card fg" value="rgb(255,255,255)"/>
+	<colour name="conversation_statement_selected_button" value="rgb(255,255,255)"/>
+	<colour name="unread category" value="rgb(255,255,255)"/>
+	<colour name="overall colour text" value="rgb(255,255,255)"/>
+	<colour name="with ball colour text" value="rgb(255,255,255)"/>
+	<colour name="without ball colour text" value="rgb(255,255,255)"/>
+	<colour name="pass combination colour text" value="rgb(255,255,255)"/>
+	<colour name="touchline instruction off" value="rgb(100,106,117)"/>
+	<colour name="touchline instruction on" value="rgb(48,122,58)"/>
+	<colour name="touchline instruction blocked" value="rgb(146,54,48)"/>
+	<colour name="touchline rating 1" value="rgb(170,170,170)"/>
+	<colour name="touchline rating 2" value="rgb(170,170,170)"/>
+	<colour name="touchline rating 3" value="rgb(255,85,70)"/>
+	<colour name="touchline rating 4" value="rgb(255,85,70)"/>
+	<colour name="touchline rating 5" value="rgb(255,225,40)"/>
+	<colour name="touchline rating 6" value="rgb(255,255,255)"/>
+	<colour name="touchline rating 7" value="rgb(160,240,95)"/>
+	<colour name="touchline rating 8" value="rgb(105,240,70)"/>
+	<colour name="touchline rating 9" value="rgb(50,245,50)"/>
+	<colour name="touchline rating 10" value="rgb(0,255,70)"/>
+	<colour name="match rating text none" value="rgb(255,255,255)"/>
+	<colour name="match rating text zero to five" value="rgb(255,255,255)"/>
+	<colour name="match rating text five to six" value="rgb(255,255,255)"/>
+	<colour name="match rating text six to seven" value="rgb(255,255,255)"/>
+	<colour name="match rating text seven to eight" value="rgb(255,255,255)"/>
+	<colour name="match rating text eight to nine" value="rgb(255,255,255)"/>
+	<colour name="match rating text nine to ten" value="rgb(255,255,255)"/>
+	<colour name="faded text" value="rgba(255,255,255,0.78)"/>
+	<colour name="read category" value="rgba(255,255,255,0.78)"/>
+	<colour name="calendar different month text" value="rgba(255,255,255,0.4)"/>
+	<colour name="selection" value="rgb(255,240,0)"/>
+	<colour name="fg accent" value="rgb(255,240,0)"/>
+	<colour name="default accent" value="rgb(255,255,255)"/>
+	<colour name="table_row_selected" value="rgb(62,92,54)"/>
+	<colour name="inbox_selected" value="rgb(62,92,54)"/>
+	<colour name="news_category_colour_agents" value="rgb(150,157,164)"/>
+	<colour name="news_category_colour_finances" value="rgb(152,158,166)"/>
+	<colour name="news_category_colour_training" value="rgb(132,172,100)"/>
+	<colour name="news_category_colour_transfers" value="rgb(112,140,208)"/>
+	<colour name="status_advisory" value="rgb(44,98,62)"/>
+	<colour name="status_advisory_high" value="rgb(34,84,50)"/>
+	<colour name="status_advisory_low" value="rgb(54,108,72)"/>
+	<colour name="status_shouldnt_play" value="rgb(150,82,28)"/>
+	<colour name="status_shouldnt_play_high" value="rgb(140,62,18)"/>
+	<colour name="status_shouldnt_play_low" value="rgb(128,102,18)"/>
+	<colour name="status_warning" value="rgb(118,106,8)"/>
+	<colour name="status_restricted" value="rgb(80,86,94)"/>
+	<colour name="status_homegrown_club" value="rgb(46,92,126)"/>
+	<colour name="status_cannot_play_low" value="rgb(150,50,50)"/>
+	<colour name="touchline search text" value="rgb(20,20,20)"/>
+	<colour name="touchline pill" value="rgb(24,24,24)"/>
+	<colour name="preferred attribute" value="rgb(146,143,24)"/>
+	<colour name="required attribute" value="rgb(255,240,0)"/>
+	<colour name="menu_highlight" value="rgb(80,85,95)"/>
+	<colour name="menu selected" value="rgb(255,240,0)"/>
+	<colour name="selected headline" value="rgb(255,240,0)"/>
+	<colour name="selected category" value="rgb(255,240,0)"/>
+	<colour name="touchline fixed value" value="rgb(240,160,28)"/>
+	<colour name="low attribute" value="rgb(140,140,140)"/>
+	<colour name="normal attribute" value="rgb(255,240,0)"/>
+	<colour name="good attribute" value="rgb(142,232,88)"/>
+	<colour name="excellent attribute" value="rgb(30,255,30)"/>
+	<set_global name="ui.main_box_gap"><integer value="3"/></set_global>
+	<set_global name="ui.main_box_gap_horizontal"><integer value="3"/></set_global>
+	<set_global name="ui.main_box_gap_vertical"><integer value="3"/></set_global>
+	<set_global name="ui.main_contrast_box_gap"><integer value="3"/></set_global>
+	<set_global name="ui.main_content_margin"><integer value="4"/></set_global>
+	<set_global name="ui.inner_box_gap"><integer value="12"/></set_global>
+	<list id="resolution_settings">
+		<!-- gap used between main box appearance -->
+		<record >
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1" />
+			<integer id="resolution_maximum" value="1366" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_box_gap" />
+					<integer id="value" value="3" />
+				</record>
+				<record>
+					<string id="name" value="ui.main_box_gap_horizontal" />
+					<integer id="value" value="3" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1367" />
+			<integer id="resolution_maximum" value="1919" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_box_gap" />
+					<integer id="value" value="3" />
+				</record>
+				<record>
+					<string id="name" value="ui.main_box_gap_horizontal" />
+					<integer id="value" value="3" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1920" />
+			<integer id="resolution_maximum" value="100000" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_box_gap" />
+					<integer id="value" value="3" />
+				</record>
+				<record>
+					<string id="name" value="ui.main_box_gap_horizontal" />
+					<integer id="value" value="3" />
+				</record>
+			</list>
+		</record>
+		<!-- gap used between boxes that have a visible appearance -->
+		<record >
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1" />
+			<integer id="resolution_maximum" value="1366" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_contrast_box_gap" />
+					<integer id="value" value="3" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1367" />
+			<integer id="resolution_maximum" value="1919" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_contrast_box_gap" />
+					<integer id="value" value="3" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1920" />
+			<integer id="resolution_maximum" value="100000" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_contrast_box_gap" />
+					<integer id="value" value="3" />
+				</record>
+			</list>
+		</record>
+		<!-- gap used between a collection of inner_box -->
+		<record >
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1" />
+			<integer id="resolution_maximum" value="1366" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.inner_box_gap" />
+					<integer id="value" value="12" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1367" />
+			<integer id="resolution_maximum" value="1919" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.inner_box_gap" />
+					<integer id="value" value="12" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1920" />
+			<integer id="resolution_maximum" value="100000" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.inner_box_gap" />
+					<integer id="value" value="12" />
+				</record>
+			</list>
+		</record>
+		<!-- gap used around main content area -->
+		<record >
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1" />
+			<integer id="resolution_maximum" value="1366" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_content_margin" />
+					<integer id="value" value="4" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1367" />
+			<integer id="resolution_maximum" value="1919" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_content_margin" />
+					<integer id="value" value="4" />
+				</record>
+			</list>
+		</record>
+		<record>
+			<flags id="resolution_orientation" value="horizontal" />
+			<integer id="resolution_minimum" value="1920" />
+			<integer id="resolution_maximum" value="100000" />
+			<list id="value">
+				<record>
+					<string id="name" value="ui.main_content_margin" />
+					<integer id="value" value="4" />
+				</record>
+			</list>
+		</record>
+	</list>
+
+    <!-- match analysis: event counts always white on silver -->
+    <colour name="shot gone in colour text" value="rgb(255,255,255)"/>
+    <colour name="shot missed colour text" value="rgb(255,255,255)"/>
+    <colour name="shot hit woodwork colour text" value="rgb(255,255,255)"/>
+    <colour name="shot saved colour text" value="rgb(255,255,255)"/>
+    <colour name="shot blocked colour text" value="rgb(255,255,255)"/>
+    <colour name="pass completed colour text" value="rgb(255,255,255)"/>
+    <colour name="pass assist colour text" value="rgb(255,255,255)"/>
+    <colour name="pass intercepted colour text" value="rgb(255,255,255)"/>
+    <colour name="pass blocked colour text" value="rgb(255,255,255)"/>
+    <colour name="pass unsuccessful colour text" value="rgb(255,255,255)"/>
+    <colour name="pass out of pitch colour text" value="rgb(255,255,255)"/>
+    <colour name="received pass colour text" value="rgb(255,255,255)"/>
+    <colour name="key pass colour text" value="rgb(255,255,255)"/>
+    <colour name="chance created colour text" value="rgb(255,255,255)"/>
+    <colour name="pass hit woodwork colour text" value="rgb(255,255,255)"/>
+    <colour name="cross completed colour text" value="rgb(255,255,255)"/>
+    <colour name="cross assist colour text" value="rgb(255,255,255)"/>
+    <colour name="cross intercepted colour text" value="rgb(255,255,255)"/>
+    <colour name="cross blocked colour text" value="rgb(255,255,255)"/>
+    <colour name="cross unsuccessful colour text" value="rgb(255,255,255)"/>
+    <colour name="cross out of pitch colour text" value="rgb(255,255,255)"/>
+    <colour name="received cross colour text" value="rgb(255,255,255)"/>
+    <colour name="cross hit woodwork colour text" value="rgb(255,255,255)"/>
+    <colour name="header won colour text" value="rgb(255,255,255)"/>
+    <colour name="header lost colour text" value="rgb(255,255,255)"/>
+    <colour name="header missed colour text" value="rgb(255,255,255)"/>
+    <colour name="key header colour text" value="rgb(255,255,255)"/>
+    <colour name="tackle won colour text" value="rgb(255,255,255)"/>
+    <colour name="tackle lost colour text" value="rgb(255,255,255)"/>
+    <colour name="key tackle colour text" value="rgb(255,255,255)"/>
+    <colour name="foul called colour text" value="rgb(255,255,255)"/>
+    <colour name="foul penalty colour text" value="rgb(255,255,255)"/>
+    <colour name="foul against called colour text" value="rgb(255,255,255)"/>
+    <colour name="yellow card colour text" value="rgb(255,255,255)"/>
+    <colour name="red card colour text" value="rgb(255,255,255)"/>
+    <colour name="interception colour text" value="rgb(255,255,255)"/>
+    <colour name="interception missed colour text" value="rgb(255,255,255)"/>
+    <colour name="shot blocked defending colour text" value="rgb(255,255,255)"/>
+    <colour name="throw in colour text" value="rgb(255,255,255)"/>
+    <colour name="attacking free kick colour text" value="rgb(255,255,255)"/>
+    <colour name="defending free kick colour text" value="rgb(255,255,255)"/>
+    <colour name="clear cut chance colour text" value="rgb(255,255,255)"/>
+    <colour name="corner colour text" value="rgb(255,255,255)"/>
+    <colour name="half chance colour text" value="rgb(255,255,255)"/>
+    <colour name="save held colour text" value="rgb(255,255,255)"/>
+    <colour name="save parried colour text" value="rgb(255,255,255)"/>
+    <colour name="save tipped colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake missed interception colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake lost ball colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake lost challenge colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake handball colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake conceded penalty colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake dropped ball colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake leading to goal colour text" value="rgb(255,255,255)"/>
+    <colour name="mistake caught on ball colour text" value="rgb(255,255,255)"/>
+    <colour name="gained possession colour text" value="rgb(255,255,255)"/>
+    <colour name="lost possession colour text" value="rgb(255,255,255)"/>
+    <colour name="touch colour text" value="rgb(255,255,255)"/>
+    <colour name="spaghetti map colour text" value="rgb(255,255,255)"/>
+</properties>

@@ -1,0 +1,39 @@
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	
+	<container class="main_box" appearance="boxes/custom/touchline/titled/paper" hide_title="true">
+		<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="0"/>
+		<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
+		<container height="23">
+			<string id="skin_style" value="title link"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="8" apply_to_children="true"/>
+			<widget class="link_button" section="PHac" auto_size="horizontal" alignment="left,centre_y" font="fonts/menu"><record id="properties" view="-3"/><translation id="text" translation_id="295868" type="use" value="Biography"/></widget>
+		</container>
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="5" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="8" apply_to_children="true"/>
+			>
+
+		<container>
+			<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+
+			<container class="scrolling_box" navigation_container="true">
+				<widget class="person_bio_text" font="fonts/menu" id="biot"  auto_size="vertical" size="normal"/>
+			</container>
+
+			<!-- A label indicating why there is sometimes no biography -->
+			<container id="nbct" hidden="true">
+				<layout class="arrange_vertical_attachment" alignment="top" offset="10" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0"  />
+
+				<widget class="text" font="fonts/menu" alignment="centre" colour="faded text" auto_size="all">
+					<translation id="text" translation_id="328535" type="use" value="This person does not have a biography yet.[COMMENT: person history biography; string telling the user why the biography is not shown]" />
+				</widget>
+			</container>
+		</container>
+
+
+	
+		</container>
+	</container>
+</panel>
