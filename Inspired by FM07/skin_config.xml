@@ -18,7 +18,7 @@
 	<translation id="skin_name" value="Inspired by FM07" />
 	<string id="author" value="Based on KojuroPP (FM21) and Cleiria (FM2012)" />
 	<string id="description" value="FM21 skin inspired by Football Manager 2007" />
-	<string id="version" value="1.82" />
+	<string id="version" value="1.83" />
 	<flags id="parent" value="fm" />
 
 	<!--

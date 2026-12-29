@@ -1,0 +1,12 @@
+<panel height="80">
+	<layout class="stick_to_sides_attachment" alignment="all" inset="1,0" apply_to_children="true" />
+
+	<container class="main_box" id="sBox" appearance="boxes/custom/training/session/paper">
+		<attachment_group class="vertical_arrange" vertical_alignment="middle" vertical_offset="0" vertical_gap="2" horizontal_inset="0"/>
+
+		<widget class="fixture_name_text" id="comp" font="label" alignment="centre" colour="white" disabled_colour="white" auto_size="vertical" multiline="false" />
+		<widget class="object_portrait_picture" id="matP" red_replacement="white" image_alignment="centre" height="24" keep_aspect_ratio="true"  scale_picture="true"  />
+		<widget class="text" id="text" colour="white" disabled_colour="white" style="bold" alignment="centre" size="small" auto_size="vertical" multiline="false"/>
+		<widget class="text" id="scnd" colour="white" disabled_colour="white" alignment="centre" size="xsmall" auto_size="vertical" multiline="false"/>
+	</container>
+</panel>
