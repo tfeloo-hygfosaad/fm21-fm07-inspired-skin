@@ -1,8 +1,8 @@
 <panel>
-	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true" />
+	<layout class="arrange_vertical_attachment" layout="26,-1" offset="0" gap="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/>
 
-	<flags id="required_attribute_row_appearance" value="tables/custom/attributes/required/row" />
-	<flags id="preferred_attribute_row_appearance" value="tables/custom/attributes/preferred/row" />
+	<flags id="required_attribute_row_appearance" value="tables/standard/row/normal/row"/>
+	<flags id="preferred_attribute_row_appearance" value="tables/custom/attributes/focus/row" />
 	<flags id="not_important_attribute_row_appearance" value="tables/standard/row/normal/row" />
 	<flags id="graph_icon_unselected_appearance" value="" />
 
@@ -11,7 +11,7 @@
 
 		<list id="column_table_properties">
 			<!-- Attribute name -->
-			<record index="0" id="name" left="4">
+			<record index="0" id="name" left="20">
 				<record id="widget_info" class="text" alignment="left,centre_y" multiline="false" />
 			</record>
 			<!-- Attribute training improvement offset -->
@@ -29,7 +29,10 @@
 		</list>
 	</record>
 
-	<container>
+	<!-- legend: same art as the rows --><container><layout class="stick_to_sides_attachment" alignment="vertical" inset="2" apply_to_children="true"/><layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="4"/><container class="main_box" appearance="tables/custom/attributes/rolerow/row" width="146"><layout class="stick_to_sides_attachment" alignment="all" inset="0,8,0,4" apply_to_children="true"/><widget class="text" alignment="left,centre_y" colour="text"><string id="text" value="Important for role"/></widget></container><container class="main_box" appearance="tables/custom/attributes/focus/row" width="140"><layout class="stick_to_sides_attachment" alignment="all" inset="0,20,0,4" apply_to_children="true"/><widget class="text" alignment="left,centre_y" colour="text"><string id="text" value="Additional focus"/></widget></container><container class="main_box" appearance="tables/custom/attributes/both/row" width="66"><layout class="stick_to_sides_attachment" alignment="all" inset="0,20,0,4" apply_to_children="true"/><widget class="text" alignment="left,centre_y" colour="text"><string id="text" value="Both"/></widget></container></container>
+
+	<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><!-- role band: gets the training role from the panel around it because of its id; must stay before (under) the real tables --><widget class="player_attributes_panel" id="skpa" file="none" training_attributes_panel="true" show_attribute_offsets="false" wants_mouse_events="false" navigation_focus_target="false"><record id="object_property"><list id="get_properties"><record><integer id="get_property" value="objt"/><integer id="set_property" value="objt"/></record></list></record><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><flags id="required_attribute_row_appearance" value="tables/custom/attributes/role/row"/><flags id="preferred_attribute_row_appearance" value="tables/custom/attributes/role/row"/><flags id="not_important_attribute_row_appearance" value="tables/standard/row/selected/row"/><flags id="graph_icon_unselected_appearance" value=""/><record id="table_properties" mode="fill_rows" layout="1, -1" row_height="22" row_spacing="1" default_sort_column="name"><list id="column_table_properties"><record index="0" id="name"><record id="widget_info" class="text" alignment="left,centre_y" multiline="false"/></record></list></record><container><layout class="arrange_horizontal_attachment" alignment="fill" offset="0" gap="1"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="table" id="pltt" layout="-1"><list id="headings"><record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true" font="title" colour="accent"><translation id="text" translation_id="229413" type="use" value="Technical" /></record></list></widget><widget class="table" id="plgk" layout="-1"><list id="headings"><record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true" font="title" colour="accent"><translation id="text" translation_id="230024" type="use" value="Goalkeeping" /></record></list></widget><widget class="table" id="plmt" layout="-1"><list id="headings"><record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true" font="title" colour="accent"><translation id="text" translation_id="230106" type="use" value="Mental" /></record></list></widget><container><layout class="arrange_vertical_attachment" alignment="top,extend" offset="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true"/><container><attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_alignment="horizontal" horizontal_inset="0"/><widget class="table" id="plpt" layout="-1" auto_size="vertical"><list id="headings"><record index="0" alignment="left,centre_y" column_span="5" hide_sorting="true" disabled="true" font="title" colour="accent"><translation id="text" translation_id="230003" type="use" value="Physical"/></record></list></widget><widget class="table" id="plgt" layout="-1" auto_size="vertical"><list id="headings"><record index="0" alignment="left,centre_y" column_span="5" font="title" colour="accent"><translation id="text" translation_id="229413" type="use" value="Technical"/></record></list></widget></container><container/></container></container></widget>
+<container>
 		<layout class="arrange_horizontal_attachment" alignment="fill" offset="0" gap="1" />
 		<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
 
@@ -131,6 +134,6 @@
 			</container>
 
 		</container>
-	</container>
+	</container></container>
 
 </panel>
