@@ -1,0 +1,42 @@
+<!-- post-match summary: other results, table, media and fans -->
+<panel>
+	<layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+	<widget class="picture" file="pictures/touchline grass/view" scale_picture="true" keep_aspect_ratio="false" wants_mouse_events="false"/><widget class="main_box" appearance="boxes/custom/touchline/panel/paper" wants_mouse_events="false"/>
+	<container id="paFP"><attachment_group class="horizontal_arrange" horizontal_layout="-1,-1,-2" horizontal_offset="0" horizontal_gap="4" vertical_inset="0"/>
+		<container class="inner_subtle_box" id="aaaa" appearance="boxes/custom/touchline/titled/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+				<container height="25"><attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515066" type="use" value="Elsewhere today[COMMENT: AREA: Match; SUB-AREA: Team News; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for post match flow screen that shows latest scores]" /></widget></container>
+				<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="competition_fixtures_panel" file="competition/competition fixtures roundup post match summary" id="lasp" display_mode="3" hide_table_title="true" /></container>
+			</container>
+		</container>
+		<container class="inner_subtle_box" id="LtbC" appearance="boxes/custom/touchline/titled/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+			<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+				<container height="25"><attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515067" type="use" value="How the table looks[COMMENT: AREA: Match; SUB-AREA: Team News; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for post match flow screen that shows league table]" /></widget></container>
+				<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="competition_stage_panel" id="letp" file="competition/competition stage post match summary" /></container>
+			</container>
+		</container>
+		<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+		<!-- narrow screens: media and fans together -->
+		<container class="inner_subtle_box" id="bbbb" appearance="boxes/custom/touchline/titled/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><layout class="hide_medium_horizontal" min_value="1366"/>
+			<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+				<container height="25"><attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515068" type="use" value="How the media and fans have reacted[COMMENT: AREA: Match; SUB-AREA: Team News; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for post match flow screen that shows news items]" /></widget></container>
+				<container><layout class="stick_to_sides_attachment" alignment="all" inset="4,8,0,8" apply_to_children="true"/><widget class="news_feed_panel" id="nwsp" file="human/news feed embedded social panel" social_item_file="human/news feed social item content panel for match" parent_id_for_popup="paFP" news_item_file="human/news feed news item panel for match" hide_image_except_for_first_item="true" /></container>
+			</container>
+		</container>
+		<container><attachment_group class="horizontal_arrange" horizontal_layout="-1,-1" horizontal_offset="0" horizontal_gap="4" vertical_inset="0"/>
+		<container class="inner_subtle_box" id="cccc" appearance="boxes/custom/touchline/titled/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><layout class="show_medium_horizontal" min_value="1366"/>
+			<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+				<container height="25"><attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515069" type="use" value="How the media reacted[COMMENT: AREA: Match; SUB-AREA: Team News; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for post match flow screen that shows news items and social media from the media' perspective]" /></widget></container>
+				<container><layout class="stick_to_sides_attachment" alignment="all" inset="4,8,0,8" apply_to_children="true"/><widget class="news_feed_panel" id="newp" filter="Fnwo" file="human/news feed embedded social panel" parent_id_for_popup="paFP" news_item_file="human/news feed news item panel for match" hide_image_except_for_first_item="false" /></container>
+			</container>
+		</container>
+		<container class="inner_subtle_box" id="dddd" appearance="boxes/custom/touchline/titled/paper"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><layout class="show_medium_horizontal" min_value="1366"/>
+			<container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+				<container height="25"><attachment_group class="horizontal_arrange" horizontal_alignment="right,extend" horizontal_offset="10" vertical_inset="0"/><widget class="text" font="title" alignment="left,centre_y" colour="text" multiline="false"><translation id="text" translation_id="515070" type="use" value="How the fans have reacted[COMMENT: AREA: Match; SUB-AREA: Team News; FR: 30889; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: Title for post match flow screen that shows news items and social media from the fans' perspective]" /></widget></container>
+				<container><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="news_feed_panel" id="socp" filter="Fsco" file="human/news feed embedded social panel" social_item_file="human/news feed social item content panel for match" /></container>
+			</container>
+		</container>
+		</container>
+		</container>
+	</container>
+</panel>

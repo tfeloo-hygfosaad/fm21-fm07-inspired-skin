@@ -3492,6 +3492,7 @@ this file contains a list of all of the sections in the game
 			<record id="widget_info">
 				<symbol id="class" value="match_press_officer_summary_panel" />
 			</record>
+			<integer id="main_content_margin" value="0" />
 		</record>
 
 		<record id="MRev" section="MRev" help_page="match_day#live">

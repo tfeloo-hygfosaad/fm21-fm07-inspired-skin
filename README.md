@@ -2,7 +2,7 @@
 
 A Football Manager 2021 skin that brings back the look of Football Manager 2007: grass background, glossy green heading bars, silver buttons, blue pop-up windows and a full sidebar on every screen. FM21's newer screens are restyled to match.
 
-Still a work in progress. Current version: 1.86.
+Still a work in progress. Current version: 1.90.
 
 ## What it changes
 
@@ -40,6 +40,7 @@ To update, replace the whole folder with the new one and restart the game.
 
 - Built and tested at 2560×1440 with 125% zoom. Other sizes are untested.
 - Don't reload the skin during a match: the pitch can go black. Do it before kick-off or after full time.
+- The bottom bar shows the ID of the current page and whose it is. If IDs also appear in the page headers, turn off **Show screen IDs in Title Bar to assist skinning** in Preferences → Interface.
 - The **Reload Skin** link in the sidebar is there for development.
 - Club and competition logos and player faces are not included. Install your own packs as usual.
 

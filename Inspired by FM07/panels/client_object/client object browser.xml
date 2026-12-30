@@ -414,6 +414,14 @@
 
 							</widget>
 	</container>
+			<!-- whose ID it is: the object this page belongs to. Off before a game is loaded and on match screens. The headers only show the ID too if the game's "show unique IDs" preference is on -->
+			<container wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0,68,0,200"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+				<attachment class="test_multiple_globals_attachment" default_value="false"><list id="get_properties"><record get_property="gset" test_mode="equal" value="false" skip_if_null="false"/><record get_property="TTyp" test_mode="equal" comparison_mode="or" value="1" skip_if_null="false"/></list><integer id="set_property" value="hidn"/></attachment>
+				<container wants_mouse_events="false"><layout class="arrange_horizontal_attachment" alignment="left" offset="0" gap="4"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+					<widget class="formatted_label" id="tcID" size="small" colour="white" alignment="left,centre_y" format="ID:[%number#1] -" dont_format_numeric_grouping="true" multiline="false" auto_size="horizontal" wants_mouse_events="false"><record id="object_property" dont_set_hint="true" get_property="duni" set_property="valu"/></widget>
+					<widget class="client_object_label" id="tcIN" size="small" colour="white" alignment="left,centre_y" multiline="false" auto_size="horizontal" wants_mouse_events="false"><record id="object_property" dont_set_hint="true" get_property="objt" set_property="valu"/></widget>
+				</container>
+			</container>
 			<container width="170" height="24"><layout class="stick_to_sides_attachment" alignment="right" inset="10"/><layout class="centre_in_parent_attachment" alignment="vertical" offset="0"/><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><widget class="current_game_date_widget" id="cgdw" height="24" width="170">
 				<attachment class="test_global_attachment" get_property="cont" set_property="disa">
 					<list id="value">

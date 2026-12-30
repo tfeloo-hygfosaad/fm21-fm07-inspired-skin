@@ -110,16 +110,15 @@
 			<widget class="text" id="hnt1" hidden="true" width="10" height="10"/>
 		</container>
 		</container>
-	</container>
 
-	<!-- on its own: the game can also offer Cancel while the bar is showing -->
+	<!-- outside cale (the game can also offer Cancel while saving), but inside the sliding container so it moves as one with the window -->
 	<container wants_mouse_events="false">
 	<container wants_mouse_events="false" width="1648" height="800"><layout class="centre_in_parent_attachment" alignment="all" offset="0"/>
 	<widget class="primary_icon_button" id="canc" auto_size="all" controller_button="b_button">
-		<animation class="slide_in_top_animation" duration="0.6" tween="ease_out" high_priority="true"/>
 		<layout class="stick_to_sides_attachment" alignment="right" inset="18"/><layout class="stick_to_sides_attachment" alignment="bottom" inset="16"/>
 				<translation id="text" translation_id="229828" type="use" value="Cancel" />
 			</widget>
+	</container>
 	</container>
 	</container>
 
