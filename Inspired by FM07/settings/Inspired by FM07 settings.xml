@@ -149,6 +149,7 @@
 	<colour name="preferred attribute" value="rgb(244,128,24)"/>
 	<colour name="touchline preferable attribute" value="rgb(146,143,24)"/>
 	<colour name="required attribute" value="rgb(206,212,222)"/>
+	<colour name="touchline gold number" value="rgb(255,206,60)"/>
 	<colour name="touchline bar track" value="rgb(150,156,146)"/>
     <colour name="touchline key attribute" value="rgb(255,240,0)"/>
 	<colour name="menu_highlight" value="rgb(80,85,95)"/>
