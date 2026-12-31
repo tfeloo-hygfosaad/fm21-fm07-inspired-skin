@@ -72,6 +72,7 @@
     <colour name="alt_box_background" value="rgb(28,45,26)"/>
     <colour name="hint_background" value="rgb(44,48,55)"/>
     <colour name="standard_menu" value="rgb(80,85,95)"/>
+    <colour name="touchline speech" value="rgb(34,42,24)"/>
 
     <!-- attributes: brighter means better -->
 

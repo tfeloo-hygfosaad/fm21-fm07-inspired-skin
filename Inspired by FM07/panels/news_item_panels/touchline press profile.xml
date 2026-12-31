@@ -1,0 +1,10 @@
+<panel width="220">
+    <attachment_group class="vertical_arrange_autosize_all" horizontal_inset="0" vertical_gap="0"/>
+    <layout class="stick_to_sides_attachment" alignment="right, top" inset="0"/>
+
+    <!-- featured object box -->
+    <container id="FOpn" class="main_transparent_box" appearance="boxes/custom/touchline/clear/paper" width="220" hidden="true">
+        <attachment_group class="horizontal_arrange_autosize_all" vertical_alignment="vertical"/>
+        <!-- bio gets added here -->
+    </container>
+</panel>
