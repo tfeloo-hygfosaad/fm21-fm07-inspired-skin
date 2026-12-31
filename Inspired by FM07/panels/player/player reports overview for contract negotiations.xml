@@ -1,0 +1,13 @@
+<panel>
+	<boolean id="should_force_refresh" value="true" />
+	<flags id="cham" value="tables/custom/league/champions/row" />
+
+	<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/><container><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/><container height="25"><layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/><container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25"><string id="skin_style" value="title link"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0,0,2,0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="14" apply_to_children="true"/><widget class="link_button_title" section="Pssr" auto_size="horizontal" alignment="left,centre_y"><translation id="text" translation_id="316845" type="use" value="Scout Report[COMMENT: Panel title for when viewing a scout report]" /></widget></container><widget class="text" id="nmwt" alignment="right,centre_y" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="right" inset="14"/></widget></container><widget class="player_scout_reports_panel" file="player/player scout reports pro con only">
+			<record id="object_property" get_property="objt" set_property="objt" />
+		</widget></container>
+
+	<widget class="player_reports_overview_summary_panel" height="262"  file="player/player reports overview summary for contract negotiations" cost_widgets_fixed_colour="text">
+		<record id="object_property" get_property="objt" set_property="objt" />
+	</widget>
+
+</panel>

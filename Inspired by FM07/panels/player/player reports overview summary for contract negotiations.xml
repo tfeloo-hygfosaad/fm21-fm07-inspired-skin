@@ -1,0 +1,132 @@
+<panel>
+	<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+
+	<container><attachment_group class="vertical_arrange_autosize" vertical_offset="14" vertical_gap="6" horizontal_inset="14"/><container>
+		<attachment_group class="horizontal_arrange_vertical_autosize_centre" horizontal_layout="-1,-1"/>
+
+		<container>
+			<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+
+			<widget class="text" font="title" colour="faded text" auto_size="vertical">
+				<translation id="text" translation_id="335037" type="use" value="Estimated Cost[COMMENT: scout report panel label]" />
+			</widget>
+
+			<widget class="text" id="cosw" size="large" style="semi_bold" auto_size="vertical" multiline="false">
+
+			</widget>
+
+			<widget class="text" id="valw" auto_size="vertical">
+
+			</widget>
+
+		</container>
+
+		<container>
+			<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+
+			<widget class="text" font="title" colour="faded text" auto_size="vertical">
+				<translation id="text" translation_id="450789" type="use" value="Estimated Wage[COMMENT: FR 21116, scout report panel label]" />
+			</widget>
+
+			<widget class="text" id="ewaw" size="large" style="semi_bold" auto_size="vertical" multiline="false">
+
+			</widget>
+
+			<widget class="text" id="wagw" auto_size="vertical">
+
+			</widget>
+
+		</container>
+		
+	</container></container>
+
+	
+	
+	<container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25">
+			<layout class="centre_in_parent_attachment" alignment="vertical" apply_to_children="true" offset="0" />
+			<layout class="arrange_horizontal_attachment" alignment="right,extend" offset="14" gap="4" />
+
+			<widget class="text" font="title" auto_size="vertical" alignment="left,centre_y">
+				<translation id="text" translation_id="361263" type="use" value="Recommendation[COMMENT: FR 8316]" />
+			</widget>
+
+
+			<container width="4" height="1">
+			</container>
+
+			<container class="inner_box" id="klba" appearance="boxes/custom/scouting knowledge/paper" width="55" height="12">
+				<layout class="centre_in_parent_attachment" alignment="vertical" offset="0" apply_to_children="true" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+				<widget class="horizontal_percentage_bar" height="4" maximum_value="100" bar_value_colour="knowledge level" show_label_on_bar="false" label_width="0" appearance="charts/bar/custom/knowledge" id="kbar" />
+
+			</container>
+
+			<container width="4" height="1">
+			</container>
+
+			<widget class="text" id="knot" auto_size="all" size="11" style="semi_bold">
+			</widget>
+
+
+		</container><container class="bordered_box" appearance="boxes/custom/touchline/office summary/paper" id="SMbx">
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="14" vertical_gap="8" horizontal_inset="14"/>
+
+		
+		
+		
+
+		<container>
+			<attachment_group class="horizontal_arrange_vertical_autosize_centre" horizontal_alignment="left,extend"/>
+			
+			<widget class="player_scout_recommendation_widget" width="60" height="60" show_knowledge_bar="false" >
+				<record id="object_property" get_property="Psrk" set_property="objt" />
+			</widget>
+
+			<widget class="text" id="recw" alignment="left,centre_y" multiline="true" auto_size="vertical"/>
+
+		</container>
+
+		<container class="bordered_box" appearance="boxes/custom/touchline/clear/paper" height="35">
+			<layout class="arrange_horizontal_attachment" layout="-1,1,-1" offset="8" gap="8" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="0" />
+
+			<container>
+				<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="0" />
+
+				<widget class="text" colour="faded text" alignment="left,centre_y">
+					<translation id="text" translation_id="251893" type="use" value="Current Ability[COMMENT: scout report panel box heading]" />
+				</widget>
+
+				<widget class="scout_stars_label" id="cawi" alignment="right,centre_y">
+
+				</widget>
+
+			</container>
+
+
+			<widget class="vertical_divider"/>
+
+
+			<container>
+				<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="0" />
+
+				<widget class="text" colour="faded text" alignment="left,centre_y">
+					<translation id="text" translation_id="251894" type="use" value="Potential Ability[COMMENT: scout report panel box heading]" />
+				</widget>
+
+				<widget class="scout_stars_label" id="pawi" alignment="right,centre_y">
+
+				</widget>
+
+			</container>
+
+		</container>
+
+
+
+	</container>
+
+</panel>

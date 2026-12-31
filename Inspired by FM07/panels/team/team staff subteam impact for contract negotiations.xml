@@ -1,0 +1,25 @@
+<panel>
+  <list id="properties_to_forward">
+    <record get_property="hibb" set_property="hidn" target="iwbb"/>
+  </list>
+  
+  <attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_inset="0" />
+
+  <boolean id="should_force_refresh" value="true" />
+
+  <container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25"><layout class="stick_to_sides_attachment" alignment="all" inset="0,14,2,14" apply_to_children="true"/><widget class="label" id="titl"  font="title" colour="text" alignment="left,centre_y"/></container><container><attachment_group class="vertical_arrange_autosize" vertical_offset="14" vertical_gap="6" horizontal_inset="14"/>
+  
+  <container>
+    <attachment_group class="vertical_arrange_autosize" vertical_offset="0" horizontal_inset="0" />
+
+    <widget class="label" auto_size="vertical" id="nump" style="semi_bold" size="large" />
+
+    <widget class="team_staff_little_guys_panel" id="tslg"  auto_size="vertical" file="team/team staff little guys for contract negotiations" />
+
+    <widget class="text" auto_size="vertical" id="boac" colour="faded text" />
+
+  </container>
+
+<container><attachment_group class="horizontal_arrange_vertical_autosize" horizontal_alignment="right" horizontal_offset="0"/><widget class="popup_button" id="iwbb" fixed="true" auto_size="horizontal">
+      <translation id="text" translation_id="308032" type="use" value="Interact with Board[COMMENT: Links to the board request panel]" />
+    </widget></container></container></panel>

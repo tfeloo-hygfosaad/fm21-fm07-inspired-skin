@@ -1,0 +1,119 @@
+<panel>
+	<flags id="cham" value="tables/custom/league/champions/row" />
+	<list id="properties_to_forward">
+		<record get_property="hpcs" set_property="hidn" target="psco"/>
+	</list>
+	<attachment_group class="vertical_arrange_autosize"/>
+
+	<container id="main">
+		<attachment_group class="vertical_arrange_autosize" vertical_alignment="bottom,extend"/>
+
+		<container>
+			<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="0" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" apply_to_children="true" inset="0" />
+
+			<container class="bordered_box">
+				<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="4" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+
+				<container class="bordered_box" height="25" appearance="boxes/custom/touchline/heading bar/paper">
+					<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0,8,0,8" />
+
+					<widget class="label" font="title" colour="text" alignment="left,centre_y">
+						<translation id="text" translation_id="361260" type="use" value="Pros[COMMENT: FR 8316 ]" />
+					</widget>
+				</container>
+
+				<widget class="table" id="tpro" layout="-1" inset="0" fixed_size_rows="false" auto_size_rows="true">
+
+				</widget>
+
+			</container>
+
+			<container class="bordered_box">
+				<layout class="arrange_vertical_attachment" alignment="top,extend" offset="0" gap="4" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" apply_to_children="true" inset="0" />
+
+				<container class="bordered_box" height="25" appearance="boxes/custom/touchline/heading bar/paper">
+					<layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0,8,0,8" />
+
+					<widget class="label" font="title" colour="text" alignment="left,centre_y">
+						<translation id="text" translation_id="361094" type="use" value="Cons[COMMENT: FR 8316 ]" />
+					</widget>
+				</container>
+
+				<widget class="table" id="tcon" layout="-1" inset="0" fixed_size_rows="false" auto_size_rows="true">
+
+				</widget>
+
+			</container>
+
+		</container>
+
+
+		<container class="bordered_box_no_margin" id="trif" height="55">
+			<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="20" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="5" apply_to_children="true" />
+
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="top" offset="2" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+				<widget class="label" alignment="left" auto_size="vertical" spec="text" size="10" colour="disabled">
+					<translation id="text" translation_id="335037" type="use" value="Estimated Cost[COMMENT: scout report panel label]" />
+				</widget>
+
+				<widget class="label" id="esco" style="semi_bold" size="12" alignment="left" auto_size="vertical">
+
+				</widget>
+
+			</container>
+
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="top" offset="2" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+				<widget class="label" alignment="left" auto_size="vertical" spec="text" size="10" colour="disabled">
+					<translation id="text" translation_id="335516" type="use" value="Wage Demands[COMMENT: scout report panel label]" />
+				</widget>
+
+				<widget class="label" id="wade" style="semi_bold" size="12" alignment="left" auto_size="vertical">
+				</widget>
+
+			</container>
+
+		</container>
+
+
+	</container>
+
+	<container class="bordered_box" appearance="boxes/custom/touchline/panel/paper" id="SMbx">
+		<attachment_group class="vertical_arrange_autosize"/>
+
+		<container>
+			<attachment_group class="horizontal_arrange_vertical_autosize"/>
+
+			<widget class="link_button_title" auto_size="all" id="suml" section="Pccr" colour="white" red_replacement="white" blue_replacement="white">
+				<layout class="stick_to_sides_attachment" alignment="left" inset="0" />
+				<translation id="text" translation_id="378663" type="use" value="Coach Summary[COMMENT: bug 102206, report screen label, Coach Report summary section]" />
+			</widget>
+		</container>
+
+	
+
+		<container >
+			<attachment_group class="horizontal_arrange_vertical_autosize_centre" horizontal_alignment="left,extend" horizontal_gap="10"/>
+
+			<widget class="scout_stars_label" id="CAic" alignment="centre" auto_size="horizontal" navigation_focus_target="false">
+			</widget>
+
+			<widget class="text" id="SMtx" alignment="left,centre_y" spec="text" auto_size="vertical" colour="text" multiline="true">
+			</widget>
+
+		</container>
+
+		
+	</container>
+
+</panel>

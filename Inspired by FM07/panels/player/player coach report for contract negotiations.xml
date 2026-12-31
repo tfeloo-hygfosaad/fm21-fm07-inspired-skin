@@ -1,0 +1,61 @@
+<!-- contract negotiation, right column -->
+<panel>
+	<flags id="cham" value="tables/custom/league/champions/row"/>
+	<attachment_group class="vertical_arrange" vertical_alignment="bottom,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+	<container id="main">
+		<attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+		<container class="bordered_box_no_margin" id="trif" height="55">
+			<layout class="arrange_horizontal_attachment" layout="-1,-1" offset="20" />
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="5" apply_to_children="true" />
+
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="top" offset="2" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+				<widget class="label" alignment="left" auto_size="vertical" spec="text" size="10" colour="disabled">
+					<translation id="text" translation_id="335037" type="use" value="Estimated Cost[COMMENT: scout report panel label]" />
+				</widget>
+
+				<widget class="label" id="esco" style="semi_bold" size="12" alignment="left" auto_size="vertical">
+
+				</widget>
+
+			</container>
+
+			<container>
+				<layout class="arrange_vertical_attachment" alignment="top" offset="2" gap="0" />
+				<layout class="stick_to_sides_attachment" alignment="horizontal" inset="0" apply_to_children="true" />
+
+				<widget class="label" alignment="left" auto_size="vertical" spec="text" size="10" colour="disabled">
+					<translation id="text" translation_id="335516" type="use" value="Wage Demands[COMMENT: scout report panel label]" />
+				</widget>
+
+				<widget class="label" id="wade" style="semi_bold" size="12" alignment="left" auto_size="vertical">
+				</widget>
+
+			</container>
+
+		</container>
+		<container>
+			<layout class="arrange_horizontal_attachment" layout="285,-1" offset="0" gap="0"/>
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+			<container class="bordered_box" appearance="boxes/custom/touchline/clear/paper"><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/><container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25"><layout class="stick_to_sides_attachment" alignment="all" inset="0,14,2,14" apply_to_children="true"/><widget class="text" font="title" colour="text" alignment="left,centre_y"><translation id="text" translation_id="361260" type="use" value="Pros[COMMENT: FR 8316 ]" /></widget></container><container><layout class="stick_to_sides_attachment" alignment="all" inset="8,14,0,6" apply_to_children="true"/><widget class="table" id="tpro" layout="-1" inset="0" fixed_size_rows="false" auto_size_rows="true"/></container></container>
+			<container class="bordered_box" appearance="boxes/custom/touchline/clear/paper"><attachment_group class="vertical_arrange" vertical_alignment="top,extend" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/><container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25"><layout class="stick_to_sides_attachment" alignment="all" inset="0,14,2,14" apply_to_children="true"/><widget class="text" font="title" colour="text" alignment="left,centre_y"><translation id="text" translation_id="361094" type="use" value="Cons[COMMENT: FR 8316 ]" /></widget></container><container><layout class="stick_to_sides_attachment" alignment="all" inset="8,14,0,14" apply_to_children="true"/><widget class="table" id="tcon" layout="-1" inset="0" fixed_size_rows="false" auto_size_rows="true"/></container></container>
+		</container>
+	</container>
+	<!-- summary: bar plus tinted box, attached to the column on all sides -->
+	<container>
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/>
+		<container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25"><string id="skin_style" value="title link"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0,0,2,0" apply_to_children="true"/><layout class="stick_to_sides_attachment" alignment="left" inset="14" apply_to_children="true"/><widget class="link_button_title" id="suml" section="Pccr" auto_size="horizontal" alignment="left,centre_y"><translation id="text" translation_id="378663" type="use" value="Coach Summary[COMMENT: bug 102206, report screen label, Coach Report summary section]" /></widget></container>
+		<container class="bordered_box" appearance="boxes/custom/touchline/office summary/paper" id="SMbx">
+			<attachment_group class="vertical_arrange_autosize" vertical_offset="14" vertical_gap="10" horizontal_inset="14"/>
+			<widget class="text" id="SMtx" alignment="left,centre_y" auto_size="vertical" colour="text" multiline="true"/>
+			<container height="20">
+				<layout class="arrange_horizontal_attachment" layout="257,-1" offset="0" gap="28"/>
+				<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+				<container><layout class="arrange_horizontal_attachment" alignment="right,extend" offset="0" gap="8"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="text" alignment="left,centre_y" colour="text"><translation id="text" translation_id="251893" type="use" value="Current Ability[COMMENT: scout report panel box heading]" /></widget><widget class="scout_stars_label" id="CAic" width="90" alignment="right,centre_y" navigation_focus_target="false"/></container>
+				<container><layout class="arrange_horizontal_attachment" alignment="right,extend" offset="0" gap="8"/><layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/><widget class="text" alignment="left,centre_y" colour="text"><translation id="text" translation_id="251894" type="use" value="Potential Ability[COMMENT: scout report panel box heading]" /></widget><widget class="scout_stars_label" id="PAic" width="90" alignment="right,centre_y" navigation_focus_target="false"/></container>
+			</container>
+		</container>
+	</container>
+</panel>
