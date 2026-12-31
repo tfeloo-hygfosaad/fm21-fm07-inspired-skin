@@ -109,8 +109,8 @@
 	<colour name="touchline rating 2" value="rgb(170,170,170)"/>
 	<colour name="touchline rating 3" value="rgb(255,85,70)"/>
 	<colour name="touchline rating 4" value="rgb(255,85,70)"/>
-	<colour name="touchline rating 5" value="rgb(255,225,40)"/>
-	<colour name="touchline rating 6" value="rgb(255,255,255)"/>
+	<colour name="touchline rating 5" value="rgb(255,155,40)"/>
+	<colour name="touchline rating 6" value="rgb(255,225,40)"/>
 	<colour name="touchline rating 7" value="rgb(160,240,95)"/>
 	<colour name="touchline rating 8" value="rgb(105,240,70)"/>
 	<colour name="touchline rating 9" value="rgb(50,245,50)"/>
