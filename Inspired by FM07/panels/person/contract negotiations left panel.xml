@@ -70,7 +70,7 @@
 								</record>
 							</widget><container id="AgPt"><attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="2" horizontal_inset="0"/><widget class="text" auto_size="all" font="title" alignment="left,centre_y" colour="faded text" size="small">
 							<translation id="text" translation_id="308644" type="use" value="Patience[COMMENT: his patience in negotiation]" />
-						</widget><widget class="horizontal_percentage_bar" id="apat" height="14" label_width="0" max_value="20">
+						</widget><widget class="horizontal_percentage_bar" bar_filler_colour="touchline bar track" id="apat" height="14" label_width="0" max_value="20">
 							<record id="object_property">
 								<list id="get_properties">
 									<record>
@@ -109,7 +109,7 @@
 
 			<container id="incn" class="main_transparent_box" appearance="boxes/custom/touchline/office/paper"><attachment_group class="vertical_arrange_autosize" vertical_offset="0" vertical_gap="0" horizontal_inset="0"/><container class="bordered_box" appearance="boxes/custom/touchline/heading bar/paper" height="25"><layout class="stick_to_sides_attachment" alignment="all" inset="0,14,2,14" apply_to_children="true"/><widget class="text" font="title" colour="text" alignment="left,centre_y"><translation id="text" translation_id="491989" type="use" value="Player Interest[COMMENT: AREA: Contracts; SUB-AREA: Contract Negotiations; FR-BN: TBC; TONE: Formal; CHARLIMIT: Shortish; REF-ID: n/a; NOTE: title for how interested the player is in the proposed playing time as part of contract negotiations, Playing Time is ID 423887]" /></widget></container><container><attachment_group class="vertical_arrange_autosize" vertical_offset="14" vertical_gap="6" horizontal_inset="14"/><widget class="text" id="itxt" size="large" style="bold" auto_size="vertical" multiline="true">
 
-				</widget><widget class="horizontal_percentage_bar" id="ibar" height="14" label_width="0" max_value="100">
+				</widget><widget class="horizontal_percentage_bar" bar_filler_colour="touchline bar track" id="ibar" height="14" label_width="0" max_value="100">
 
 					</widget><widget class="text" id="mitx" auto_size="vertical" multiline="true">
 
