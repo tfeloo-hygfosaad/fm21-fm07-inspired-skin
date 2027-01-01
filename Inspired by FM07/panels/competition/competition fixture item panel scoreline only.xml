@@ -1,0 +1,45 @@
+<panel id="fxco" navigation_container="true">
+	<list id="properties_to_forward">
+		<record get_property="red_replacement" target="rmat" set_property="red_replacement" />
+		<record get_property="text_colour" target="scor" set_property="colour" />
+	</list>
+	<attachment_group class="horizontal_arrange_vertical_autosize" horizontal_layout="-1, 60, -1" horizontal_gap="0" horizontal_offset="5" vertical_inset="5"/>
+	<!-- Home team & scorers -->
+	<container>
+		<attachment_group class="vertical_arrange_autosize" vertical_layout="40, 35, -1" vertical_offset="0" vertical_gap="0"/>
+
+		<!-- Home team logo -->
+		<widget id="hlog" class="object_portrait_picture" scale_picture="true" alignment="centre_x,top" image_alignment="centre" height="45" />
+		<!-- Home team name -->
+		<widget id="hnam" class="team_button" icon_enabled="false" size="large" font="bold" colour="text" height="50" navigation_focus_target="true" multiline="true" alignment="centre" />
+		<!-- Home team scorers-->
+		<widget id="hscr" class="text" font="text" size="small" auto_size="vertical" colour="faded text" alignment="centre"/>
+	</container>
+
+	<!-- Score / Result-->
+	<container>
+		<attachment_group class="vertical_arrange_autosize" vertical_offset="6" vertical_gap="-2" horizontal_alignment="horizontal" horizontal_inset="2" red_replacement="end of season moments scoreline normal"/>
+
+		<!-- Match result-->
+		<container id="rmat" class="inner_box" appearance="boxes/custom/result/standard/paper" auto_size="vertical">
+			<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true" />
+			<layout class="fit_children_attachment" alignment="vertical" offset="0" gap="0" />
+			<layout class="arrange_horizontal_attachment" layout="-1" offset="0" gap="0" />
+			
+			<!-- Score -->
+			<!-- shadowless font: the digits are dark on a light box --><widget id="scor" class="text" font="fonts/touchline plain" size="12" alignment="centre" auto_size="vertical" />
+		</container>
+	</container>
+	
+	<!-- Away team & scorers -->
+	<container>
+		<attachment_group class="vertical_arrange_autosize" vertical_layout="40, 35, -1" vertical_offset="0" vertical_gap="0"/>
+
+		<!-- Away team logo -->
+		<widget id="alog" class="object_portrait_picture" scale_picture="true" alignment="centre_x,top" image_alignment="centre" height="45"/>
+		<!-- Away team name -->
+		<widget id="anam" class="team_button" icon_enabled="false" size="large" font="bold" colour="text" height="50" navigation_focus_target="true" multiline="true" alignment="centre" />
+		<!--Away team scorers-->
+		<widget id="ascr" class="text" font="text" size="small" auto_size="vertical" colour="faded text" alignment="centre"/>
+	</container>
+</panel>

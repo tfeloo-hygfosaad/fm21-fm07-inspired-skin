@@ -2,7 +2,7 @@
 
 A Football Manager 2021 skin that brings back the look of Football Manager 2007: grass background, glossy green heading bars, silver buttons, blue pop-up windows and a full sidebar on every screen. FM21's newer screens are restyled to match.
 
-Still a work in progress. Current version: 2.19.
+Still a work in progress. Current version: 2.20.
 
 ## What it changes
 
