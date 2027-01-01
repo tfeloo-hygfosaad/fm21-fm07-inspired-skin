@@ -1,0 +1,96 @@
+<panel width="400" height="680">
+    <attachment_group class="vertical_arrange" vertical_alignment="fill"/>
+
+
+    <container class="main_transparent_box" red_replacement="bg lighter">
+        <attachment_group class="vertical_arrange" vertical_alignment="top, fill" vertical_gap="10"/>
+
+        <container>
+            <attachment_group class="vertical_arrange_autosize"/>
+            
+            <widget class="text" id="Sttl" font="title" alignment="left, centre_y" auto_size="all"/>
+            <widget class="text" id="SSum" alignment="left, top" auto_size="vertical"/>
+        </container>
+
+        <container>
+            <attachment_group class="vertical_arrange" vertical_alignment="bottom, fill"/>
+            
+            <widget class="table" id="ReaT" layout="-1, 100, 60" mode="stripe_rows" fixed_size_rows="false" auto_size_rows="true">
+                <list id="headings">
+                    <record index="0">
+                        <translation id="text" translation_id="229689" type="use" value="Name"/>
+                    </record>
+                    <record index="1">
+                        <translation id="text" translation_id="331837" type="use" value="Body Language[COMMENT - what kind of mood the player appears to be in, formerly titled 'motivation']"/>
+                    </record>
+                    <record index="2">
+                        <translation id="text" translation_id="227839" type="use" value="Morale"/>
+                    </record>
+                </list>
+
+                <list id="column_table_properties">
+                    <record index="0" alignment="left, centre_y"/>
+                    <record index="1" alignment="left, centre_y"/>
+                    <record index="2" alignment="left, centre_y"/>
+                </list>
+
+                <list id="column_widget_properties">
+                    <record index="0" alignment="left, centre_y" info_popup_enabled="true" person_is_player="true"/>
+                    <record index="1" alignment="left, centre_y"/>
+                    <record index="2" alignment="left, centre_y"/>
+                </list>
+            </widget>
+
+            <container class="plain_box" appearance="boxes/main/transparent/paper">
+                <attachment_group class="vertical_arrange_autosize"/>
+
+                <!-- managerial support -->
+                <widget class="text" font="title" auto_size="vertical" alignment="left, centre_y">
+                    <translation id="text" translation_id="447498" type="use" value="Managerial Support[COMMENT: team confidence panel header, offers board confidence feedback on the level of managerial support from the players]"/>
+                </widget>
+
+                <container height="20">
+                    <layout class="arrange_horizontal_attachment" horizontal_alignment="left, extend" gap="4" offset="0"/>
+
+                    <widget class="text" id="MngT" spec="text" auto_size="horizontal" alignment="left, centre_y" style="semi_bold">
+                        <layout class="stick_to_sides_attachment" alignment="vertical" inset="0"/>
+                    </widget>
+
+                    <container class="main_box" appearance="boxes/custom/dynamics/bar/paper" width="100">
+                        <layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+                        <layout class="stick_to_sides_attachment" alignment="vertical" inset="4"/>
+
+                        <widget class="horizontal_split_value_bar" id="mtbb" negative_colour="comp person bar 1" positive_colour="comp person bar 2" max_value="100" min_value="-100"/>
+                        <widget class="horizontal_split_value_bar" id="mtsb" max_value="100" min_value="-100" background_appearance_left="" background_appearance_right=""/>
+                    </container>
+                </container>
+
+                <widget class="text" id="MSft" auto_size="vertical" alignment="left, centre_y"/>
+
+                <!-- dressing room atmosphere -->
+                <widget class="text" font="title" auto_size="vertical" alignment="left, centre_y">
+                    <translation id="text" translation_id="445603" type="use" value="Dressing Room Atmosphere[COMMENT: Team Dynamics: Dressing Room Atmosphere label]"/>
+                </widget>
+
+                <container height="20">
+                    <layout class="arrange_horizontal_attachment" horizontal_alignment="left, extend" gap="4" offset="0"/>
+
+                    <widget class="text" id="angT" spec="text" auto_size="horizontal" alignment="left, centre_y" style="semi_bold">
+                        <layout class="stick_to_sides_attachment" alignment="vertical" inset="0"/>
+                    </widget>
+
+                    <container class="main_box" appearance="boxes/custom/dynamics/bar/paper" width="100">
+                        <layout class="stick_to_sides_attachment" alignment="all" apply_to_children="true" inset="0"/>
+                        <layout class="stick_to_sides_attachment" alignment="vertical" inset="4"/>
+
+                        <widget class="horizontal_split_value_bar" id="atbb" negative_colour="comp person bar 1" positive_colour="comp person bar 2" max_value="100" min_value="-100"/>
+                        <widget class="horizontal_split_value_bar" id="atsb" max_value="100" min_value="-100" background_appearance_left="" background_appearance_right=""/>
+                    </container>
+                </container>
+
+                <widget class="text" id="Atft" auto_size="vertical" alignment="left, centre_y"/>
+            </container>
+        </container>
+    </container>
+
+</panel>

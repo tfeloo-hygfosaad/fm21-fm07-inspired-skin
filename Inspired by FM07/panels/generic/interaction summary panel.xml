@@ -3,7 +3,6 @@
 
     <container>
         <attachment_group class="horizontal_arrange_autosize_all_centre_centered_in_parent" horizontal_gap="8" vertical_alignment="top"/>
-        <animation class="fade_animation" start_value="0" end_value="1" duration="0.3" delay="0" end_mode="hold_end" trigger_id="hidden" trigger_start="false" trigger_end="true"/>
 
         <container class="main_transparent_box" red_replacement="bg lighter" width="495">
             <attachment_group class="vertical_arrange_autosize" vertical_alignment="top" vertical_gap="10"/>

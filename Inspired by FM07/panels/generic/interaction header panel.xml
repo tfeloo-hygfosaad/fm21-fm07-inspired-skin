@@ -84,9 +84,9 @@
 			<attachment_group class="horizontal_arrange_autosize" horizontal_alignment="centre_x, centre_y" vertical_alignment="vertical" horizontal_offset="0"/>
 			<widget class="percentage_pie_chart" id="QuRP" value_colour="bg darker" filler_colour="fg" is_donut_chart="true" layout="-6, -3, -1" height="30" width="30" /><widget class="text" id="QuRT" font="label" colour="white" alignment="left, centre_y" width="80" size="small" multiline="true" /><widget class="spacer" width="5"/><widget class="icon_button" id="FBib" click_event="ToVs" font="fonts/touchline heading" size="large" colour="white" width="220" height="50" alignment="centre_x, centre_y" show_button_appearance="false" icon_enabled="false" secondary_icon_enabled="true" secondary_icon="icons/16px/minus" secondary_icon_alignment="centre_x, centre_y" hidden="true" />
 		</container>
-		<container width="260" height="44"><layout class="stick_to_sides_attachment" alignment="top" inset="12"/><layout class="stick_to_sides_attachment" alignment="left" inset="10"/><widget class="interaction_room_atmosphere_widget" id="Matm">
-            <layout class="stick_to_sides_attachment" alignment="vertical" inset="5" />
-            <layout class="centre_in_parent_attachment" alignment="horizontal" />
-        </widget></container>
+		<!-- meeting atmosphere: only works inside this panel, so it is drawn 110 below the top, in the page under the header -->
+		<container height="70" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="top" inset="0"/><layout class="stick_to_sides_attachment" alignment="horizontal" inset="0,196,0,0"/>
+			<animation class="translate_animation" start_value="0, 1.5714" end_value="0, 1.5714" duration="0.01" delay="0" end_mode="hold_end" coord_mode="relative_to_target" no_clipping="true"/>
+			<widget class="interaction_room_atmosphere_widget" id="Matm" width="280"><layout class="stick_to_sides_attachment" alignment="vertical" inset="3"/><layout class="centre_in_parent_attachment" alignment="horizontal"/></widget></container>
 	</container>
 </panel>

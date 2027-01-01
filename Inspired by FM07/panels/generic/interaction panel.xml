@@ -10,7 +10,6 @@
         <container>
             <attachment_group class="vertical_arrange" vertical_layout="-1, 350" vertical_offset="0"/>
 
-            <animation class="fade_animation" start_value="0" end_value="1" duration="0.6" delay="0.2" end_mode="hold_end" trigger_id="hidden" trigger_start="false" trigger_end="true"/>
 
             <!-- people interacting with -->
             <container>
@@ -98,7 +97,6 @@
         <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
 
         <animation class="scale_animation" start_value="1, 0" end_value="1, 1" duration="0.3" delay="0.2" end_mode="hold_end" tween="ease_out" coord_mode="relative_to_target" centre_point="top" />
-        <animation class="fade_animation" start_value="0" end_value="1" duration="0.5" delay="0.2" end_mode="hold_end" trigger_id="hidden" trigger_start="false" trigger_end="true"/>
 
         <container class="interaction_featured_object_container" id="FObP" width="220" show_dynamic_image="false">
             <layout class="stick_to_sides_attachment" alignment="right, top" inset="0"/>

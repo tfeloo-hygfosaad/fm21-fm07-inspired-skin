@@ -1,0 +1,23 @@
+<!-- team meeting atmosphere; fixed width, placed by interaction header panel.xml -->
+<panel>
+    <layout class="stick_to_sides_attachment" alignment="all" inset="0" apply_to_children="true"/>
+
+    <container class="main_box" id="mnbx" appearance="">
+        <widget class="main_box" appearance="boxes/custom/touchline/popup info/paper" wants_mouse_events="false"><layout class="stick_to_sides_attachment" alignment="all" inset="0"/></widget>
+        <container>
+            <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
+            <container height="24" width="250">
+                <layout class="stick_to_sides_attachment" alignment="top" inset="6"/>
+                <layout class="centre_in_parent_attachment" alignment="horizontal" offset="0"/>
+                <layout class="arrange_horizontal_attachment" alignment="left,extend" offset="6" gap="6"/>
+                <layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
+                <widget class="picture" file="icons/16px/squad" scale_picture="true" keep_aspect_ratio="true" image_alignment="centre" red_replacement="text" height="16" width="16"/>
+                <widget class="text" id="TypL" font="text" size="large" colour="text" alignment="centre" multiline="false"/>
+            </container>
+            <widget class="interaction_reaction_label" id="reac" size="large" is_room_reaction="true" height="26" width="250" show_background_colour="false" alignment="centre">
+                <layout class="stick_to_sides_attachment" alignment="bottom" inset="5"/>
+                <layout class="centre_in_parent_attachment" alignment="horizontal" offset="0"/>
+            </widget>
+        </container>
+    </container>
+</panel>
