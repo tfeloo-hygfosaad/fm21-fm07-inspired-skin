@@ -2,8 +2,8 @@
 	<layout class="arrange_horizontal_attachment" layout="-1,164" offset="0" gap="3"/>
 	<layout class="stick_to_sides_attachment" alignment="vertical" inset="0" apply_to_children="true"/>
 
-	<flags id="required_attribute_row_appearance" value="tables/custom/attributes/required/row"/>
-	<flags id="preferred_attribute_row_appearance" value="tables/custom/attributes/preferred/row"/>
+	<flags id="required_attribute_row_appearance" value="tables/custom/attributes/rolerow/row"/>
+	<flags id="preferred_attribute_row_appearance" value="tables/custom/attributes/rolesoft/row"/>
 	<flags id="not_important_attribute_row_appearance" value="tables/standard/row/normal/row"/>
 
 	<!-- Table properties to use for all attribute tables -->

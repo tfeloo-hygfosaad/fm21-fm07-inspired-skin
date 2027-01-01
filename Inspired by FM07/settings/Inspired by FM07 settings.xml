@@ -147,11 +147,11 @@
 	<colour name="touchline search text" value="rgb(20,20,20)"/>
 	<colour name="touchline pill" value="rgb(24,24,24)"/>
 	<colour name="preferred attribute" value="rgb(244,128,24)"/>
-	<colour name="touchline preferable attribute" value="rgb(146,143,24)"/>
+	<colour name="touchline preferable attribute" value="rgb(128,134,138)"/>
 	<colour name="required attribute" value="rgb(206,212,222)"/>
 	<colour name="touchline gold number" value="rgb(255,206,60)"/>
 	<colour name="touchline bar track" value="rgb(150,156,146)"/>
-    <colour name="touchline key attribute" value="rgb(255,240,0)"/>
+    <colour name="touchline key attribute" value="rgb(226,231,238)"/>
 	<colour name="menu_highlight" value="rgb(80,85,95)"/>
 	<colour name="menu selected" value="rgb(255,240,0)"/>
 	<colour name="selected headline" value="rgb(255,240,0)"/>
