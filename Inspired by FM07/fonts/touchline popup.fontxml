@@ -1,0 +1,12 @@
+<record>
+	<string id="file_name" value="TouchlineSans-Bold.ttf"/>
+	<real id="font_size_xxsmall" value="6.7" />
+	<real id="font_size_xsmall" value="8.1" />
+	<real id="font_size_small" value="8.8" />
+	<real id="font_size_normal" value="9.7" />
+	<real id="font_size_large" value="11.2" />
+	<real id="font_size_xlarge" value="13.7" />
+	<real id="font_size_xxlarge" value="16.6" />
+	<real id="extra_height" value="2" />
+	<colour id="fill_colour" name="text"/>
+</record>

@@ -1,6 +1,7 @@
 <panel>
+  <!-- mlti must stay true: a single-line box draws its text with the default, shadowed font whenever it is not focused -->
   <!--edit box. navigation_focus_target must stay false: otherwise screens without a focus target of their own put the cursor here and space stops being Continue (the game never reads dont_give_default_focus)-->
-  <widget id="find" class="edit_box" appearance="edit boxes/custom/touchline/search side/box" font="fonts/touchline sheet" size="small" colour="touchline search text" event_delay="100" escape_event="cloe" dont_give_default_focus="true" navigation_focus_target="false" allow_context_menu="false" clear_text_event="DELE" show_clear_text_icon="true">
+  <widget id="find" class="edit_box" appearance="edit boxes/custom/touchline/search side/box" mlti="true" allow_newlines="false" font="fonts/touchline sheet" size="small" colour="touchline search text" event_delay="100" escape_event="cloe" dont_give_default_focus="true" navigation_focus_target="false" allow_context_menu="false" clear_text_event="DELE" show_clear_text_icon="true">
     <attachment class="max_length_attachment" length="130"/>
 		<boolean id="disable_profanity_check" value="true" />
     <layout class="stick_to_sides_attachment" alignment="all" inset="0"/>
