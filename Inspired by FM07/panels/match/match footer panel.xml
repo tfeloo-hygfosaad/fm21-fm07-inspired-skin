@@ -8,7 +8,7 @@
 		<widget id="Htbu" class="match_console_quick_tactics_panel"><record id="object_property" get_property="objt" set_property="objt"/></widget>
 		<container>
 			<attachment_group class="horizontal_arrange_vertical_autosize" horizontal_alignment="left,extend" horizontal_offset="8" horizontal_gap="3"/>
-			<widget class="widget_popup_button" id="Sett" width="26" icon="icons/16px/settings" icon_alignment="centre" widget_type="match_settings_panel" mpmF="generic/modal popup panel match" secondary_icon_enabled="false" appearance="buttons/custom/touchline/bar button/button" controller_button="select_button" height="24">
+			<widget class="widget_popup_button" id="tcS1" width="26" icon="icons/16px/settings" icon_alignment="centre" widget_type="match_settings_panel" mpmF="generic/modal popup panel match" secondary_icon_enabled="false" appearance="buttons/custom/touchline/bar button/button" controller_button="select_button" height="24">
 				<record id="modal_popup_properties"><boolean id="darkened" value="false"/><boolean id="attempt_to_reposition" value="true"/></record>
 				<translation id="hint" translation_id="332230" type="use" value="Click to show the match settings.[COMMENT: hint for a button to toggle showing the match settings panel]"/>
 				<record id="primary_icon_properties" red_replacement="white"/>
